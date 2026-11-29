@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T13:44:55",
+ "actualizado": "2026-11-29T14:34:39",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -4583,6 +4583,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": "2026-11-15T20:30+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "POKEMON - ETB Equilibrio Perfecto - Español",
+     "coleccion": "Perfect Order / Equilibrio Perfecto",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 62.99,
+     "moneda": "EUR",
+     "tienda": "The Poke Shop",
+     "idioma": "es",
+     "url": "https://thepoke.shop/comprar/etb-equilibrio-perfecto-pokemon-tcg/",
+     "img": "https://cdn.shopify.com/s/files/1/0670/4860/3913/files/CapturadePantalla2026-04-11alas18.51.07_3a3d475b-3f44-48f4-872e-cb5e42bbbc71.png?v=1775927009&width=320",
+     "foto": "fotos/876a383f71fc889f.jpg",
+     "preventa": false,
+     "cardmarket": 61.26,
+     "cardmarketPct": -18,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
+     "desde": "2026-11-29T14:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -9867,7 +9888,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokémon Mega Evolution - Delta Reign: Elite Trainer Box",
+     "titulo": "Caja Entrenador Elite Pokémon Delta Reign",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -9876,8 +9897,8 @@
      "tienda": "CardCenter",
      "idioma": "es",
      "url": "https://cardcenter.es/producto/caja-entrenador-elite-pokemon-delta-reign/",
-     "img": "https://wsrv.nl/?url=https%3A%2F%2Fatheneashobby.com%2F112700-home_default%2Fpokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol.jpg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fatheneashobby.com%2F112700-home_default%2Fpokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol.jpg",
-     "foto": "fotos/8b75d8f09e419f68.jpg",
+     "img": "https://wsrv.nl/?url=https%3A%2F%2Fcardcenter.es%2Fwp-content%2Fuploads%2F2026%2F11%2Fpokemon-dominio-delta-elite-trainer-box-etb-front_cardcenter_es-copia.jpg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fcardcenter.es%2Fwp-content%2Fuploads%2F2026%2F11%2Fpokemon-dominio-delta-elite-trainer-box-etb-front_cardcenter_es-copia.jpg",
+     "foto": null,
      "preventa": false,
      "cardmarket": 61.7,
      "cardmarketPct": -3,
@@ -10476,7 +10497,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokémon Mega Evolution - Delta Reign: Elite Trainer Box",
+     "titulo": "Caja Entrenador Elite Pokémon Delta Reign",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -10485,8 +10506,8 @@
      "tienda": "TCGastur",
      "idioma": "es",
      "url": "https://tcgastur.com/product/etb-delta-reign/",
-     "img": "https://wsrv.nl/?url=https%3A%2F%2Fatheneashobby.com%2F112700-home_default%2Fpokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol.jpg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fatheneashobby.com%2F112700-home_default%2Fpokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol.jpg",
-     "foto": "fotos/8b75d8f09e419f68.jpg",
+     "img": "https://wsrv.nl/?url=https%3A%2F%2Fcardcenter.es%2Fwp-content%2Fuploads%2F2026%2F11%2Fpokemon-dominio-delta-elite-trainer-box-etb-front_cardcenter_es-copia.jpg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fcardcenter.es%2Fwp-content%2Fuploads%2F2026%2F11%2Fpokemon-dominio-delta-elite-trainer-box-etb-front_cardcenter_es-copia.jpg",
+     "foto": null,
      "preventa": false,
      "cardmarket": 61.7,
      "cardmarketPct": -3,
@@ -10560,7 +10581,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokémon Mega Evolution - Delta Reign: Elite Trainer Box",
+     "titulo": "Caja Entrenador Elite Pokémon Delta Reign",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -10569,8 +10590,8 @@
      "tienda": "Compis TCG",
      "idioma": "es",
      "url": "https://compistcg.es/products/elite-trainer-box-delta-reign-pokemon",
-     "img": "https://wsrv.nl/?url=https%3A%2F%2Fatheneashobby.com%2F112700-home_default%2Fpokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol.jpg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fatheneashobby.com%2F112700-home_default%2Fpokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol.jpg",
-     "foto": "fotos/8b75d8f09e419f68.jpg",
+     "img": "https://wsrv.nl/?url=https%3A%2F%2Fcardcenter.es%2Fwp-content%2Fuploads%2F2026%2F11%2Fpokemon-dominio-delta-elite-trainer-box-etb-front_cardcenter_es-copia.jpg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fcardcenter.es%2Fwp-content%2Fuploads%2F2026%2F11%2Fpokemon-dominio-delta-elite-trainer-box-etb-front_cardcenter_es-copia.jpg",
+     "foto": null,
      "preventa": false,
      "cardmarket": 61.7,
      "cardmarketPct": -3,
