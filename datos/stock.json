@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:34:39",
+ "actualizado": "2026-11-29T14:39:56",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -9716,27 +9716,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-23T13:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon Mega Evolution - Delta Reign: Elite Trainer Box",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 65.0,
-     "moneda": "EUR",
-     "tienda": "Atheneas Hobby",
-     "idioma": "es",
-     "url": "https://atheneashobby.com/tcg/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol",
-     "img": "https://wsrv.nl/?url=https%3A%2F%2Fatheneashobby.com%2F112700-home_default%2Fpokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol.jpg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fatheneashobby.com%2F112700-home_default%2Fpokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-espanol.jpg",
-     "foto": "fotos/8b75d8f09e419f68.jpg",
-     "preventa": false,
-     "cardmarket": 61.7,
-     "cardmarketPct": -3,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-16T02:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
