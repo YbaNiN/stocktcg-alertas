@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:43:14",
+ "actualizado": "2026-11-29T20:48:59",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6146,7 +6146,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Oscuridad Absoluta",
+     "titulo": "Oscuridad Absoluta ETB",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -9804,7 +9804,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Dominio Delta",
+     "titulo": "Dominio Delta ETB",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -9813,8 +9813,8 @@
      "tienda": "BimbaCards",
      "idioma": "es",
      "url": "https://bimbacards.com/pokemon/etb-dominio-delta-pokemon-tcg/",
-     "img": "https://bimbacards.com/wp-content/uploads/2026/10/delta-reign-etb-scaled.webp",
-     "foto": "fotos/b921748015c3c019.jpg",
+     "img": "https://bimbacards.com/wp-content/uploads/2026/10/pokemon-tcg-etb.webp",
+     "foto": "fotos/e5b2c6ca004ff21c.jpg",
      "preventa": false,
      "cardmarket": 61.42,
      "cardmarketPct": 14,
