@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T19:00:25",
+ "actualizado": "2026-11-29T20:28:53",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -47,7 +47,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Fuegos Fantasmales",
+     "titulo": "Fuegos Fantasmales ETB",
      "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -8749,7 +8749,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Chispas Fulgurantes",
+     "titulo": "Chispas Fulgurantes ETB",
      "coleccion": "Surging Sparks / Chispas Fulgurantes",
      "tipo": "etb",
      "tipoNombre": "ETB",
