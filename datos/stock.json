@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T16:50:21",
+ "actualizado": "2026-11-29T17:45:24",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6423,7 +6423,7 @@
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "etb",
      "tipoNombre": "ETB",
-     "precio": 101.65,
+     "precio": 101.58,
      "moneda": "EUR",
      "tienda": "Carrefour",
      "idioma": "es",
@@ -9783,6 +9783,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Dominio Delta ETB – Caja de Entrenador Élite ESP | Pokémon TCG",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 67.95,
+     "moneda": "EUR",
+     "tienda": "Micelion Games",
+     "idioma": "es",
+     "url": "https://miceliongames.com/juegos/juegos-tcg/pokemon/dominio-delta-etb-caja-de-entrenador-elite-esp-pokemon-tcg/",
+     "img": "https://miceliongames.com/wp-content/uploads/2026/11/sin-idioma-2026-11-27T120353.382.png",
+     "foto": "fotos/263fac66821509a1.jpg",
+     "preventa": false,
+     "cardmarket": 61.7,
+     "cardmarketPct": 10,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-11-27T12:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Pokémon - Megaevolución 6 Dominio Delta ME06: Caja de Entrenador de Elite (Español)",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -9989,27 +10010,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-15T18:25+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Dominio Delta ETB – Caja de Entrenador Élite ESP | Pokémon TCG",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 69.95,
-     "moneda": "EUR",
-     "tienda": "Micelion Games",
-     "idioma": "es",
-     "url": "https://miceliongames.com/juegos/juegos-tcg/pokemon/dominio-delta-etb-caja-de-entrenador-elite-esp-pokemon-tcg/",
-     "img": "https://miceliongames.com/wp-content/uploads/2026/11/sin-idioma-2026-11-27T120353.382.png",
-     "foto": "fotos/263fac66821509a1.jpg",
-     "preventa": false,
-     "cardmarket": 61.7,
-     "cardmarketPct": 13,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-27T12:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
