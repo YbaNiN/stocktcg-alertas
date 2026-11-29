@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:33:53",
+ "actualizado": "2026-11-29T20:39:06",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -325,7 +325,7 @@
    "nombre": "Evoluciones Prismáticas",
    "productos": [
     {
-     "titulo": "ETB Evoluciones Prismáticas",
+     "titulo": "Evoluciones Prismáticas ETB",
      "coleccion": "Prismatic Evolutions",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -1086,7 +1086,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Héroes Ascendentes",
+     "titulo": "Héroes Ascendentes ETB",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -7731,7 +7731,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Rivales Predestinados",
+     "titulo": "Rivales Predestinados ETB",
      "coleccion": "Destined Rivals",
      "tipo": "etb",
      "tipoNombre": "ETB",
