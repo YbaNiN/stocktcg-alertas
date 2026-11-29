@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:39:06",
+ "actualizado": "2026-11-29T20:43:14",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3238,7 +3238,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Caos Creciente",
+     "titulo": "Caos Creciente ETB",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -4440,7 +4440,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "Equilibrio Perfecto ETB",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
