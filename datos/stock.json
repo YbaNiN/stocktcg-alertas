@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T22:20:22",
+ "actualizado": "2026-11-29T23:54:59",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -169,27 +169,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Blisters Fuegos Fantasmales y Phantasmal Flames — Weavile / Español",
-     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
-     "tipo": "blister",
-     "tipoNombre": "Blister",
-     "precio": 23.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/blisters-journey-together-794750447?variant=53009015538002",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654156_in_400x400.jpg",
-     "foto": "fotos/dbab981209708c75.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
-     "desde": "2026-11-04T20:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -657,27 +636,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--premium-collection",
      "desde": "2026-11-17T10:50+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Poster Collection Pokémon Prismatic Evolutions y Evoluciones Prismáticas — Español",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "collection-box",
-     "tipoNombre": "Collection Box",
-     "precio": 44.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/poster-collection-pokemon-prismatic-evolutions-y-evoluciones-prismaticas?variant=51872569753938",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/606881_in_400x400.jpg",
-     "foto": "fotos/1737d716333cf472.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--collection-box",
-     "desde": "2026-11-25T05:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
