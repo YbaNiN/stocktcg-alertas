@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T12:35:27",
+ "actualizado": "2026-11-29T13:13:30",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -22,27 +22,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--booster-box",
      "desde": "2026-11-27T00:10+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG - Elite Trainer Box Phantasmal Flames Mega Evolution (Español) (dañada)",
-     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 69.98,
-     "moneda": "EUR",
-     "tienda": "JJCollection",
-     "idioma": "es",
-     "url": "https://jjcollection.es/products/mega-evolution-phantasmal-flames-elite-trainer-box-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654136_in_400x400.jpg",
-     "foto": "fotos/f07ecea19094f29d.jpg",
-     "preventa": false,
-     "cardmarket": 88.67,
-     "cardmarketPct": -21,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--etb",
-     "desde": "2026-11-25T18:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
