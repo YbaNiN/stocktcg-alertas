@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:39:56",
+ "actualizado": "2026-11-29T16:13:29",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -22,6 +22,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--booster-box",
      "desde": "2026-11-27T00:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon TCG Fuegos Fantasmales Booster Box – 36 Sobres – Español",
+     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 249.9,
+     "moneda": "EUR",
+     "tienda": "Kadoplay",
+     "idioma": "es",
+     "url": "https://kadoplay.com/products/fuegos-fantasmales-booster-box-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654137_in_400x400.jpg",
+     "foto": "fotos/8f0a966da8ed1bec.jpg",
+     "preventa": false,
+     "cardmarket": 268.56,
+     "cardmarketPct": -7,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--booster-box",
+     "desde": "2026-11-29T16:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
