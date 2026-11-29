@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T16:13:29",
+ "actualizado": "2026-11-29T16:50:21",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -232,6 +232,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
      "desde": "2026-11-27T00:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon TCG: Fuegos Fantasmales Blíster 3 Sobres + Promo Weavile – Español",
+     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
+     "tipo": "blister",
+     "tipoNombre": "Blister",
+     "precio": 29.9,
+     "moneda": "EUR",
+     "tienda": "Kadoplay",
+     "idioma": "es",
+     "url": "https://kadoplay.com/products/pokemon-tcg-fuegos-fantasmales-blister-3-sobres-promo-weavile-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654156_in_400x400.jpg",
+     "foto": "fotos/dbab981209708c75.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
+     "desde": "2026-11-29T16:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
