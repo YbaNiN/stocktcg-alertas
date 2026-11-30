@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T12:23:30",
+ "actualizado": "2026-11-30T12:33:53",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -114,7 +114,7 @@
      "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
      "tipo": "tin",
      "tipoNombre": "Tin",
-     "precio": 38.95,
+     "precio": 30.95,
      "moneda": "EUR",
      "tienda": "Pidopop",
      "idioma": "es",
@@ -127,8 +127,8 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--tin",
      "desde": "2026-10-23T17:40+02:00",
-     "precioAntes": null,
-     "bajadaDesde": null
+     "precioAntes": 38.95,
+     "bajadaDesde": "2026-11-30T12:35+01:00"
     },
     {
      "titulo": "Blister con 3 sobres + Promo Sneasel - Megaevolución Fuegos Fantasmales - Castellano",
@@ -2120,6 +2120,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Pack 6 Sobres Pokemon 30 Aniversario Español",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "booster-bundle",
+     "tipoNombre": "Booster Bundle",
+     "precio": 74.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "es",
+     "url": "https://pidopop.com/pack-6-sobres-pokemon-30-aniversario-espanol-93256.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
+     "foto": "fotos/91a213f34f133eae.jpg",
+     "preventa": false,
+     "cardmarket": 62.37,
+     "cardmarketPct": 20,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
+     "desde": "2026-11-27T09:05+01:00",
+     "precioAntes": 93.95,
+     "bajadaDesde": "2026-11-30T12:35+01:00"
+    },
+    {
      "titulo": "Pokémon - 30 Aniversario: Bundle (6 Sobres) Español",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "booster-bundle",
@@ -2160,27 +2181,6 @@
      "desde": "2026-11-26T21:45+01:00",
      "precioAntes": 89.95,
      "bajadaDesde": "2026-11-26T21:55+01:00"
-    },
-    {
-     "titulo": "Pack 6 Sobres Pokemon 30 Aniversario Español",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "booster-bundle",
-     "tipoNombre": "Booster Bundle",
-     "precio": 93.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/pack-6-sobres-pokemon-30-aniversario-espanol-93256.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
-     "foto": "fotos/91a213f34f133eae.jpg",
-     "preventa": false,
-     "cardmarket": 62.37,
-     "cardmarketPct": 51,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
-     "desde": "2026-11-27T09:05+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     }
    ]
   },
@@ -3532,6 +3532,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Caja Entrenador Elite Pokemon Caos Creciente Espanol",
+     "coleccion": "Chaos Rising / Caos Creciente",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 77.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "es",
+     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-caos-creciente-espanol-91095.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
+     "foto": "fotos/e6d5c1e6ca551409.jpg",
+     "preventa": false,
+     "cardmarket": 58.73,
+     "cardmarketPct": 33,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
+     "desde": "2026-11-23T17:40+01:00",
+     "precioAntes": 96.95,
+     "bajadaDesde": "2026-11-30T12:35+01:00"
+    },
+    {
      "titulo": "Pokémon JCC: ME 04 Chaos Ascendant Dresseur D’élite",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
@@ -3570,27 +3591,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja Entrenador Elite Pokemon Caos Creciente Espanol",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 96.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-caos-creciente-espanol-91095.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
-     "foto": "fotos/e6d5c1e6ca551409.jpg",
-     "preventa": false,
-     "cardmarket": 58.73,
-     "cardmarketPct": 65,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
-     "desde": "2026-11-23T17:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
@@ -6188,6 +6188,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Caja Entrenador Elite Pokemon Oscuridad Absoluta Espanol",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 83.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "es",
+     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-oscuridad-absoluta-espanol-91946.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+     "foto": "fotos/0a158a6c5402619f.jpg",
+     "preventa": false,
+     "cardmarket": 62.62,
+     "cardmarketPct": 34,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
+     "desde": "2026-11-27T17:40+01:00",
+     "precioAntes": 104.95,
+     "bajadaDesde": "2026-11-30T12:35+01:00"
+    },
+    {
      "titulo": "ETB Estuche Cartas Entrenador Elite Expansion Megaevolucion Oscuridad Absoluta Pokemon Espanol",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "etb",
@@ -6249,27 +6270,6 @@
      "desde": null,
      "precioAntes": 101.83,
      "bajadaDesde": "2026-11-29T01:50+01:00"
-    },
-    {
-     "titulo": "Caja Entrenador Elite Pokemon Oscuridad Absoluta Espanol",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 104.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-oscuridad-absoluta-espanol-91946.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 62.62,
-     "cardmarketPct": 68,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-     "desde": "2026-11-27T17:40+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     }
    ]
   },
