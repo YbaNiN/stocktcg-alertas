@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T17:39:05",
+ "actualizado": "2026-11-30T17:44:38",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1742,27 +1742,6 @@
    "nombre": "30 Aniversario",
    "productos": [
     {
-     "titulo": "ETB 30 Aniversario Pokemon | Elite Trainer Box | POKÉMON | Español",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 79.99,
-     "moneda": "EUR",
-     "tienda": "TodoHits",
-     "idioma": "es",
-     "url": "https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 110.32,
-     "cardmarketPct": -27,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
-     "desde": "2026-11-30T17:40+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "30 Aniversario ETB",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
@@ -2074,27 +2053,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-11-28T12:10+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Booster Bundle 30 Aniversario | POKÉMON | Español",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "booster-bundle",
-     "tipoNombre": "Booster Bundle",
-     "precio": 59.99,
-     "moneda": "EUR",
-     "tienda": "TodoHits",
-     "idioma": "es",
-     "url": "https://todohits.com/products/booster-bundle-30-aniversario-pokemon-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
-     "foto": "fotos/91a213f34f133eae.jpg",
-     "preventa": false,
-     "cardmarket": 62.37,
-     "cardmarketPct": -4,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
-     "desde": "2026-11-30T17:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
