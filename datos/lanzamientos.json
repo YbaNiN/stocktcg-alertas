@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T22:23:47",
+ "actualizado": "2026-12-01T00:15:18",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -618,11 +618,11 @@
    "fecha": null
   },
   {
-   "titulo": "[BF] Evoluciones Prismaticas Super Premium Collection",
+   "titulo": "Evoluciones Prismaticas Super Premium Collection",
    "coleccion": "Prismatic Evolutions",
    "tipo": "ultra-premium-collection",
    "tipoNombre": "Ultra Premium Collection",
-   "precio": 189.9,
+   "precio": 192.9,
    "moneda": "EUR",
    "tienda": "FlashStore",
    "idioma": "es",

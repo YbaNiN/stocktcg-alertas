@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T00:04:53",
+ "actualizado": "2026-12-01T00:15:18",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -514,11 +514,11 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "[BF] Evoluciones Prismaticas Super Premium Collection",
+     "titulo": "Evoluciones Prismaticas Super Premium Collection",
      "coleccion": "Prismatic Evolutions",
      "tipo": "ultra-premium-collection",
      "tipoNombre": "Ultra Premium Collection",
-     "precio": 189.9,
+     "precio": 192.9,
      "moneda": "EUR",
      "tienda": "FlashStore",
      "idioma": "es",
@@ -527,7 +527,7 @@
      "foto": "fotos/26394aeaba23de96.jpg",
      "preventa": true,
      "cardmarket": 206.73,
-     "cardmarketPct": -8,
+     "cardmarketPct": -7,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
      "desde": "2026-10-21T17:15+02:00",
