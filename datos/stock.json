@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T16:54:57",
+ "actualizado": "2026-11-30T17:00:17",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10369,27 +10369,6 @@
      "desde": "2026-11-08T18:15+01:00",
      "precioAntes": 89.99,
      "bajadaDesde": "2026-11-17T09:40+01:00"
-    },
-    {
-     "titulo": "Elite Trainer Box Delta Reign",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 79.99,
-     "moneda": "EUR",
-     "tienda": "Darizard9",
-     "idioma": "es",
-     "url": "https://www.darizard9.com/products/elite-trainer-box-delta-reign",
-     "img": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/b175fbd91be8a3e54183c84cae44ee6f.webp?v=1794492004&width=400",
-     "foto": "fotos/56f5095a966fa642.jpg",
-     "preventa": false,
-     "cardmarket": 61.42,
-     "cardmarketPct": 30,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-30T16:55+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Pokémon TCG: Delta Reign Elite Trainer Box — Spanish",
