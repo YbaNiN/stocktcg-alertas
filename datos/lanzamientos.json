@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T18:49:21",
+ "actualizado": "2026-11-30T02:33:23",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -363,7 +363,7 @@
    "fecha": null
   },
   {
-   "titulo": "ETB Caja de Entrenador Elite Dominio Delta - Español",
+   "titulo": "Pokémon Dominio Delta - Elite Trainer Box Español",
    "coleccion": "Delta Reign / Dominio Delta",
    "tipo": "etb",
    "tipoNombre": "ETB",
@@ -372,8 +372,8 @@
    "tienda": "1001TCG",
    "idioma": "es",
    "url": "https://1001tcg.com/products/products-etb-dominio-delta-delta-reign-pokemon-tcg",
-   "img": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.webp?v=1794939434&width=320",
-   "foto": "fotos/00d21a965a6b86d1.jpg",
+   "img": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050&width=320",
+   "foto": "fotos/c6a05d4e88676ac1.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
    "lanzamiento": null,
