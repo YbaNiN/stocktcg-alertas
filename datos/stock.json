@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T05:58:19",
+ "actualizado": "2026-11-30T08:48:33",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -636,6 +636,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--premium-collection",
      "desde": "2026-11-17T10:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Poster Collection Pokémon Prismatic Evolutions y Evoluciones Prismáticas — Español",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "collection-box",
+     "tipoNombre": "Collection Box",
+     "precio": 44.95,
+     "moneda": "EUR",
+     "tienda": "Kame House Cards",
+     "idioma": "es",
+     "url": "https://kamehousecards.com/products/poster-collection-pokemon-prismatic-evolutions-y-evoluciones-prismaticas?variant=51872569753938",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/606881_in_400x400.jpg",
+     "foto": "fotos/1737d716333cf472.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--collection-box",
+     "desde": "2026-11-30T08:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
