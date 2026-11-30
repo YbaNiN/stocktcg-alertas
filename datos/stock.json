@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T17:49:51",
+ "actualizado": "2026-11-30T20:19:01",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1086,27 +1086,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "POKEMON - Bundle Héroes Ascendentes - Español",
-     "coleccion": "Ascended Heroes / Héroes Ascendentes",
-     "tipo": "booster-bundle",
-     "tipoNombre": "Booster Bundle",
-     "precio": 60.0,
-     "moneda": "EUR",
-     "tienda": "Factory Cards",
-     "idioma": "es",
-     "url": "https://factorycardstcg.com/products/pokemon-bundle-heroes-ascendentes-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/668541_in_400x400.jpg",
-     "foto": "fotos/e15177c559cd820c.jpg",
-     "preventa": false,
-     "cardmarket": 66.34,
-     "cardmarketPct": -10,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-bundle",
-     "desde": "2026-11-27T00:10+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "[BF] Heroes Ascendentes Booster Bundle",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "booster-bundle",
@@ -1183,7 +1162,7 @@
      "foto": "fotos/14915d008c0537e4.jpg",
      "preventa": false,
      "cardmarket": 66.34,
-     "cardmarketPct": -10,
+     "cardmarketPct": -1,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-bundle",
      "desde": "2026-11-27T14:35+01:00",
