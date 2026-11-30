@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T00:23:33",
+ "actualizado": "2026-12-01T00:30:56",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -367,7 +367,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "[BF] Evoluciones Prismaticas Booster Bundle",
+     "titulo": "Evoluciones Prismaticas Booster Bundle",
      "coleccion": "Prismatic Evolutions",
      "tipo": "booster-bundle",
      "tipoNombre": "Booster Bundle",
@@ -787,7 +787,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "[BF] Evoluciones Prismaticas Mini Lata",
+     "titulo": "Evoluciones Prismaticas Mini Lata",
      "coleccion": "Prismatic Evolutions",
      "tipo": "mini-tin",
      "tipoNombre": "Mini Tin",
@@ -1086,7 +1086,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "[BF] Heroes Ascendentes Booster Bundle",
+     "titulo": "Heroes Ascendentes Booster Bundle",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "booster-bundle",
      "tipoNombre": "Booster Bundle",
@@ -7715,7 +7715,7 @@
    "nombre": "Llamas Obsidianas",
    "productos": [
     {
-     "titulo": "[BF] Llamas Obsidianas Caja 36",
+     "titulo": "Llamas Obsidianas Caja 36",
      "coleccion": "Obsidian Flames",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
