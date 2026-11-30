@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T17:00:17",
+ "actualizado": "2026-11-30T17:13:10",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1759,6 +1759,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-11-20T20:55+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Celebraciones 30th ETB - ESPAÑOL",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 99.95,
+     "moneda": "EUR",
+     "tienda": "Elite Store TCG",
+     "idioma": "es",
+     "url": "https://elitestoretcg.com/products/celebraciones-30th-etb-ingles",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 110.32,
+     "cardmarketPct": -9,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
+     "desde": "2026-11-30T17:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
