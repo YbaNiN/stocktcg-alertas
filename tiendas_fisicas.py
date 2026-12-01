@@ -116,6 +116,12 @@ def lugar(texto):
                     for i, p in enumerate(palabras))
 
 
+def comprobar_lectura(leidos, buscados):
+    """Que falle algún producto es normal; que fallen todos (o casi) es que la cadena no responde."""
+    if len(leidos) * 2 < len(buscados):
+        raise RuntimeError(f"solo se han podido leer {len(leidos)} de {len(buscados)} productos")
+
+
 def leer_toyplanet(cumple):
     web = Cliente()
     tiendas = {}
@@ -139,8 +145,8 @@ def leer_toyplanet(cumple):
         if len(productos) < 250:
             break
 
-    leidos = []
-    for item, filtro in [(i, f) for i in items if i["ref"] and (f := cumple(i))]:
+    leidos, buscados = [], [(i, f) for i in items if i["ref"] and (f := cumple(i))]
+    for item, filtro in buscados:
         try:
             r = web.json(f"{TOYPLANET_STOCK}/inventory/get/{urllib.parse.quote(item['ref'])}/madrid")
             detalle = r["data"]["ConsultarExistenciasReferenciaResponse"]["Results"]["DetalleExistencias"]
@@ -151,6 +157,7 @@ def leer_toyplanet(cumple):
             print(f"  (Toy Planet, {item['title'][:50]}: {e})")
             continue
         leidos.append((item, filtro, [{**tiendas[i], "uds": n} for i, n in stock.items() if i in tiendas and n > 0]))
+    comprobar_lectura(leidos, buscados)
     return leidos
 
 
@@ -175,8 +182,8 @@ def leer_toysrus(cumple):
     if not items or not ficha:
         raise RuntimeError("la página de cartas no tiene el formato esperado")
 
-    leidos = []
-    for item, filtro in [(i, f) for i in items.values() if (f := cumple(i))]:
+    leidos, buscados = [], [(i, f) for i in items.values() if (f := cumple(i))]
+    for item, filtro in buscados:
         try:
             # El mismo formulario de "Consultar tiendas" de la web: devuelve las más cercanas al centro de Madrid
             r = json.loads(web.pedir(f"{TOYSRUS}/store-pickup/{item['ref']}/pointOfServices",
@@ -193,6 +200,7 @@ def leer_toysrus(cumple):
         leidos.append((item, filtro, [
             {"id": t["name"], "nombre": "Toys R Us " + lugar(t["town"]), "direccion": limpiar(t["line1"]),
              "cp": t["postalCode"].strip(), "uds": int(t["stockLevel"] or 0)} for t in cerca if int(t["stockLevel"] or 0) > 0]))
+    comprobar_lectura(leidos, buscados)
     return leidos
 
 
