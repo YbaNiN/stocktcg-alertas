@@ -19,6 +19,8 @@ PAUSA = 0.5            # segundos entre consultas a la misma cadena
 ESPERA = 15            # segundos máximos por consulta
 LIMITE_CADENA = 75     # segundos máximos por cadena en cada lectura
 
+RECHAZOS = {401, 403, 429, 451}   # la web rechaza la consulta
+
 TOYPLANET = "https://www.toyplanet.com"
 TOYPLANET_STOCK = "https://toyplanet.lineagrafica.es/api"
 TOYSRUS = "https://www.toysrus.es"
@@ -184,6 +186,8 @@ def leer_toysrus(cumple):
             if not cerca:
                 raise ValueError("respuesta sin tiendas de Madrid")
         except Exception as e:
+            if getattr(e, "code", None) in RECHAZOS:
+                raise  # la web no quiere que se le consulte: no se insiste con el resto
             print(f"  (Toys R Us, {item['title'][:50]}: {e})")
             continue
         leidos.append((item, filtro, [
@@ -193,8 +197,24 @@ def leer_toysrus(cumple):
 
 
 # Toys R Us no atiende a los servidores de GitHub (error 451), así que no se consulta desde aquí.
-# leer_toysrus funciona desde una conexión doméstica española.
+# La lanza toysrus_local.py desde el PC.
 CADENAS = {"Toy Planet": leer_toyplanet}
+
+
+def juntar(cadena, leidos, anterior, ahora):
+    """Convierte lo leído de una cadena en {"cadenas": {cadena: hora}, "productos": {clave: producto}}. Un producto
+    que no se ha podido leer esta vez conserva lo último que se supo (hasta un día)."""
+    productos = {}
+    for item, filtro, tiendas in leidos:
+        productos[f"{cadena}|{item['ref']}"] = {
+            "cadena": cadena, "ref": item["ref"], "filtro": filtro, "titulo": item["title"], "tipo": item["fmt"],
+            "tipoNombre": item["fmtName"], "precio": item["price"], "url": item["url"], "img": item["img"],
+            "online": item["online"], "leido": ahora, "tiendas": sorted(tiendas, key=lambda t: (t["cp"], t["id"]))}
+    for k, p in ((anterior or {}).get("productos") or {}).items():
+        if p["cadena"] == cadena and k not in productos \
+                and datetime.fromisoformat(ahora) - datetime.fromisoformat(p["leido"]) < timedelta(days=1):
+            productos[k] = p
+    return {"cadenas": {cadena: ahora}, "productos": productos}
 
 
 def leer(cumple, anterior, ahora):
@@ -203,26 +223,16 @@ def leer(cumple, anterior, ahora):
     viejo = anterior or {}
     cadenas, productos = dict(viejo.get("cadenas") or {}), {}
     for cadena, funcion in CADENAS.items():
-        de_antes = {k: p for k, p in (viejo.get("productos") or {}).items() if p["cadena"] == cadena}
         try:
             leidos = funcion(cumple)
         except Exception as e:
             print(f"  ({cadena}: no se ha podido leer el stock de sus tiendas: {e})")
-            productos.update(de_antes)
+            productos.update({k: p for k, p in (viejo.get("productos") or {}).items() if p["cadena"] == cadena})
             continue
-        cadenas[cadena] = ahora
-        nuevos = {}
-        for item, filtro, tiendas in leidos:
-            nuevos[f"{cadena}|{item['ref']}"] = {
-                "cadena": cadena, "ref": item["ref"], "filtro": filtro, "titulo": item["title"], "tipo": item["fmt"],
-                "tipoNombre": item["fmtName"], "precio": item["price"], "url": item["url"], "img": item["img"],
-                "online": item["online"], "leido": ahora, "tiendas": sorted(tiendas, key=lambda t: (t["cp"], t["id"]))}
-        # Un producto que no se ha podido leer esta vez conserva lo último que se supo (hasta un día)
-        for k, p in de_antes.items():
-            if k not in nuevos and datetime.fromisoformat(ahora) - datetime.fromisoformat(p["leido"]) < timedelta(days=1):
-                nuevos[k] = p
-        productos.update(nuevos)
-        con_stock = sum(bool(p["tiendas"]) for p in nuevos.values())
+        parte = juntar(cadena, leidos, viejo, ahora)
+        cadenas.update(parte["cadenas"])
+        productos.update(parte["productos"])
+        con_stock = sum(bool(p["tiendas"]) for p in parte["productos"].values())
         print(f"{cadena} (tiendas de Madrid): {len(leidos)} productos consultados, {con_stock} con stock en alguna tienda.")
     return {"cadenas": cadenas, "productos": productos}
 
