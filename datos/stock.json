@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T16:58:07",
+ "actualizado": "2026-12-01T17:03:32",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2179,27 +2179,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-11-18T17:25+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Bundle Celebración 30° Aniversario — Español",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "booster-bundle",
-     "tipoNombre": "Booster Bundle",
-     "precio": 68.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/bundle-celebracion-30-aniversario?variant=55152837263698",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
-     "foto": "fotos/91a213f34f133eae.jpg",
-     "preventa": false,
-     "cardmarket": 62.37,
-     "cardmarketPct": 11,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
-     "desde": "2026-11-18T16:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
