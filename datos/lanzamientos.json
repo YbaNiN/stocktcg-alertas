@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T12:33:52",
+ "actualizado": "2026-12-01T13:23:53",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -155,23 +155,6 @@
    "foto": "fotos/4bf297d110ed29d1.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/30th-anniversary--collection-box",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Pokémon TCG — 30th Celebration Mini Tin | Día y Noche (Español)",
-   "coleccion": "30th Celebration / Celebración 30 Aniversario",
-   "tipo": "mini-tin",
-   "tipoNombre": "Mini Tin",
-   "precio": 15.98,
-   "moneda": "EUR",
-   "tienda": "JJCollection",
-   "idioma": "es",
-   "url": "https://jjcollection.es/products/pokemon-tcg-30th-celebration-mini-tin-dia-y-noche-espanol",
-   "img": "https://tcgplayer-cdn.tcgplayer.com/product/704186_in_400x400.jpg",
-   "foto": "fotos/bfcc5b3249610bf5.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/30th-anniversary--mini-tin",
    "lanzamiento": null,
    "fecha": null
   },
@@ -682,6 +665,23 @@
    "foto": "fotos/d93981db96b4a06f.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--blister",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Puños Fluidos Caja 36",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 189.9,
+   "moneda": "EUR",
+   "tienda": "FlashStore",
+   "idioma": "es",
+   "url": "https://flashstore.es/producto/punos-fluidos-caja-36/",
+   "img": "https://flashstore.es/wp-content/uploads/2026/12/flowing.jpg",
+   "foto": "fotos/15fc93c742be7d93.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
    "lanzamiento": null,
    "fecha": null
   },
