@@ -32,6 +32,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
+import tiendas_fisicas
+
 BASE = "https://stocktcg.net"
 STOCK_URL = f"{BASE}/stock.json"
 USER_AGENT = "stocktcg-alertas/1.0 (monitor personal; github.com/YbaNiN)"
@@ -45,6 +47,9 @@ DIAS_HISTORIAL = 120  # días de historial de precios y reposiciones que se guar
 MINUTOS_RELAMPAGO = 10  # una reposición que se agota en esto o menos cuenta como "relámpago"
 LANZAMIENTOS = DIR / "datos" / "lanzamientos.json"
 AMAZON = DIR / "datos" / "amazon.json"
+FISICAS = DIR / "datos" / "tiendas.json"
+FISICAS_CADA = timedelta(minutes=9)   # tiendas físicas: una de cada dos comprobaciones
+FISICAS_OLVIDO = timedelta(hours=2)   # una tienda que tuvo stock hace menos de esto no se vuelve a avisar
 AMAZON_CADA = timedelta(minutes=30)  # cada cuánto se vuelve a leer la página de invitaciones de Amazon
 CALENDARIO_CADA = timedelta(hours=6)  # cada cuánto se vuelve a leer el calendario de StockTCG
 DIAS_YA_LANZADO = 14                  # los lanzamientos de hace menos de esto siguen apareciendo
@@ -214,7 +219,7 @@ def cargar_filtros(anterior=None):
     return general, [a for a in todas if a.get("activa", True)], todas, de_app
 
 
-NO_SON_FILTROS = {"caducidad_clave_cronjob", "avisar_amazon"}
+NO_SON_FILTROS = {"caducidad_clave_cronjob", "avisar_amazon", "avisar_tiendas_fisicas"}
 
 
 def huella_filtros(general, todas):
@@ -316,7 +321,33 @@ def unificar_fichas(coinciden):
         if b and i.get("ppage") != b[0]:
             i = {**i, "ppage": b[0], "setName": b[1]}
         unificados.append((i, a))
-    return unificados
+    return [(separar_version(i), a) for i, a in unificados]
+
+
+def corregir_tipo(item):
+    """Algunas tiendas tienen la Ultra Premium Collection clasificada en StockTCG como Premium Collection."""
+    if item.get("fmt") == "premium-collection" and "ultra prem" in normalizar(item.get("title")):
+        return {**item, "fmt": "ultra-premium-collection", "fmtName": "Ultra Premium Collection"}
+    return item
+
+
+# La UPC del 30 Aniversario tiene dos versiones que StockTCG mezcla en la misma página
+VERSIONES_UPC_30 = {"dia": "Día (Espeon)", "espeon": "Día (Espeon)", "noche": "Noche (Umbreon)", "umbreon": "Noche (Umbreon)"}
+
+
+def separar_version(item):
+    """Da ficha propia a cada versión de la UPC del 30 Aniversario. Si el título nombra las dos
+    ("Espeon y Umbreon — Umbreon"), manda la última: es la variante de la tienda."""
+    if item.get("fmt") != "ultra-premium-collection" or "30 aniversario" not in normalizar(item.get("setName")):
+        return item
+    palabras = [p for p in normalizar(item.get("title")).split() if p in VERSIONES_UPC_30]
+    if not palabras:
+        return item
+    version = VERSIONES_UPC_30[palabras[-1]]
+    ancla = "dia" if version.startswith("D") else "noche"
+    pagina = item.get("ppage")
+    return {**item, "fmtName": f"Ultra Premium Collection {version}",
+            "ppage": f"{pagina.split('#')[0]}#{ancla}" if pagina else pagina}
 
 
 # ---------------------------------------------------------------- notificaciones
@@ -1164,6 +1195,7 @@ def comprobar(solo_resumen, anterior):
             sin_bajadas = respaldo["tocados"]
     if anterior is not None and "es_items" not in anterior:
         silenciar = silenciar | {clave(o) for o in es_items}  # primera vez con stocktcg.es: no es reposición
+    items = [corregir_tipo(i) for i in items]
     obsoletas = set(datos.get("stale_stores", []))
     print(f"Catálogo de {datos.get('ts')}: {len(items)} productos ({len(obsoletas)} tiendas sin actualizar)")
 
@@ -1281,6 +1313,7 @@ def comprobar(solo_resumen, anterior):
     if not misma_config:
         # Primera vez o filtros cambiados: resumen de lo que ya hay (y no se avisa como reposición)
         enviar_resumen(grupos, "primera ejecución" if anterior is None else "filtros cambiados")
+        vigilar_tiendas_fisicas(anterior, nuevo_estado, alertas, general, misma_config)
         return nuevo_estado
 
     favoritos, ocultas = cargar_preferencias() if eventos else (set(), set())
@@ -1288,7 +1321,84 @@ def comprobar(solo_resumen, anterior):
         eventos = [ev for ev in eventos if normalizar(ev[1]["store"]) not in ocultas]
     print(f"Avisos: {len(eventos)}")
     enviar_eventos(eventos, favoritos)
+    vigilar_tiendas_fisicas(anterior, nuevo_estado, alertas, general, misma_config)  # al final: es lo más lento
     return nuevo_estado
+
+
+# ---------------------------------------------------------------- tiendas físicas de Madrid
+
+def lineas_tiendas(tiendas, maximo=8):
+    lineas = [f"• {t['direccion']} ({t['cp'] or 'Madrid'}): {t['uds']} ud{'s' if t['uds'] > 1 else ''}" for t in tiendas[:maximo]]
+    return lineas + ([f"… y {len(tiendas) - maximo} tiendas más"] if len(tiendas) > maximo else [])
+
+
+def aviso_tienda_fisica(p, tiendas):
+    precio = f"{p['precio']:.2f}".replace(".", ",")
+    mensaje = {
+        "title": f"🏬 En tienda física: {p['filtro']} · {p['tipoNombre']}",
+        "message": "\n".join([f"{precio} € en {p['cadena']} (precio de su web)", p["titulo"],
+                              *lineas_tiendas(tiendas), "Llama antes de ir: puede estar reservado."]),
+        "click": f"{URL_LISTA}#tiendas-madrid", "priority": 4, "tags": ["department_store"],
+        "actions": [{"action": "view", "label": "Ver producto", "url": p["url"]},
+                    {"action": "view", "label": "Ver en la app", "url": f"{URL_LISTA}#tiendas-madrid"}],
+    }
+    if p.get("img"):
+        mensaje["attach"] = p["img"]
+    return mensaje
+
+
+def escribir_fisicas(fisicas):
+    """Publica el stock de tiendas físicas para la app. Si solo cambia la hora, se reescribe como mucho una vez por hora."""
+    productos = [{k: v for k, v in p.items() if k != "leido"} for p in fisicas["productos"].values() if p["tiendas"]]
+    try:
+        viejo = json.loads(FISICAS.read_text(encoding="utf-8"))
+        horas = [{cadena: hora[:13] for cadena, hora in d.items()} for d in (viejo["cadenas"], fisicas["cadenas"])]
+        if viejo["productos"] == productos and horas[0] == horas[1]:
+            return
+    except (FileNotFoundError, ValueError, KeyError):
+        pass
+    FISICAS.parent.mkdir(exist_ok=True)
+    FISICAS.write_text(json.dumps({"cadenas": fisicas["cadenas"], "productos": productos}, ensure_ascii=False, indent=1),
+                       encoding="utf-8")
+    print("datos/tiendas.json actualizado.")
+
+
+def vigilar_tiendas_fisicas(anterior, estado, alertas, general, misma_config):
+    """Lee las cadenas con tiendas en Madrid, avisa de lo que acaba de entrar y lo guarda en el estado."""
+    antes = (anterior or {}).get("fisicas")
+    estado["fisicas"] = antes
+    estado["fisicas_vistos"] = (anterior or {}).get("fisicas_vistos") or {}
+    ahora = datetime.now(MADRID)
+    try:
+        if misma_config and antes and ahora - datetime.fromisoformat(antes["ts"]) < FISICAS_CADA:
+            return
+        hora = ahora.isoformat(timespec="seconds")
+        cumple = lambda i: (a := primer_filtro(i, alertas, general)) and a.get("nombre", "sin nombre")
+        fisicas = {"ts": hora, **tiendas_fisicas.leer(cumple, antes, hora)}
+        nuevas, vistos = tiendas_fisicas.novedades(antes, fisicas, estado["fisicas_vistos"], ahora.timestamp(),
+                                                   FISICAS_OLVIDO.total_seconds())
+        escribir_fisicas(fisicas)
+        estado["fisicas"], estado["fisicas_vistos"] = fisicas, vistos
+    except Exception as e:  # sin tiendas físicas el monitor sigue funcionando
+        print(f"  (tiendas físicas: {type(e).__name__}: {e})")
+        return
+    if not general.get("avisar_tiendas_fisicas", True):
+        return
+    if not (antes or {}).get("cadenas"):
+        con_stock = [p for p in fisicas["productos"].values() if p["tiendas"]]
+        if con_stock:  # primera vez: un solo resumen
+            lineas = [f"• {p['filtro']} · {p['tipoNombre']} · {p['precio']:.2f} € · {p['cadena']} "
+                      f"({len(p['tiendas'])} tienda{'s' if len(p['tiendas']) > 1 else ''})" for p in con_stock]
+            enviar_ntfy({"title": f"🏬 Ahora en tiendas físicas de Madrid: {len(con_stock)} productos",
+                         "message": "\n".join(lineas), "click": f"{URL_LISTA}#tiendas-madrid", "tags": ["department_store"]})
+        return
+    if not misma_config or not nuevas:
+        return  # con filtros recién cambiados, lo que ya había no es una novedad
+    _, ocultas = cargar_preferencias()
+    for p, tiendas in nuevas:
+        if normalizar(p["cadena"]) not in ocultas:
+            print(f"  -> [tienda física] {p['cadena']} · {p['titulo']} · {len(tiendas)} tiendas")
+            enviar_ntfy(aviso_tienda_fisica(p, tiendas))
 
 
 # ---------------------------------------------------------------- vigilante del propio sistema
