@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T14:00:37",
+ "actualizado": "2026-12-01T14:03:08",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1990,6 +1990,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-12-01T13:40+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Booster Bundle 30 Aniversario - Español - Reserva",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "booster-bundle",
+     "tipoNombre": "Booster Bundle",
+     "precio": 49.9,
+     "moneda": "EUR",
+     "tienda": "Top Rocket Shop",
+     "idioma": "es",
+     "url": "https://toprocketshop.com/products/booster-bundle-30-aniversario-espanol-reserva",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
+     "foto": "fotos/91a213f34f133eae.jpg",
+     "preventa": true,
+     "cardmarket": 62.37,
+     "cardmarketPct": -20,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
+     "desde": "2026-12-01T14:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -7575,6 +7596,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon Escarlata y Púrpura 9 Juntos de Aventuras: Caja de Sobres (36) Español",
+     "coleccion": "Journey Together",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 207.12,
+     "moneda": "EUR",
+     "tienda": "Padis Store",
+     "idioma": "es",
+     "url": "https://www.padis-store.com/40243-escarlata-y-purpura-9-juntos-de-aventuras-caja-de-sobres-36-espanol.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/610931_in_400x400.jpg",
+     "foto": "fotos/9505a0d4ee21e438.jpg",
+     "preventa": false,
+     "cardmarket": 192.54,
+     "cardmarketPct": 8,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
+     "desde": "2026-12-01T14:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
