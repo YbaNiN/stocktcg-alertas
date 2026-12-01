@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T14:48:33",
+ "actualizado": "2026-12-01T16:19:52",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1864,27 +1864,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-11-20T20:55+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ELITE TRAINER BOX - CELEBRACIÓN 30º ANIVERSARIO [ES]",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 99.95,
-     "moneda": "EUR",
-     "tienda": "UNSOBREMAS",
-     "idioma": "es",
-     "url": "https://unsobremas.com/products/elite-trainer-box-celebraciones-30-aniversario-es",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 110.32,
-     "cardmarketPct": -9,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
-     "desde": "2026-12-01T14:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
