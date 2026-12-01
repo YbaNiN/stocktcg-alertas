@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T13:18:48",
+ "actualizado": "2026-12-01T13:29:16",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7012,27 +7012,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de 36 Sobres de Juntos de Aventuras - Español",
-     "coleccion": "Journey Together",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 174.95,
-     "moneda": "EUR",
-     "tienda": "CardZone",
-     "idioma": "es",
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-juntos-de-aventuras-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/610931_in_400x400.jpg",
-     "foto": "fotos/9505a0d4ee21e438.jpg",
-     "preventa": false,
-     "cardmarket": 192.54,
-     "cardmarketPct": -9,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Pokémon - Booster Box Juntos de Aventura 36 sobres (ESP)",
      "coleccion": "Journey Together",
      "tipo": "booster-box",
@@ -7155,6 +7134,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
      "desde": "2026-10-18T18:35+02:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja de 36 Sobres de Juntos de Aventuras - Español",
+     "coleccion": "Journey Together",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 179.95,
+     "moneda": "EUR",
+     "tienda": "CardZone",
+     "idioma": "es",
+     "url": "https://cardzone.es/products/caja-de-36-sobres-de-juntos-de-aventuras-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/610931_in_400x400.jpg",
+     "foto": "fotos/9505a0d4ee21e438.jpg",
+     "preventa": false,
+     "cardmarket": 192.54,
+     "cardmarketPct": -7,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
+     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
