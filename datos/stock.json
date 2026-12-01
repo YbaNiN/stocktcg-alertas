@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T17:30:13",
+ "actualizado": "2026-12-01T17:35:14",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2244,27 +2244,6 @@
      "desde": "2026-10-27T15:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "Bundle Celebraciones 30 Aniversario | Celebrations 30th (6 Sobres) — Español",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "booster-bundle",
-     "tipoNombre": "Booster Bundle",
-     "precio": 79.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "es",
-     "url": "https://pokemillon.com/products/bundle-30th-anniversary?variant=54195946455363",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
-     "foto": "fotos/91a213f34f133eae.jpg",
-     "preventa": false,
-     "cardmarket": 62.37,
-     "cardmarketPct": 28,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
-     "desde": "2026-11-26T21:45+01:00",
-     "precioAntes": 89.95,
-     "bajadaDesde": "2026-11-26T21:55+01:00"
     },
     {
      "titulo": "Pack 6 Sobres Pokemon 30 Aniversario Español",
@@ -10350,6 +10329,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Dominio Delta ETB - ESPAÑOL",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 66.95,
+     "moneda": "EUR",
+     "tienda": "Elite Store TCG",
+     "idioma": "es",
+     "url": "https://elitestoretcg.com/products/dominio-delta-etb-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0917/5485/6776/files/deltaetb.jpg?v=1794763186&width=400",
+     "foto": "fotos/5fc9915666c7b494.jpg",
+     "preventa": false,
+     "cardmarket": 61.42,
+     "cardmarketPct": 9,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-11-15T18:25+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Pokémon TCG – Caja de Entrenador Élite Dominio Delta – Español",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -10577,27 +10577,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-13T08:15+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Dominio Delta ETB - ESPAÑOL",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 69.95,
-     "moneda": "EUR",
-     "tienda": "Elite Store TCG",
-     "idioma": "es",
-     "url": "https://elitestoretcg.com/products/dominio-delta-etb-espanol",
-     "img": "https://cdn.shopify.com/s/files/1/0917/5485/6776/files/deltaetb.jpg?v=1794763186&width=400",
-     "foto": "fotos/5fc9915666c7b494.jpg",
-     "preventa": false,
-     "cardmarket": 61.42,
-     "cardmarketPct": 14,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-15T18:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
