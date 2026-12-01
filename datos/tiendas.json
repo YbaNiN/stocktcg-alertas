@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-02T00:05:39+01:00"
+  "Toy Planet": "2026-12-02T00:45:47+01:00"
  },
  "productos": [
   {
@@ -243,6 +243,27 @@
   },
   {
    "cadena": "Toy Planet",
+   "ref": "TPBAN010190",
+   "filtro": "Fuegos Fantasmales",
+   "titulo": "Sobre Pokémon Fuegos Fantasmales surtidos",
+   "tipo": "booster-pack",
+   "tipoNombre": "Sobre / Pack",
+   "precio": 6.99,
+   "url": "https://www.toyplanet.com/products/sobre-pokemon-fuegos-fantasmales-surtidos",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010190_1.png?v=1764371526",
+   "online": false,
+   "tiendas": [
+    {
+     "id": "211",
+     "nombre": "Toy Planet Mostoles",
+     "direccion": "C/Badajoz, 28",
+     "cp": "28931",
+     "uds": 2
+    }
+   ]
+  },
+  {
+   "cadena": "Toy Planet",
    "ref": "TPBAN010447",
    "filtro": "30 Aniversario",
    "titulo": "Pokémon TCG 30º Aniversario Caja de Entrenador Élite",
@@ -329,27 +350,6 @@
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
      "uds": 12
-    }
-   ]
-  },
-  {
-   "cadena": "Toy Planet",
-   "ref": "TPBAN010190",
-   "filtro": "Fuegos Fantasmales",
-   "titulo": "Sobre Pokémon Fuegos Fantasmales surtidos",
-   "tipo": "booster-pack",
-   "tipoNombre": "Sobre / Pack",
-   "precio": 6.99,
-   "url": "https://www.toyplanet.com/products/sobre-pokemon-fuegos-fantasmales-surtidos",
-   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010190_1.png?v=1764371526",
-   "online": false,
-   "tiendas": [
-    {
-     "id": "211",
-     "nombre": "Toy Planet Mostoles",
-     "direccion": "C/Badajoz, 28",
-     "cp": "28931",
-     "uds": 2
     }
    ]
   }
