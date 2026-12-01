@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T11:39:57",
+ "actualizado": "2026-12-01T12:39:24",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -8412,7 +8412,7 @@
      "coleccion": "Obsidian Flames",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
-     "precio": 209.99,
+     "precio": 204.99,
      "moneda": "EUR",
      "tienda": "TodoHits",
      "idioma": "es",
@@ -8421,7 +8421,7 @@
      "foto": "fotos/1ae5b73e408870a6.jpg",
      "preventa": false,
      "cardmarket": 226.04,
-     "cardmarketPct": -7,
+     "cardmarketPct": -9,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
      "desde": null,
