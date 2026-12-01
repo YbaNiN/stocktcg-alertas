@@ -46,4 +46,4 @@ Pestaña **Actions** → **Vigilar stock** → menú `···` → **Disable work
   sirve para saber qué se ha repuesto en las tiendas que no se dejan leer. Si alguna página falla, esa
   comprobación se queda con lo anterior.
 - **Tiendas físicas de Madrid** (`tiendas_fisicas.py`): cada 10 minutos consulta el stock por tienda de Toy Planet de los productos que cumplen tus filtros y avisa cuando entran unidades. Se desactiva con `avisar_tiendas_fisicas = false` en `[general]`.
-- **Toys R Us** (`toysrus_local.py`): igual, pero desde el PC, porque no atiende a los servidores de GitHub. La lanza cada 10 minutos la tarea de Windows "Stock TCG - Toys R Us"; registro en `estado/toysrus.log`.
+- **Toys R Us** (`toysrus_local.py`): igual, pero desde el PC, porque no atiende a los servidores de GitHub. La lanza cada 10 minutos la tarea de Windows "Stock TCG - Toys R Us"; registro en `estado/toysrus.log`. El PC manda el stock al monitor por un canal privado de ntfy (`canal_pc.py`) para que salga en la app; el monitor avisa si pasa 2 horas sin noticias (de 10 a 22 h) y el PC avisa si Toys R Us no responde.

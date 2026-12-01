@@ -32,6 +32,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
+import canal_pc
 import tiendas_fisicas
 
 BASE = "https://stocktcg.net"
@@ -49,6 +50,9 @@ LANZAMIENTOS = DIR / "datos" / "lanzamientos.json"
 AMAZON = DIR / "datos" / "amazon.json"
 FISICAS = DIR / "datos" / "tiendas.json"
 FISICAS_CADA = timedelta(minutes=9)   # tiendas físicas: una de cada dos comprobaciones
+PC_CADENA, PC_WEB = "Toys R Us", tiendas_fisicas.TOYSRUS  # lo que consulta el PC (toysrus_local.py)
+PC_CALLADO = timedelta(hours=2)       # sin noticias del PC durante esto = ha dejado de consultar
+PC_HORARIO = range(10, 22)            # solo se avisa de ello en horario de tienda
 FISICAS_OLVIDO = timedelta(hours=2)   # una tienda que tuvo stock hace menos de esto no se vuelve a avisar
 AMAZON_CADA = timedelta(minutes=30)  # cada cuánto se vuelve a leer la página de invitaciones de Amazon
 CALENDARIO_CADA = timedelta(hours=6)  # cada cuánto se vuelve a leer el calendario de StockTCG
@@ -1313,7 +1317,7 @@ def comprobar(solo_resumen, anterior):
     if not misma_config:
         # Primera vez o filtros cambiados: resumen de lo que ya hay (y no se avisa como reposición)
         enviar_resumen(grupos, "primera ejecución" if anterior is None else "filtros cambiados")
-        vigilar_tiendas_fisicas(anterior, nuevo_estado, alertas, general, misma_config)
+        tiendas_de_madrid(anterior, nuevo_estado, alertas, general, misma_config)
         return nuevo_estado
 
     favoritos, ocultas = cargar_preferencias() if eventos else (set(), set())
@@ -1321,7 +1325,7 @@ def comprobar(solo_resumen, anterior):
         eventos = [ev for ev in eventos if normalizar(ev[1]["store"]) not in ocultas]
     print(f"Avisos: {len(eventos)}")
     enviar_eventos(eventos, favoritos)
-    vigilar_tiendas_fisicas(anterior, nuevo_estado, alertas, general, misma_config)  # al final: es lo más lento
+    tiendas_de_madrid(anterior, nuevo_estado, alertas, general, misma_config)  # al final: es lo más lento
     return nuevo_estado
 
 
@@ -1347,9 +1351,12 @@ def aviso_tienda_fisica(p, tiendas):
     return mensaje
 
 
-def escribir_fisicas(fisicas):
-    """Publica el stock de tiendas físicas para la app. Si solo cambia la hora, se reescribe como mucho una vez por hora."""
+def escribir_fisicas(fisicas, del_pc=()):
+    """Publica el stock de tiendas físicas para la app. Si solo cambia la hora, se reescribe como mucho una vez por hora.
+    De lo que manda el PC no se publica la hora: el repositorio es público y se vería cuándo está encendido."""
+    fisicas = fisicas or {"cadenas": {}, "productos": {}}
     productos = [{k: v for k, v in p.items() if k != "leido"} for p in fisicas["productos"].values() if p["tiendas"]]
+    productos += [p for p in del_pc if p["tiendas"]]
     try:
         viejo = json.loads(FISICAS.read_text(encoding="utf-8"))
         horas = [{cadena: hora[:13] for cadena, hora in d.items()} for d in (viejo["cadenas"], fisicas["cadenas"])]
@@ -1361,6 +1368,52 @@ def escribir_fisicas(fisicas):
     FISICAS.write_text(json.dumps({"cadenas": fisicas["cadenas"], "productos": productos}, ensure_ascii=False, indent=1),
                        encoding="utf-8")
     print("datos/tiendas.json actualizado.")
+
+
+def vigilar_pc(anterior, estado, general):
+    """Recoge lo que manda el PC (Toys R Us) y avisa si deja de mandarlo. Devuelve sus productos, si son recientes."""
+    pc = dict((anterior or {}).get("pc") or {})
+    estado["pc"] = pc
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        return []
+    ahora = datetime.now(MADRID)
+    try:
+        ultimo = canal_pc.recibir(topic, PC_CADENA, PC_WEB)
+    except Exception as e:  # sin respuesta no se sabe nada del PC: ni se avisa ni se tira lo que había
+        print(f"  (canal del PC: {type(e).__name__})")
+        ultimo, sin_respuesta = None, True
+    else:
+        sin_respuesta = False
+    if ultimo and ultimo[0] >= pc.get("latido", 0):
+        pc["latido"], pc["productos"] = ultimo
+    if not pc.get("latido"):
+        return []
+    callado = ahora.timestamp() - pc["latido"] > PC_CALLADO.total_seconds()
+    if general.get("avisar_tiendas_fisicas", True):
+        if callado and not sin_respuesta and not pc.get("avisado") and ahora.hour in PC_HORARIO:
+            pc["avisado"] = True
+            enviar_ntfy({"title": "💤 Tu PC ha dejado de consultar Toys R Us",
+                         "message": "Llevo 2 horas sin noticias. Si está apagado o suspendido es normal: seguirá solo al "
+                                    "encenderlo. Si está encendido, mira la tarea \"Stock TCG - Toys R Us\" en el "
+                                    "Programador de tareas de Windows. El resto del monitor sigue funcionando.",
+                         "priority": 2, "tags": ["zzz"]})
+        elif not callado and pc.get("avisado"):
+            enviar_ntfy({"title": "✅ Tu PC vuelve a consultar Toys R Us", "message": "Vigilancia de sus tiendas de Madrid en marcha.",
+                         "priority": 2, "tags": ["white_check_mark"]})
+    if not callado:
+        pc.pop("avisado", None)
+    return [] if callado else pc.get("productos") or []
+
+
+def tiendas_de_madrid(anterior, estado, alertas, general, misma_config):
+    """Todo lo de tiendas físicas. Nada de lo que falle aquí puede tirar el resto del monitor."""
+    vigilar_tiendas_fisicas(anterior, estado, alertas, general, misma_config)
+    try:
+        activos = {a.get("nombre", "sin nombre") for a in alertas}
+        escribir_fisicas(estado.get("fisicas"), [p for p in vigilar_pc(anterior, estado, general) if p["filtro"] in activos])
+    except Exception as e:
+        print(f"  (tiendas físicas: {type(e).__name__}: {e})")
 
 
 def vigilar_tiendas_fisicas(anterior, estado, alertas, general, misma_config):
@@ -1377,7 +1430,6 @@ def vigilar_tiendas_fisicas(anterior, estado, alertas, general, misma_config):
         fisicas = {"ts": hora, **tiendas_fisicas.leer(cumple, antes, hora)}
         nuevas, vistos = tiendas_fisicas.novedades(antes, fisicas, estado["fisicas_vistos"], ahora.timestamp(),
                                                    FISICAS_OLVIDO.total_seconds())
-        escribir_fisicas(fisicas)
         estado["fisicas"], estado["fisicas_vistos"] = fisicas, vistos
     except Exception as e:  # sin tiendas físicas el monitor sigue funcionando
         print(f"  (tiendas físicas: {type(e).__name__}: {e})")

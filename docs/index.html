@@ -1001,7 +1001,8 @@ function pintarFisicas() {
   sec.hidden = !lista.length;
   if (!lista.length) { sec.innerHTML = ""; return; }
   const abiertas = new Set([...sec.querySelectorAll("details[open]")].map((d) => d.dataset.fisica));
-  const leido = Object.entries(estado.fisicas.cadenas).map(([c, h]) => `${c}, ${hace(h)}`).join(" · ");
+  // Las cadenas que consulta el PC no publican su hora; el monitor las retira si deja de recibir datos
+  const leido = [...new Set(lista.map((p) => p.cadena))].map((c) => `${c}, ${estado.fisicas.cadenas[c] ? hace(estado.fisicas.cadenas[c]) : "en las últimas horas"}`).join(" · ");
   sec.innerHTML = `<div class="seccion-cab"><h2 id="t-fisicas">En tiendas de Madrid</h2><span class="cuenta num">${lista.length} ${lista.length === 1 ? "producto" : "productos"}</span></div>
     <p class="texto-vista" style="margin:0 0 4px">Tiendas físicas con unidades. Llama antes de ir: puede estar reservado.</p>
     ${lista.map(filaFisica).join("")}
