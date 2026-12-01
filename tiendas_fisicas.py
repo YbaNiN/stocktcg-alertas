@@ -1,4 +1,4 @@
-"""Stock en las tiendas físicas de Madrid de las cadenas que lo publican: Toy Planet y Toys R Us.
+"""Stock en las tiendas físicas de Madrid de las cadenas que lo publican. Ahora: Toy Planet.
 
 Solo se consultan los productos que cumplen algún filtro. El programa se identifica como lo que es y
 va despacio; si una cadena no responde, se conserva lo último leído (así no hay falsos avisos).
@@ -192,7 +192,9 @@ def leer_toysrus(cumple):
     return leidos
 
 
-CADENAS = {"Toy Planet": leer_toyplanet, "Toys R Us": leer_toysrus}
+# Toys R Us no atiende a los servidores de GitHub (error 451), así que no se consulta desde aquí.
+# leer_toysrus funciona desde una conexión doméstica española.
+CADENAS = {"Toy Planet": leer_toyplanet}
 
 
 def leer(cumple, anterior, ahora):
