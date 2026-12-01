@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T16:48:14",
+ "actualizado": "2026-12-01T16:58:07",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -4856,6 +4856,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": "2026-12-01T02:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja cartas Pokémon ETB Equlibrio Perfecto en Español",
+     "coleccion": "Perfect Order / Equilibrio Perfecto",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 62.96,
+     "moneda": "EUR",
+     "tienda": "StarGeek",
+     "idioma": "es",
+     "url": "https://www.stargeek.es/equilibrio-perfecto-cartas-pokemon-sobres-blister-y-cajas-oficiales/caja-cartas-pokemon-etb-equlibrio-perfecto-en-espanol.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672401_in_400x400.jpg",
+     "foto": "fotos/6cb54c5c3b7d16c3.jpg",
+     "preventa": false,
+     "cardmarket": 60.6,
+     "cardmarketPct": 4,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
+     "desde": "2026-12-01T17:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
