@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T02:34:55",
+ "actualizado": "2026-12-02T02:39:42",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3024,27 +3024,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Booster Box Caos Creciente – Pokémon Español",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 215.0,
-     "moneda": "EUR",
-     "tienda": "La Cueva Roja",
-     "idioma": "es",
-     "url": "https://lacuevaroja.com/pokemon-tcg/pokemon-tcg-caos-creciente-booster-box-36-sobres-esp",
-     "img": "https://wsrv.nl/?url=https%3A%2F%2Felultimobooster.com%2Fwp-content%2Fuploads%2F2026%2F05%2F4.webp&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Felultimobooster.com%2Fwp-content%2Fuploads%2F2026%2F05%2F4.webp",
-     "foto": "fotos/bdc2818b70615cf4.jpg",
-     "preventa": false,
-     "cardmarket": 170.34,
-     "cardmarketPct": -6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-box",
-     "desde": "2026-11-17T14:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
