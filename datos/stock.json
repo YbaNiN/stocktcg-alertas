@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T13:23:36",
+ "actualizado": "2026-12-02T13:28:46",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1805,27 +1805,6 @@
    "nombre": "30 Aniversario",
    "productos": [
     {
-     "titulo": "30 Aniversario ETB",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 0.0,
-     "moneda": "EUR",
-     "tienda": "BimbaCards",
-     "idioma": "es",
-     "url": "https://bimbacards.com/pokemon/etb-30-aniversario/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 106.84,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
-     "desde": "2026-11-20T20:55+01:00",
-     "precioAntes": 99.9,
-     "bajadaDesde": "2026-12-02T13:25+01:00"
-    },
-    {
      "titulo": "ETB POKEMON 30TH CELEBRACIONES ELITE TRAINER BOX (ESPAÑOL)",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
@@ -1866,6 +1845,27 @@
      "desde": "2026-12-01T13:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
+    },
+    {
+     "titulo": "30 Aniversario ETB",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 94.9,
+     "moneda": "EUR",
+     "tienda": "BimbaCards",
+     "idioma": "es",
+     "url": "https://bimbacards.com/pokemon/etb-30-aniversario/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 106.84,
+     "cardmarketPct": -11,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
+     "desde": "2026-11-20T20:55+01:00",
+     "precioAntes": 99.9,
+     "bajadaDesde": "2026-12-02T13:25+01:00"
     },
     {
      "titulo": "Celebraciones 30th ETB",
