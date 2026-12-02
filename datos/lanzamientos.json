@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T18:07:54",
+ "actualizado": "2026-12-02T18:33:24",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -410,6 +410,23 @@
    "foto": "fotos/dbab981209708c75.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Wonderful Waters Mini Lata",
+   "coleccion": "Mega Evolution",
+   "tipo": "mini-tin",
+   "tipoNombre": "Mini Tin",
+   "precio": 13.9,
+   "moneda": "EUR",
+   "tienda": "FlashStore",
+   "idioma": "es",
+   "url": "https://flashstore.es/producto/wonderful-waters-mini-lata/",
+   "img": "https://flashstore.es/wp-content/uploads/2026/12/wonderf.jpg",
+   "foto": "fotos/139b09192ad82863.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/mega-evolution--mini-tin",
    "lanzamiento": null,
    "fecha": null
   },

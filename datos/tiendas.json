@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-02T18:05:42+01:00"
+  "Toy Planet": "2026-12-02T18:35:39+01:00"
  },
  "productos": [
   {
@@ -104,7 +104,7 @@
      "nombre": "Toy Planet Villalba",
      "direccion": "C.C. los Valles",
      "cp": "28400",
-     "uds": 2
+     "uds": 1
     },
     {
      "id": "324",
