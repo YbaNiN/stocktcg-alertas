@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T19:08:09",
+ "actualizado": "2026-12-02T19:40:35",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -393,23 +393,6 @@
    "foto": "fotos/743e25f95b7b4d36.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/first-partner--collection-box",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "POKEMON - Blister 3 Sobres Fuegos Fantasmales — Español",
-   "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
-   "tipo": "blister",
-   "tipoNombre": "Blister",
-   "precio": 25.0,
-   "moneda": "EUR",
-   "tienda": "Factory Cards",
-   "idioma": "es",
-   "url": "https://factorycardstcg.com/products/blister-3-sobres-pokemon-megaevolucion-ingles?variant=57009759158537",
-   "img": "https://tcgplayer-cdn.tcgplayer.com/product/654156_in_400x400.jpg",
-   "foto": "fotos/dbab981209708c75.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
    "lanzamiento": null,
    "fecha": null
   },
