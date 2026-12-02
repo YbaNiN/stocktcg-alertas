@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T20:02:41",
+ "actualizado": "2026-12-02T21:30:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3953,27 +3953,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
      "desde": "2026-11-27T10:25+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja 36 sobres Pokémon Equilibrio Perfecto y Perfect Order — Español",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 154.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/caja-36-sobres-pokemon-fuegos-fantasmales-y-phantasmal-flames-copia?variant=53068161515858",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672394_in_400x400.jpg",
-     "foto": "fotos/a28fe6709aa672ea.jpg",
-     "preventa": false,
-     "cardmarket": 175.04,
-     "cardmarketPct": -11,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
-     "desde": "2026-11-08T23:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
