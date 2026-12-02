@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T14:53:15",
+ "actualizado": "2026-12-02T15:48:28",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -169,27 +169,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--tin",
      "desde": "2026-10-23T17:40+02:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Blister con 3 sobres + Promo Sneasel - Megaevolución Fuegos Fantasmales - Castellano",
-     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
-     "tipo": "blister",
-     "tipoNombre": "Blister",
-     "precio": 18.99,
-     "moneda": "EUR",
-     "tienda": "Alfriki",
-     "idioma": "es",
-     "url": "https://alfriki.com/products/blister-con-3-sobres-promo-weavile-megaevolucion-fuegos-fantasmales-castellano-copia",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654156_in_400x400.jpg",
-     "foto": "fotos/dbab981209708c75.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
