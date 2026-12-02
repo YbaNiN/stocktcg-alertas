@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-02T15:05:42+01:00"
+  "Toy Planet": "2026-12-02T15:15:48+01:00"
  },
  "productos": [
   {
@@ -111,7 +111,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
-     "uds": 8
+     "uds": 7
     },
     {
      "id": "356",
@@ -167,7 +167,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 9
+     "uds": 7
     },
     {
      "id": "459",
