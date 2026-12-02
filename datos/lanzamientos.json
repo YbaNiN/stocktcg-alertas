@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T20:14:56",
+ "actualizado": "2026-12-02T21:38:04",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -359,23 +359,6 @@
    "foto": "fotos/1dfb925feb6cd9ea.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Pokémon - First Partner Serie III (Reserva)",
-   "coleccion": "First Partner",
-   "tipo": "blister",
-   "tipoNombre": "Blister",
-   "precio": 29.9,
-   "moneda": "EUR",
-   "tienda": "Solo Hits",
-   "idioma": "es",
-   "url": "https://solohits.es/products/pokemon-first-partner-serie-iii-reserva",
-   "img": "https://cdn.shopify.com/s/files/1/0827/7537/6217/files/primercompaneroseries3.png?v=1785855404&width=400",
-   "foto": "fotos/e172b23785884e65.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/first-partner--blister",
    "lanzamiento": null,
    "fecha": null
   },
