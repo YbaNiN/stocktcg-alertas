@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T21:38:04",
+ "actualizado": "2026-12-02T21:58:53",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -308,23 +308,6 @@
    "foto": "fotos/c650ce5ba6f3030c.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Pokémon TCG - Delta Reign - Elite Trainer Box (Inglés y Español) — Español",
-   "coleccion": "Delta Reign / Dominio Delta",
-   "tipo": "etb",
-   "tipoNombre": "ETB",
-   "precio": 64.99,
-   "moneda": "EUR",
-   "tienda": "JJCollection",
-   "idioma": "es",
-   "url": "https://jjcollection.es/products/pokemon-tcg-etb-delta?variant=55932595175753",
-   "img": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/1-etb-Photoroom.webp?v=1794303363&width=400",
-   "foto": "fotos/7a7718c6a299c0bc.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
    "lanzamiento": null,
    "fecha": null
   },
