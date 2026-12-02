@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T18:33:24",
+ "actualizado": "2026-12-02T18:48:55",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -784,6 +784,23 @@
    "foto": "fotos/155e6ea4f62908bf.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-pack",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Pokemon Day 2027 Collection",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "collection-box",
+   "tipoNombre": "Collection Box",
+   "precio": 29.9,
+   "moneda": "EUR",
+   "tienda": "FlashStore",
+   "idioma": "es",
+   "url": "https://flashstore.es/producto/pokemon-day-2027-collection/",
+   "img": "https://flashstore.es/wp-content/uploads/2026/12/day.jpg",
+   "foto": "fotos/27ca74895059bcbc.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--collection-box",
    "lanzamiento": null,
    "fecha": null
   },
