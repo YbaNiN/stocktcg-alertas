@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T10:08:59",
+ "actualizado": "2026-12-02T10:14:19",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2472,27 +2472,6 @@
      "cardmarketPct": 22,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2026-12-02T01:25+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Celebraciones 30th Ultra Premium Collection Umbreon",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 399.9,
-     "moneda": "EUR",
-     "tienda": "FlashStore",
-     "idioma": "es",
-     "url": "https://flashstore.es/producto/celebraciones-30th-ultra-premium-collection-umbreon/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 328.49,
-     "cardmarketPct": 22,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
      "desde": "2026-12-02T01:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
@@ -9695,27 +9674,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": "2026-11-15T18:30+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Dominio Delta Caja 36",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 189.9,
-     "moneda": "EUR",
-     "tienda": "FlashStore",
-     "idioma": "es",
-     "url": "https://flashstore.es/producto/dominio-delta-caja-36/",
-     "img": "https://flashstore.es/wp-content/uploads/2026/08/delta36.jpg",
-     "foto": "fotos/010323b3e06ae889.jpg",
-     "preventa": false,
-     "cardmarket": 160.49,
-     "cardmarketPct": 18,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-11-18T22:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
