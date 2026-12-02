@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T18:05:29",
+ "actualizado": "2026-12-02T18:07:54",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -699,6 +699,23 @@
    "foto": "fotos/cec57937720ba33a.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Puños Fluidos Booster Bundle",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 39.9,
+   "moneda": "EUR",
+   "tienda": "FlashStore",
+   "idioma": "es",
+   "url": "https://flashstore.es/producto/punos-fluidos-booster-bundle/",
+   "img": "https://flashstore.es/wp-content/uploads/2026/12/flowingfist.jpg",
+   "foto": "fotos/524a866eb76e7771.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-bundle",
    "lanzamiento": null,
    "fecha": null
   },
