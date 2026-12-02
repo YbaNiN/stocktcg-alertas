@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T11:55:27",
+ "actualizado": "2026-12-02T12:49:28",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7997,6 +7997,27 @@
      "desde": "2026-11-08T02:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
+    },
+    {
+     "titulo": "Juntos de Aventuras ETB",
+     "coleccion": "Journey Together",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 109.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/juntos-de-aventuras-etb/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/610930_in_400x400.jpg",
+     "foto": "fotos/2c20869632992538.jpg",
+     "preventa": false,
+     "cardmarket": 87.49,
+     "cardmarketPct": 26,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/journey-together--etb",
+     "desde": "2026-12-02T12:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     }
    ]
   },
@@ -8887,6 +8908,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Llamas Obsidianas ETB",
+     "coleccion": "Obsidian Flames",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 209.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/llamas-obsidianas-etb/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/501264_in_400x400.jpg",
+     "foto": "fotos/5ee03bd88bde175e.jpg",
+     "preventa": false,
+     "cardmarket": 195.71,
+     "cardmarketPct": 7,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/obsidian-flames--etb",
+     "desde": "2026-12-02T12:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
