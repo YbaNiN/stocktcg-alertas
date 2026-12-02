@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T11:00:04",
+ "actualizado": "2026-12-02T11:34:06",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2305,27 +2305,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-11-27T09:05+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "UPC POKEMON ULTRA PREMIUM COLLECTION 30TH CELEBRATIONS (ESPAÑOL) — UPC ESPEON DAY",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 349.9,
-     "moneda": "EUR",
-     "tienda": "SunnyStore",
-     "idioma": "es",
-     "url": "https://sunnystore.es/products/upc-pokemon-ultra-premium-collection-30th-celebrations-espanol?variant=57083039154562",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 328.49,
-     "cardmarketPct": 7,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2026-12-02T09:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
