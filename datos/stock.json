@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T16:00:58",
+ "actualizado": "2026-12-03T17:08:40",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6877,6 +6877,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
      "desde": "2026-11-10T02:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "PKM – Mega Evolution: Pitch Black – Elite Trainer Box",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 79.95,
+     "moneda": "EUR",
+     "tienda": "Júpiter Juegos",
+     "idioma": "es",
+     "url": "https://jupiterjuegos.com/producto/pkm-mega-evolution-pitch-black-elite-trainer-box/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+     "foto": "fotos/0a158a6c5402619f.jpg",
+     "preventa": false,
+     "cardmarket": 61.28,
+     "cardmarketPct": 30,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
+     "desde": "2026-12-03T17:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
