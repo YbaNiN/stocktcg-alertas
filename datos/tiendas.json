@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-03T12:05:41+01:00"
+  "Toy Planet": "2026-12-03T12:15:50+01:00"
  },
  "productos": [
   {
@@ -167,7 +167,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 45
+     "uds": 37
     },
     {
      "id": "456",
@@ -210,6 +210,13 @@
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
      "uds": 6
+    },
+    {
+     "id": "211",
+     "nombre": "Toy Planet Mostoles",
+     "direccion": "C/Badajoz, 28",
+     "cp": "28931",
+     "uds": 8
     }
    ]
   },
@@ -238,13 +245,6 @@
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
      "uds": 2
-    },
-    {
-     "id": "356",
-     "nombre": "Toy Planet Alcorcón",
-     "direccion": "C.C. Tres Aguas",
-     "cp": "28922",
-     "uds": 1
     }
    ]
   },
@@ -300,7 +300,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 103
+     "uds": 92
     },
     {
      "id": "456",
@@ -343,6 +343,13 @@
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
      "uds": 12
+    },
+    {
+     "id": "211",
+     "nombre": "Toy Planet Mostoles",
+     "direccion": "C/Badajoz, 28",
+     "cp": "28931",
+     "uds": 11
     }
    ]
   },
