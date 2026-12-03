@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T17:08:40",
+ "actualizado": "2026-12-03T17:23:59",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6963,27 +6963,6 @@
      "desde": "2026-12-01T22:45+01:00",
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja Entrenador Elite Pokemon Oscuridad Absoluta Espanol",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 89.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-oscuridad-absoluta-espanol-91946.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 61.28,
-     "cardmarketPct": 47,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-     "desde": "2026-11-27T17:40+01:00",
-     "precioAntes": 104.95,
-     "bajadaDesde": "2026-12-02T17:20+01:00"
     },
     {
      "titulo": "ETB Estuche Cartas Entrenador Elite Expansion Megaevolucion Oscuridad Absoluta Pokemon Espanol",
