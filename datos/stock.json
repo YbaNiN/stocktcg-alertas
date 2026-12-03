@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T21:35:25",
+ "actualizado": "2026-12-03T21:48:06",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -342,6 +342,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--etb",
      "desde": "2026-10-21T20:35+02:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Evoluciones Prismáticas | Élite Prismatic Evolution — Español",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 269.9,
+     "moneda": "EUR",
+     "tienda": "Pokemillon",
+     "idioma": "es",
+     "url": "https://pokemillon.com/products/etb-prismatic-evolution?variant=53572608328003",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/593355_in_400x400.jpg",
+     "foto": "fotos/98c0e250c082a672.jpg",
+     "preventa": false,
+     "cardmarket": 132.74,
+     "cardmarketPct": 103,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--etb",
+     "desde": "2026-12-03T21:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
