@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-03T21:15:50+01:00"
+  "Toy Planet": "2026-12-03T21:35:41+01:00"
  },
  "productos": [
   {
@@ -83,7 +83,7 @@
      "nombre": "Toy Planet Majadahonda",
      "direccion": "C.C. EQUINOCCIO. C/La Fresa, 2",
      "cp": "28222",
-     "uds": 3
+     "uds": 2
     },
     {
      "id": "405",
