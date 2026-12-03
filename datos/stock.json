@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T12:45:24",
+ "actualizado": "2026-12-03T13:09:24",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3553,6 +3553,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Pokémon TCG: Chaos Rising Elite Trainer Box — Spanish",
+     "coleccion": "Chaos Rising / Caos Creciente",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 65.0,
+     "moneda": "EUR",
+     "tienda": "Universe TCG",
+     "idioma": "es",
+     "url": "https://universetcg.com/products/pokemon-tcg-caos-creciente-elite-trainer-box-spanish?variant=55616506724693",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
+     "foto": "fotos/e6d5c1e6ca551409.jpg",
+     "preventa": false,
+     "cardmarket": 58.57,
+     "cardmarketPct": 11,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
+     "desde": "2026-12-03T13:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Caja de Entrenador Elite Mega Evolución - Caos Creciente ESPAÑOL",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
@@ -6165,6 +6186,27 @@
      "desde": null,
      "precioAntes": 66.45,
      "bajadaDesde": "2026-11-27T07:10+01:00"
+    },
+    {
+     "titulo": "Pokémon TCG: Pitch Black Elite Trainer Box — Spanish",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.9,
+     "moneda": "EUR",
+     "tienda": "Universe TCG",
+     "idioma": "es",
+     "url": "https://universetcg.com/products/pokemon-tcg-mega-evolution-oscuridad-absoluta-elite-trainer-box-spanish?variant=55616506757461",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+     "foto": "fotos/0a158a6c5402619f.jpg",
+     "preventa": false,
+     "cardmarket": 61.28,
+     "cardmarketPct": 6,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
+     "desde": "2026-12-03T13:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "ETB de Oscuridad Absoluta - Español.",
