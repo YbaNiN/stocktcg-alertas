@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T12:45:24",
+ "actualizado": "2026-12-03T17:30:51",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -631,6 +631,23 @@
    "foto": "fotos/d93981db96b4a06f.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--blister",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Puños fluidos Caja 18",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 84.9,
+   "moneda": "EUR",
+   "tienda": "FlashStore",
+   "idioma": "es",
+   "url": "https://flashstore.es/producto/punos-fluidos-caja-18/",
+   "img": "https://flashstore.es/wp-content/uploads/2026/12/flowing18.jpg",
+   "foto": "fotos/4132e7409e34abf8.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
    "lanzamiento": null,
    "fecha": null
   },
