@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T15:13:58",
+ "actualizado": "2026-12-03T15:34:14",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1741,27 +1741,6 @@
   {
    "nombre": "30 Aniversario",
    "productos": [
-    {
-     "titulo": "ETB POKEMON 30TH CELEBRACIONES ELITE TRAINER BOX (ESPAÑOL)",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 84.9,
-     "moneda": "EUR",
-     "tienda": "SunnyStore",
-     "idioma": "es",
-     "url": "https://sunnystore.es/products/etb-pokemon-3oth-celebraciones-elite-trainer-box-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 105.85,
-     "cardmarketPct": -20,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
-     "desde": "2026-12-02T09:31+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
     {
      "titulo": "Pokemon TCG: 30 Aniversario – Caja de Entrenador de Élite (Español)",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",

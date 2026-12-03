@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-03T15:05:39+01:00"
+  "Toy Planet": "2026-12-03T15:35:41+01:00"
  },
  "productos": [
   {
@@ -329,13 +329,6 @@
      "direccion": "C.C. Espacio Torrelodones",
      "cp": "28250",
      "uds": 2
-    },
-    {
-     "id": "284",
-     "nombre": "Toy Planet Villalba",
-     "direccion": "C.C. los Valles",
-     "cp": "28400",
-     "uds": 1
     },
     {
      "id": "324",
