@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T13:55:26",
+ "actualizado": "2026-12-03T14:29:07",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -5953,6 +5953,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "PKM – Mega Evolution Pitch Black – Booster Pack Display (36)",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 225.0,
+     "moneda": "EUR",
+     "tienda": "Júpiter Juegos",
+     "idioma": "es",
+     "url": "https://jupiterjuegos.com/producto/pkm-mega-evolution-pitch-black-booster-pack-display-36/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
+     "foto": "fotos/2d95d5c132a0c8f0.jpg",
+     "preventa": false,
+     "cardmarket": 164.76,
+     "cardmarketPct": 37,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
+     "desde": "2026-12-03T14:30+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
