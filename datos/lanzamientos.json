@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T21:58:53",
+ "actualizado": "2026-12-03T09:19:55",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -359,23 +359,6 @@
    "foto": "fotos/743e25f95b7b4d36.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/first-partner--collection-box",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Pokemon TCG: Valentine’s Box",
-   "coleccion": "Mega Evolution",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 75.9,
-   "moneda": "EUR",
-   "tienda": "FlashStore",
-   "idioma": "es",
-   "url": "https://flashstore.es/producto/pokemon-tcg-valentines-box/",
-   "img": "https://tcgplayer-cdn.tcgplayer.com/product/668536_in_400x400.jpg",
-   "foto": "fotos/b81141e52490c325.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/mega-evolution--collection-box",
    "lanzamiento": null,
    "fecha": null
   },
