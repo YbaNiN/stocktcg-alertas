@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-03T11:05:41+01:00"
+  "Toy Planet": "2026-12-03T11:15:57+01:00"
  },
  "productos": [
   {
@@ -149,6 +149,13 @@
      "uds": 6
     },
     {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 8
+    },
+    {
      "id": "161",
      "nombre": "Toy Planet Madrid",
      "direccion": "C/Edgard Neville, 20",
@@ -160,7 +167,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 53
+     "uds": 45
     },
     {
      "id": "456",
@@ -268,6 +275,13 @@
      "uds": 8
     },
     {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 8
+    },
+    {
      "id": "161",
      "nombre": "Toy Planet Madrid",
      "direccion": "C/Edgard Neville, 20",
@@ -286,7 +300,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 112
+     "uds": 103
     },
     {
      "id": "456",
