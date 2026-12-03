@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T12:23:14",
+ "actualizado": "2026-12-03T12:33:13",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -9300,6 +9300,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Dominio Delta Caja 36",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 189.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/dominio-delta-caja-36/",
+     "img": "https://flashstore.es/wp-content/uploads/2026/08/delta36.jpg",
+     "foto": "fotos/010323b3e06ae889.jpg",
+     "preventa": false,
+     "cardmarket": 160.76,
+     "cardmarketPct": 18,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-12-03T12:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Caja de 36 Sobres de Dominio Delta - Booster Box Pokémon Español",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
@@ -10283,6 +10304,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-08T19:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Dominio Delta ETB",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 69.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/dominio-delta-etb/",
+     "img": "https://flashstore.es/wp-content/uploads/2026/08/deltaetb.jpg",
+     "foto": "fotos/a33b85bcbc70db5e.jpg",
+     "preventa": false,
+     "cardmarket": 63.41,
+     "cardmarketPct": 10,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-03T12:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },

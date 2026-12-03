@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-03T12:15:50+01:00"
+  "Toy Planet": "2026-12-03T12:35:43+01:00"
  },
  "productos": [
   {
@@ -314,7 +314,7 @@
      "nombre": "Toy Planet Majadahonda",
      "direccion": "C.C. EQUINOCCIO. C/La Fresa, 2",
      "cp": "28222",
-     "uds": 3
+     "uds": 2
     },
     {
      "id": "405",
@@ -335,7 +335,7 @@
      "nombre": "Toy Planet Villalba",
      "direccion": "C.C. los Valles",
      "cp": "28400",
-     "uds": 3
+     "uds": 1
     },
     {
      "id": "324",
