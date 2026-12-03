@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T17:38:20",
+ "actualizado": "2026-12-03T17:48:10",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2368,27 +2368,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokemon JCC Caja Coleccion Ultrapremium 30 Aniversario Umbreon EX Castellano",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 399.99,
-     "moneda": "EUR",
-     "tienda": "Dungeon Marvels",
-     "idioma": "es",
-     "url": "https://dungeonmarvels.com/pokemon-jcc-caja-coleccion-ultrapremium-30-aniversario-umbreon-ex-castellano-104442.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 327.56,
-     "cardmarketPct": 22,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
-     "desde": "2026-12-03T15:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
