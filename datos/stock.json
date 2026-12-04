@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T20:00:38",
+ "actualizado": "2026-12-04T20:38:09",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10619,27 +10619,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": "2026-12-04T14:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja Pokémon Dominio Delta – 36 Sobres Sellada en Español",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 224.95,
-     "moneda": "EUR",
-     "tienda": "StarGeek",
-     "idioma": "es",
-     "url": "https://www.stargeek.es/cartas-pokemon-dominio-delta-sobres-y-cajas-de-megaevolucion/caja-pokemon-dominio-delta-36-sobres-sellada-en-espanol.html",
-     "img": "https://www.stargeek.es/26533-thickbox_default/caja-pokemon-dominio-delta-36-sobres-sellada-en-espanol.jpg",
-     "foto": "fotos/8127608a511f80ec.jpg",
-     "preventa": false,
-     "cardmarket": 160.76,
-     "cardmarketPct": 40,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-11-08T18:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
