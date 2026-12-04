@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-04T05:05:35+01:00"
+  "Toy Planet": "2026-12-04T05:15:45+01:00"
  },
  "productos": [
   {
@@ -254,10 +254,31 @@
    "online": false,
    "tiendas": [
     {
+     "id": "457",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. PRÍNCIPE PÍO, Paseo la Florida, s/n",
+     "cp": "28008",
+     "uds": 9
+    },
+    {
+     "id": "315",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
+     "cp": "28017",
+     "uds": 8
+    },
+    {
      "id": "226",
      "nombre": "Toy Planet Madrid",
      "direccion": "Avda. de Oporto, 71",
      "cp": "28019",
+     "uds": 8
+    },
+    {
+     "id": "161",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/Edgard Neville, 20",
+     "cp": "28020",
      "uds": 8
     },
     {
@@ -266,6 +287,13 @@
      "direccion": "C.C. Plenilunio",
      "cp": "28022",
      "uds": 6
+    },
+    {
+     "id": "210",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/La Laguna, 10 Local 4",
+     "cp": "28047",
+     "uds": 92
     },
     {
      "id": "456",
@@ -294,6 +322,20 @@
      "direccion": "C.C. Espacio Torrelodones",
      "cp": "28250",
      "uds": 1
+    },
+    {
+     "id": "324",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
+     "cp": "28917",
+     "uds": 12
+    },
+    {
+     "id": "211",
+     "nombre": "Toy Planet Mostoles",
+     "direccion": "C/Badajoz, 28",
+     "cp": "28931",
+     "uds": 10
     }
    ]
   },
