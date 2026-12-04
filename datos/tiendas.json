@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-04T14:05:40+01:00"
+  "Toy Planet": "2026-12-04T14:35:46+01:00"
  },
  "productos": [
   {
@@ -177,13 +177,6 @@
      "uds": 6
     },
     {
-     "id": "459",
-     "nombre": "Toy Planet Majadahonda",
-     "direccion": "C.C. EQUINOCCIO. C/La Fresa, 2",
-     "cp": "28222",
-     "uds": 1
-    },
-    {
      "id": "405",
      "nombre": "Toy Planet Pozuelo de Alarcón",
      "direccion": "C.C. ZIELO. Avda Europa, 26B",
@@ -195,7 +188,7 @@
      "nombre": "Toy Planet Torrelodones",
      "direccion": "C.C. Espacio Torrelodones",
      "cp": "28250",
-     "uds": 2
+     "uds": 1
     },
     {
      "id": "324",
