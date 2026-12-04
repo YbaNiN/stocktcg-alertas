@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T10:49:11",
+ "actualizado": "2026-12-04T12:10:13",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10556,6 +10556,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-03T20:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Megaevolución: Dominio Delta - Español",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.99,
+     "moneda": "EUR",
+     "tienda": "TCG VAL",
+     "idioma": "es",
+     "url": "https://www.tcgval.com/products/etb-megaevolucion-dominio-delta-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0915/2086/0489/files/IMG_0476.png?v=1794946556&width=400",
+     "foto": "fotos/dd17515a550d1984.jpg",
+     "preventa": false,
+     "cardmarket": 63.41,
+     "cardmarketPct": 2,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-04T12:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
