@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T17:47:23",
+ "actualizado": "2026-12-04T18:59:35",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -9769,8 +9769,8 @@
      "img": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pad_60506015793493.png?v=1795022186&width=400",
      "foto": "fotos/1f948c31fe0d876b.jpg",
      "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
+     "cardmarket": 70.56,
+     "cardmarketPct": 257,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/surging-sparks--booster-box",
      "desde": "2026-12-04T13:55+01:00",
