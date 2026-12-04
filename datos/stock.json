@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T12:58:33",
+ "actualizado": "2026-12-04T13:38:13",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3889,27 +3889,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja cartas Pokémon ETB Caos Creciente en Español",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 71.2,
-     "moneda": "EUR",
-     "tienda": "StarGeek",
-     "idioma": "es",
-     "url": "https://www.stargeek.es/cartas-pokemon-caos-creciente-sobres-blister-y-cajas-oficiales/caja-cartas-pokemon-etb-caos-creciente-en-espanol.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
-     "foto": "fotos/e6d5c1e6ca551409.jpg",
-     "preventa": false,
-     "cardmarket": 58.57,
-     "cardmarketPct": 22,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "1 ETB – Caos Creciente – ESPAÑOL",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
@@ -7068,27 +7047,6 @@
      "desde": "2026-12-03T17:40+01:00",
      "precioAntes": 104.95,
      "bajadaDesde": "2026-12-04T09:31+01:00"
-    },
-    {
-     "titulo": "ETB Estuche Cartas Entrenador Elite Expansion Megaevolucion Oscuridad Absoluta Pokemon Espanol",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 94.95,
-     "moneda": "EUR",
-     "tienda": "Mola Ser Friki",
-     "idioma": "es",
-     "url": "https://molaserfriki.com/tipo-de-producto/cartas-tcg-y-cromos/cartas-tcg/62258-etb-estuche-cartas-entrenador-elite-expansion-megaevolucion-oscuridad-absoluta-pokemon-espanol.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 61.28,
-     "cardmarketPct": 55,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-     "desde": "2026-11-10T14:15+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "ETB – Oscuridad Absoluta – Español – Pokemon",
