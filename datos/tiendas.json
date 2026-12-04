@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-04T11:05:52+01:00"
+  "Toy Planet": "2026-12-04T11:35:38+01:00"
  },
  "productos": [
   {
@@ -322,13 +322,6 @@
      "direccion": "C.C. ZIELO. Avda Europa, 26B",
      "cp": "28224",
      "uds": 2
-    },
-    {
-     "id": "431",
-     "nombre": "Toy Planet Torrelodones",
-     "direccion": "C.C. Espacio Torrelodones",
-     "cp": "28250",
-     "uds": 1
     },
     {
      "id": "324",
