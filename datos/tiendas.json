@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-04T17:05:47+01:00"
+  "Toy Planet": "2026-12-04T17:35:39+01:00"
  },
  "productos": [
   {
@@ -181,14 +181,7 @@
      "nombre": "Toy Planet Pozuelo de Alarcón",
      "direccion": "C.C. ZIELO. Avda Europa, 26B",
      "cp": "28224",
-     "uds": 3
-    },
-    {
-     "id": "431",
-     "nombre": "Toy Planet Torrelodones",
-     "direccion": "C.C. Espacio Torrelodones",
-     "cp": "28250",
-     "uds": 1
+     "uds": 2
     },
     {
      "id": "324",
