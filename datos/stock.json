@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T05:59:11",
+ "actualizado": "2026-12-04T08:03:10",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6375,27 +6375,6 @@
      "desde": "2026-11-17T02:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Oscuridad Absoluta | Caja de Entrenador Élite ETB (Español)",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 59.99,
-     "moneda": "EUR",
-     "tienda": "Reino de Cartas",
-     "idioma": "es",
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-tcg-oscuridad-absoluta-caja-de-entrenador-elite-etb-espanol/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 61.28,
-     "cardmarketPct": -2,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-     "desde": null,
-     "precioAntes": 64.99,
-     "bajadaDesde": "2026-11-28T19:31+01:00"
     },
     {
      "titulo": "ETB Oscuridad Absoluta | Elite Trainer Box | POKÉMON | Español — x1 Unidad",
