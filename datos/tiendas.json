@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-04T20:05:48+01:00"
+  "Toy Planet": "2026-12-04T20:15:47+01:00"
  },
  "productos": [
   {
@@ -160,7 +160,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/Edgard Neville, 20",
      "cp": "28020",
-     "uds": 8
+     "uds": 6
     },
     {
      "id": "210",
@@ -244,7 +244,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. PRÍNCIPE PÍO, Paseo la Florida, s/n",
      "cp": "28008",
-     "uds": 9
+     "uds": 8
     },
     {
      "id": "315",
@@ -258,14 +258,14 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "Avda. de Oporto, 71",
      "cp": "28019",
-     "uds": 8
+     "uds": 7
     },
     {
      "id": "161",
      "nombre": "Toy Planet Madrid",
      "direccion": "C/Edgard Neville, 20",
      "cp": "28020",
-     "uds": 8
+     "uds": 7
     },
     {
      "id": "461",
@@ -286,7 +286,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 12
+     "uds": 11
     },
     {
      "id": "459",
@@ -307,7 +307,7 @@
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
-     "uds": 10
+     "uds": 9
     }
    ]
   },
