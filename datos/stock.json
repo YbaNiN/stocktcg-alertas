@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T20:38:09",
+ "actualizado": "2026-12-04T21:43:09",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7305,7 +7305,7 @@
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "etb",
      "tipoNombre": "ETB",
-     "precio": 92.57,
+     "precio": 99.8,
      "moneda": "EUR",
      "tienda": "Carrefour",
      "idioma": "es",
@@ -7314,7 +7314,7 @@
      "foto": "fotos/0a158a6c5402619f.jpg",
      "preventa": false,
      "cardmarket": 61.28,
-     "cardmarketPct": 51,
+     "cardmarketPct": 63,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
      "desde": null,
