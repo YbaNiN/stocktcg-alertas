@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T08:03:10",
+ "actualizado": "2026-12-04T09:04:46",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -169,27 +169,6 @@
      "chollo": false,
      "stocktcg": null,
      "desde": "2026-12-04T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Lata 4 Sobres Pokemon Fuegos Fantasmales Español",
-     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
-     "tipo": "tin",
-     "tipoNombre": "Tin",
-     "precio": 38.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/lata-juego-cartas-coleccionables-spring-ex-pokemon-espanol-89368.html",
-     "img": "https://pidopop.com/1065592-large_default/lata-juego-cartas-coleccionables-spring-ex-pokemon-espanol.jpg",
-     "foto": "fotos/a981ab35d21e1b60.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--tin",
-     "desde": "2026-10-23T17:40+02:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -4074,6 +4053,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja Entrenador Elite Pokemon Caos Creciente Espanol",
+     "coleccion": "Chaos Rising / Caos Creciente",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 96.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "es",
+     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-caos-creciente-espanol-91095.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
+     "foto": "fotos/e6d5c1e6ca551409.jpg",
+     "preventa": false,
+     "cardmarket": 58.57,
+     "cardmarketPct": 66,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
+     "desde": "2026-12-04T09:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
