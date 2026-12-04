@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T13:38:13",
+ "actualizado": "2026-12-04T13:48:46",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2057,7 +2057,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Booster Bundle 30 Aniversario - Español - Reserva",
+     "titulo": "Booster Bundle 30 Aniversario - Español",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "booster-bundle",
      "tipoNombre": "Booster Bundle",
@@ -2068,7 +2068,7 @@
      "url": "https://toprocketshop.com/products/booster-bundle-30-aniversario-espanol-reserva",
      "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
      "foto": "fotos/91a213f34f133eae.jpg",
-     "preventa": true,
+     "preventa": false,
      "cardmarket": 61.26,
      "cardmarketPct": -19,
      "chollo": true,
