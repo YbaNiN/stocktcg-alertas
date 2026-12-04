@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T16:29:45",
+ "actualizado": "2026-12-04T16:38:58",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -801,6 +801,23 @@
    "foto": "fotos/02f985c1b435608b.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--tin",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Mega Rayquaza ex Premium Tournament Collection",
+   "coleccion": "Tournament Collection",
+   "tipo": "collection-box",
+   "tipoNombre": "Collection Box",
+   "precio": 99.9,
+   "moneda": "EUR",
+   "tienda": "FlashStore",
+   "idioma": "es",
+   "url": "https://flashstore.es/producto/mega-rayquaza-ex-premium-tournament-collection/",
+   "img": "https://flashstore.es/wp-content/uploads/2026/12/rayq.jpg",
+   "foto": "fotos/d12473c04d5f6acd.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/tournament-collection--collection-box",
    "lanzamiento": null,
    "fecha": null
   }
