@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-05T13:05:38+01:00"
+  "Toy Planet": "2026-12-05T13:15:50+01:00"
  },
  "productos": [
   {
@@ -202,7 +202,7 @@
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
-     "uds": 7
+     "uds": 6
     }
    ]
   },
@@ -293,7 +293,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 11
+     "uds": 10
     },
     {
      "id": "459",
