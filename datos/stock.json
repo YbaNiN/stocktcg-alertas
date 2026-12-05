@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:43:19",
+ "actualizado": "2026-12-05T14:48:49",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2057,6 +2057,27 @@
      "bajadaDesde": "2026-12-03T16:01+01:00"
     },
     {
+     "titulo": "Caja de Entrenador Elite 30 Aniversario",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 99.99,
+     "moneda": "EUR",
+     "tienda": "Darizard9",
+     "idioma": "es",
+     "url": "https://www.darizard9.com/products/caja-de-entrador-elte-celeracion-30-anivrario",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 105.85,
+     "cardmarketPct": -6,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
+     "desde": "2026-12-05T14:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "ETB Celebraciones 30 Aniversario | Élite Celebrations 30th — Español",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
@@ -2158,6 +2179,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-12-02T09:31+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Bundle 30 Aniversario",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "booster-bundle",
+     "tipoNombre": "Booster Bundle",
+     "precio": 54.99,
+     "moneda": "EUR",
+     "tienda": "Darizard9",
+     "idioma": "es",
+     "url": "https://www.darizard9.com/products/bundle-30-anivesrio",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
+     "foto": "fotos/91a213f34f133eae.jpg",
+     "preventa": false,
+     "cardmarket": 61.26,
+     "cardmarketPct": -10,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
+     "desde": "2026-12-05T14:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
