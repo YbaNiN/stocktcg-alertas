@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-05T19:15:45+01:00"
+  "Toy Planet": "2026-12-05T19:35:35+01:00"
  },
  "productos": [
   {
@@ -287,13 +287,6 @@
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
      "uds": 7
-    },
-    {
-     "id": "459",
-     "nombre": "Toy Planet Majadahonda",
-     "direccion": "C.C. EQUINOCCIO. C/La Fresa, 2",
-     "cp": "28222",
-     "uds": 2
     },
     {
      "id": "324",
