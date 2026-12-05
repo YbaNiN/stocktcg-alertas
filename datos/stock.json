@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T23:13:09",
+ "actualizado": "2026-12-05T23:29:33",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1960,7 +1960,7 @@
      "moneda": "EUR",
      "tienda": "BimbaCards",
      "idioma": "es",
-     "url": "https://bimbacards.com/pokemon/etb-30-aniversario/",
+     "url": "https://bimbacards.com/pokemon/etb-30-aniversarioetb-celebracion-30-aniversario-pokemon-tcg/",
      "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
      "foto": "fotos/3475a6f4a57ec163.jpg",
      "preventa": false,
@@ -1968,9 +1968,9 @@
      "cardmarketPct": -10,
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
-     "desde": "2026-11-20T20:55+01:00",
-     "precioAntes": 99.9,
-     "bajadaDesde": "2026-12-02T13:25+01:00"
+     "desde": "2026-12-05T23:31+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Celebraciones 30th ETB",
