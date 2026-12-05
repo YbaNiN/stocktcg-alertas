@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-05T19:05:35+01:00"
+  "Toy Planet": "2026-12-05T19:15:45+01:00"
  },
  "productos": [
   {
@@ -174,7 +174,14 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 6
+     "uds": 5
+    },
+    {
+     "id": "416",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
+     "cp": "28054",
+     "uds": 10
     },
     {
      "id": "324",
@@ -237,7 +244,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. PRÍNCIPE PÍO, Paseo la Florida, s/n",
      "cp": "28008",
-     "uds": 5
+     "uds": 4
     },
     {
      "id": "315",
@@ -279,7 +286,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 8
+     "uds": 7
     },
     {
      "id": "459",
@@ -293,7 +300,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
-     "uds": 12
+     "uds": 11
     },
     {
      "id": "356",
