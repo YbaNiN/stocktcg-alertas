@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T16:59:22",
+ "actualizado": "2026-12-05T17:32:55",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -131,7 +131,28 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokemon: Megaevolución Fuegos Fantasmales Blister De 3 Sobres",
+     "titulo": "Blister con 3 sobres + Promo Weavile - Megaevolución Fuegos Fantasmales - Castellano (español)",
+     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
+     "tipo": "blister",
+     "tipoNombre": "Blister",
+     "precio": 19.9,
+     "moneda": "EUR",
+     "tienda": "KuriGames",
+     "idioma": "es",
+     "url": "https://kurigames.com/pokemon-tcg/blister-3-pack-weavile-fuegos-fantasmales-pokemon-tcg-espanol/",
+     "img": "https://cdn.shopify.com/s/files/1/0555/8452/2579/files/5371542657.jpg?v=1764440926&width=320",
+     "foto": "fotos/d76311b045b0e6f3.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokemon: Megaevolución Fuegos Fantasmales Blister De 3 Sobres (español)",
      "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
      "tipo": "blister",
      "tipoNombre": "Blister",
@@ -152,7 +173,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokemon: Megaevolución Fuegos Fantasmales Blister De 3 Sobres",
+     "titulo": "Pokemon: Megaevolución Fuegos Fantasmales Blister De 3 Sobres (español)",
      "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
      "tipo": "blister",
      "tipoNombre": "Blister",
@@ -173,7 +194,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokemon: Megaevolución Fuegos Fantasmales Blister De 3 Sobres",
+     "titulo": "Pokemon: Megaevolución Fuegos Fantasmales Blister De 3 Sobres (español)",
      "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
      "tipo": "blister",
      "tipoNombre": "Blister",
@@ -787,7 +808,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Evoluciones Prismaticas Super Premium Collection",
+     "titulo": "Evoluciones Prismaticas Super Premium Collection (español)",
      "coleccion": "Prismatic Evolutions",
      "tipo": "collection-box",
      "tipoNombre": "Collection Box",
@@ -1149,7 +1170,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Héroes Ascendentes ETB",
+     "titulo": "Héroes Ascendentes ETB (español)",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -1170,7 +1191,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Héroes Ascendentes ETB",
+     "titulo": "Héroes Ascendentes ETB (español)",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -1191,7 +1212,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Héroes Ascendentes ETB",
+     "titulo": "Héroes Ascendentes ETB (español)",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -1296,7 +1317,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Heroes Ascendentes Booster Bundle",
+     "titulo": "Heroes Ascendentes Booster Bundle (español)",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "booster-bundle",
      "tipoNombre": "Booster Bundle",
@@ -1548,7 +1569,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Heroes Ascendentes Premium Mega EX Box",
+     "titulo": "Heroes Ascendentes Premium Mega EX Box (español)",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "collection-box",
      "tipoNombre": "Collection Box",
@@ -1653,7 +1674,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Heroes Ascendentes Mini Lata",
+     "titulo": "Heroes Ascendentes Mini Lata (español)",
      "coleccion": "",
      "tipo": "tin",
      "tipoNombre": "Tin",
@@ -1674,7 +1695,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Heroes Ascendentes Mini Lata",
+     "titulo": "Heroes Ascendentes Mini Lata (español)",
      "coleccion": "",
      "tipo": "tin",
      "tipoNombre": "Tin",
@@ -3322,7 +3343,7 @@
      "bajadaDesde": "2026-11-12T17:25+01:00"
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3385,7 +3406,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3574,7 +3595,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3595,7 +3616,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3616,7 +3637,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3679,7 +3700,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3700,7 +3721,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3742,7 +3763,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3784,7 +3805,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3826,7 +3847,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3847,7 +3868,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3931,7 +3952,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -3994,7 +4015,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -4015,7 +4036,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -4036,7 +4057,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -4078,7 +4099,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -4099,7 +4120,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -4141,7 +4162,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Elite Trainer Box Caos Creciente",
+     "titulo": "Elite Trainer Box Caos Creciente (español)",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -4230,7 +4251,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto",
+     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -4251,7 +4272,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto",
+     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -4356,7 +4377,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto",
+     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -4482,7 +4503,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto",
+     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -4503,7 +4524,7 @@
      "bajadaDesde": "2026-11-15T02:35+01:00"
     },
     {
-     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto",
+     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -4587,7 +4608,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto",
+     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -4629,7 +4650,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto",
+     "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -4713,7 +4734,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -4902,7 +4923,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5028,7 +5049,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5049,7 +5070,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5091,7 +5112,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5112,7 +5133,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5121,6 +5142,48 @@
      "tienda": "KUROMA Store",
      "idioma": "es",
      "url": "https://kuroma.store/products/elite-trainer-box-de-equilibrio-perfecto-etb-pokemon-tcg-espanol",
+     "img": "https://wsrv.nl/?url=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg",
+     "foto": "fotos/621a64c85a233735.jpg",
+     "preventa": false,
+     "cardmarket": 59.38,
+     "cardmarketPct": -9,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Equilibrio Perfecto (español)",
+     "coleccion": "Perfect Order / Equilibrio Perfecto",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.95,
+     "moneda": "EUR",
+     "tienda": "Arcade Bits",
+     "idioma": "es",
+     "url": "https://arcadebits.es/products/etb-equilibrio-perfecto",
+     "img": "https://wsrv.nl/?url=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg",
+     "foto": "fotos/621a64c85a233735.jpg",
+     "preventa": false,
+     "cardmarket": 59.38,
+     "cardmarketPct": -9,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
+     "desde": "2026-11-17T02:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Equilibrio Perfecto (español)",
+     "coleccion": "Perfect Order / Equilibrio Perfecto",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.95,
+     "moneda": "EUR",
+     "tienda": "Passarella",
+     "idioma": "es",
+     "url": "https://www.passarellaweb.es/producto/pokemon-tcg-caja-de-entrenador-elite-etb-megaevolucion-equilibrio-perfecto-espanol_43947",
      "img": "https://wsrv.nl/?url=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg",
      "foto": "fotos/621a64c85a233735.jpg",
      "preventa": false,
@@ -5150,48 +5213,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": "2026-11-10T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Equilibrio Perfecto",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 64.95,
-     "moneda": "EUR",
-     "tienda": "Arcade Bits",
-     "idioma": "es",
-     "url": "https://arcadebits.es/products/etb-equilibrio-perfecto",
-     "img": "https://wsrv.nl/?url=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg",
-     "foto": "fotos/621a64c85a233735.jpg",
-     "preventa": false,
-     "cardmarket": 59.38,
-     "cardmarketPct": -9,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-     "desde": "2026-11-17T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Equilibrio Perfecto",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 64.95,
-     "moneda": "EUR",
-     "tienda": "Passarella",
-     "idioma": "es",
-     "url": "https://www.passarellaweb.es/producto/pokemon-tcg-caja-de-entrenador-elite-etb-megaevolucion-equilibrio-perfecto-espanol_43947",
-     "img": "https://wsrv.nl/?url=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fpokealhambra.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fimg_9700.jpeg",
-     "foto": "fotos/621a64c85a233735.jpg",
-     "preventa": false,
-     "cardmarket": 59.38,
-     "cardmarketPct": -9,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -5259,7 +5280,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5280,7 +5301,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5301,7 +5322,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5322,7 +5343,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ELITE TRAINER BOX PERFECT ORDER",
+     "titulo": "ETB Perfect Order · Español · POKÉMON",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5331,8 +5352,8 @@
      "tienda": "Freak Santander",
      "idioma": "es",
      "url": "https://freaksantander.com/producto/elite-trainer-perfect-order-espanol/",
-     "img": "https://cdn.shopify.com/s/files/1/0971/1098/2981/files/69b5bef9c493e.webp?v=1773518593&width=320",
-     "foto": "fotos/d353e3d948379df7.jpg",
+     "img": "https://wsrv.nl/?url=https%3A%2F%2Ftsukicenter.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fetb-perfect-order-esp.png&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Ftsukicenter.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fetb-perfect-order-esp.png",
+     "foto": "fotos/2e3d8667d91de26b.jpg",
      "preventa": false,
      "cardmarket": 59.38,
      "cardmarketPct": -9,
@@ -5385,7 +5406,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5406,7 +5427,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5427,7 +5448,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5469,7 +5490,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5490,7 +5511,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -5511,7 +5532,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Equilibrio Perfecto",
+     "titulo": "ETB Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -7264,7 +7285,7 @@
      "bajadaDesde": "2026-12-03T12:25+01:00"
     },
     {
-     "titulo": "Pokémon Escarlata y Púrpura Juntos de Aventuras – Caja de Sobres",
+     "titulo": "Pokémon Escarlata y Púrpura Juntos de Aventuras – Caja de Sobres (español)",
      "coleccion": "Journey Together",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -7386,6 +7407,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja de 36 Sobres Juntos de Aventuras ESPAÑOL - Pokémon",
+     "coleccion": "Journey Together",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 169.95,
+     "moneda": "EUR",
+     "tienda": "Hyker Card House",
+     "idioma": "es",
+     "url": "https://hykercardhouse.com/producto/booster-box-juntos-de-aventuras-pokemon-tcg-espanol/",
+     "img": "https://cdn.shopify.com/s/files/1/0972/1718/4118/files/juntosaventuras36.webp?v=1777893642&width=320",
+     "foto": "fotos/4719a2894e1f8772.jpg",
+     "preventa": false,
+     "cardmarket": 186.98,
+     "cardmarketPct": -17,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
+     "desde": "2026-12-05T17:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -7726,7 +7768,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokémon Escarlata y Púrpura Juntos de Aventuras – Caja de Sobres",
+     "titulo": "Pokémon Escarlata y Púrpura Juntos de Aventuras – Caja de Sobres (español)",
      "coleccion": "Journey Together",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -8041,7 +8083,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokémon Escarlata y Púrpura Juntos de Aventuras – Caja de Sobres",
+     "titulo": "Pokémon Escarlata y Púrpura Juntos de Aventuras – Caja de Sobres (español)",
      "coleccion": "Journey Together",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -9804,7 +9846,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de Dominio Delta 36 esp",
+     "titulo": "Caja de sobres de Dominio Delta 36 esp (español)",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -10014,7 +10056,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de Dominio Delta 36 esp",
+     "titulo": "Caja de sobres de Dominio Delta 36 esp (español)",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -10167,27 +10209,6 @@
      "tipoNombre": "Booster Box / Display",
      "precio": 199.9,
      "moneda": "EUR",
-     "tienda": "NORAKU",
-     "idioma": "es",
-     "url": "https://noraku.es/products/booster-box-dominio-delta-delta-reign-pokemon-tcg-36-sobres",
-     "img": "https://cdn.shopify.com/s/files/1/0916/7424/7510/files/caja-dominio-delta-espanol-01.webp?v=1796403647&width=320",
-     "foto": "fotos/5a6f74b3ef2807f0.jpg",
-     "preventa": false,
-     "cardmarket": 160.76,
-     "cardmarketPct": 12,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-11-14T14:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja de Sobres Dominio Delta - Español",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 199.9,
-     "moneda": "EUR",
      "tienda": "Jatosto TCG",
      "idioma": "es",
      "url": "https://jatosto-tcg.com/producto/caja-de-sobres-dominio-delta/",
@@ -10220,6 +10241,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": "2026-12-05T02:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja de Sobres Dominio Delta - Español",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 199.9,
+     "moneda": "EUR",
+     "tienda": "NORAKU",
+     "idioma": "es",
+     "url": "https://noraku.es/products/booster-box-dominio-delta-delta-reign-pokemon-tcg-36-sobres",
+     "img": "https://cdn.shopify.com/s/files/1/0916/7424/7510/files/caja-dominio-delta-espanol-01.webp?v=1796403647&width=320",
+     "foto": "fotos/5a6f74b3ef2807f0.jpg",
+     "preventa": false,
+     "cardmarket": 160.76,
+     "cardmarketPct": 12,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-11-14T14:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -10434,7 +10476,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de sobres de Dominio Delta 36 esp",
+     "titulo": "Caja de sobres de Dominio Delta 36 esp (español)",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
@@ -10713,27 +10755,6 @@
      "tipoNombre": "ETB",
      "precio": 64.9,
      "moneda": "EUR",
-     "tienda": "NORAKU",
-     "idioma": "es",
-     "url": "https://noraku.es/products/elite-trainer-box-dominio-delta-delta-reign-pokemon-tcg",
-     "img": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050&width=320",
-     "foto": "fotos/c6a05d4e88676ac1.jpg",
-     "preventa": false,
-     "cardmarket": 63.41,
-     "cardmarketPct": -5,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-14T14:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon Dominio Delta - Elite Trainer Box Español",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 64.9,
-     "moneda": "EUR",
      "tienda": "Cartadia",
      "idioma": "es",
      "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
@@ -10745,6 +10766,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-30T14:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon Dominio Delta - Elite Trainer Box Español",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.9,
+     "moneda": "EUR",
+     "tienda": "NORAKU",
+     "idioma": "es",
+     "url": "https://noraku.es/products/elite-trainer-box-dominio-delta-delta-reign-pokemon-tcg",
+     "img": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050&width=320",
+     "foto": "fotos/c6a05d4e88676ac1.jpg",
+     "preventa": false,
+     "cardmarket": 63.41,
+     "cardmarketPct": -5,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-11-14T14:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -10892,6 +10934,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-20T02:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon Dominio Delta - Elite Trainer Box Español",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 67.5,
+     "moneda": "EUR",
+     "tienda": "La Boutique del Sobre",
+     "idioma": "es",
+     "url": "https://laboutiquedelsobre.com/products/preventa-etb-dominio-delta-pokemon-tcg-en-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050&width=320",
+     "foto": "fotos/c6a05d4e88676ac1.jpg",
+     "preventa": false,
+     "cardmarket": 63.41,
+     "cardmarketPct": -5,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-05T17:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -11354,6 +11417,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-04T14:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon Dominio Delta - Elite Trainer Box Español",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 72.95,
+     "moneda": "EUR",
+     "tienda": "The Poke Shop",
+     "idioma": "es",
+     "url": "https://thepoke.shop/comprar/caja-entrenador-elite-dominio-delta-delta-reign-pokemon-espanol/",
+     "img": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050&width=320",
+     "foto": "fotos/c6a05d4e88676ac1.jpg",
+     "preventa": false,
+     "cardmarket": 63.41,
+     "cardmarketPct": -5,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-05T17:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -11998,7 +12082,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Corona Astral ETB",
+     "titulo": "Corona Astral ETB (español)",
      "coleccion": "Stellar Crown",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -12019,7 +12103,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Corona Astral ETB",
+     "titulo": "Corona Astral ETB (español)",
      "coleccion": "Stellar Crown",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -12103,7 +12187,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Corona Astral ETB",
+     "titulo": "Corona Astral ETB (español)",
      "coleccion": "Stellar Crown",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -12145,7 +12229,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Corona Astral ETB",
+     "titulo": "Corona Astral ETB (español)",
      "coleccion": "Stellar Crown",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -12166,7 +12250,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Corona Astral ETB",
+     "titulo": "Corona Astral ETB (español)",
      "coleccion": "Stellar Crown",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -12208,7 +12292,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Corona Astral ETB",
+     "titulo": "Corona Astral ETB (español)",
      "coleccion": "Stellar Crown",
      "tipo": "etb",
      "tipoNombre": "ETB",
@@ -12271,7 +12355,7 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Corona Astral ETB",
+     "titulo": "Corona Astral ETB (español)",
      "coleccion": "Stellar Crown",
      "tipo": "etb",
      "tipoNombre": "ETB",
