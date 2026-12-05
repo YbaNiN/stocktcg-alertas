@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-05T09:05:38+01:00"
+  "Toy Planet": "2026-12-05T09:15:49+01:00"
  },
  "productos": [
   {
@@ -126,6 +126,83 @@
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
      "uds": 6
+    }
+   ]
+  },
+  {
+   "cadena": "Toy Planet",
+   "ref": "TPBAN010451",
+   "filtro": "30 Aniversario",
+   "titulo": "Pokémon TCG 30º Aniversario Booster Bundle con 6 Sobres",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 44.99,
+   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-booster-bundle-con-6-sobres-6-anos",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010451_1.png?v=1788743597",
+   "online": false,
+   "tiendas": [
+    {
+     "id": "315",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
+     "cp": "28017",
+     "uds": 6
+    },
+    {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 8
+    },
+    {
+     "id": "161",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/Edgard Neville, 20",
+     "cp": "28020",
+     "uds": 6
+    },
+    {
+     "id": "210",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/La Laguna, 10 Local 4",
+     "cp": "28047",
+     "uds": 27
+    },
+    {
+     "id": "456",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
+     "cp": "28051",
+     "uds": 6
+    },
+    {
+     "id": "405",
+     "nombre": "Toy Planet Pozuelo de Alarcón",
+     "direccion": "C.C. ZIELO. Avda Europa, 26B",
+     "cp": "28224",
+     "uds": 2
+    },
+    {
+     "id": "324",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
+     "cp": "28917",
+     "uds": 5
+    },
+    {
+     "id": "356",
+     "nombre": "Toy Planet Alcorcón",
+     "direccion": "C.C. Tres Aguas",
+     "cp": "28922",
+     "uds": 8
+    },
+    {
+     "id": "211",
+     "nombre": "Toy Planet Mostoles",
+     "direccion": "C/Badajoz, 28",
+     "cp": "28931",
+     "uds": 7
     }
    ]
   },
@@ -266,83 +343,6 @@
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
      "uds": 2
-    }
-   ]
-  },
-  {
-   "cadena": "Toy Planet",
-   "ref": "TPBAN010451",
-   "filtro": "30 Aniversario",
-   "titulo": "Pokémon TCG 30º Aniversario Booster Bundle con 6 Sobres",
-   "tipo": "booster-bundle",
-   "tipoNombre": "Booster Bundle",
-   "precio": 44.99,
-   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-booster-bundle-con-6-sobres-6-anos",
-   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010451_1.png?v=1788743597",
-   "online": false,
-   "tiendas": [
-    {
-     "id": "315",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
-     "cp": "28017",
-     "uds": 6
-    },
-    {
-     "id": "226",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "Avda. de Oporto, 71",
-     "cp": "28019",
-     "uds": 8
-    },
-    {
-     "id": "161",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/Edgard Neville, 20",
-     "cp": "28020",
-     "uds": 6
-    },
-    {
-     "id": "210",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/La Laguna, 10 Local 4",
-     "cp": "28047",
-     "uds": 27
-    },
-    {
-     "id": "456",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
-     "cp": "28051",
-     "uds": 6
-    },
-    {
-     "id": "405",
-     "nombre": "Toy Planet Pozuelo de Alarcón",
-     "direccion": "C.C. ZIELO. Avda Europa, 26B",
-     "cp": "28224",
-     "uds": 2
-    },
-    {
-     "id": "324",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
-     "cp": "28917",
-     "uds": 5
-    },
-    {
-     "id": "356",
-     "nombre": "Toy Planet Alcorcón",
-     "direccion": "C.C. Tres Aguas",
-     "cp": "28922",
-     "uds": 8
-    },
-    {
-     "id": "211",
-     "nombre": "Toy Planet Mostoles",
-     "direccion": "C/Badajoz, 28",
-     "cp": "28931",
-     "uds": 7
     }
    ]
   }
