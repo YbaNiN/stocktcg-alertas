@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-05T14:15:49+01:00"
+  "Toy Planet": "2026-12-05T14:35:39+01:00"
  },
  "productos": [
   {
@@ -175,13 +175,6 @@
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
      "uds": 6
-    },
-    {
-     "id": "405",
-     "nombre": "Toy Planet Pozuelo de Alarcón",
-     "direccion": "C.C. ZIELO. Avda Europa, 26B",
-     "cp": "28224",
-     "uds": 2
     },
     {
      "id": "324",
