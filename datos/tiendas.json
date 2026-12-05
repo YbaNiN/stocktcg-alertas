@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-05T15:05:40+01:00"
+  "Toy Planet": "2026-12-05T15:15:46+01:00"
  },
  "productos": [
   {
@@ -184,13 +184,6 @@
      "uds": 5
     },
     {
-     "id": "356",
-     "nombre": "Toy Planet Alcorcón",
-     "direccion": "C.C. Tres Aguas",
-     "cp": "28922",
-     "uds": 6
-    },
-    {
      "id": "211",
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
@@ -244,7 +237,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. PRÍNCIPE PÍO, Paseo la Florida, s/n",
      "cp": "28008",
-     "uds": 7
+     "uds": 6
     },
     {
      "id": "315",
@@ -286,7 +279,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 9
+     "uds": 8
     },
     {
      "id": "459",
@@ -307,7 +300,7 @@
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
      "cp": "28922",
-     "uds": 18
+     "uds": 17
     },
     {
      "id": "211",
