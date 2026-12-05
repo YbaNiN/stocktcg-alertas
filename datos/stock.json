@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T00:03:50",
+ "actualizado": "2026-12-05T01:03:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1950,6 +1950,27 @@
      "desde": "2026-11-20T20:55+01:00",
      "precioAntes": 99.9,
      "bajadaDesde": "2026-12-02T13:25+01:00"
+    },
+    {
+     "titulo": "Caja de Entrenador Élite de Celebración 30º Aniversario | Español",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 99.9,
+     "moneda": "EUR",
+     "tienda": "Dark Vault",
+     "idioma": "es",
+     "url": "https://darkvault.es/products/caja-de-entrenador-elite-de-celebracion-30º-aniversario-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 105.85,
+     "cardmarketPct": -6,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
+     "desde": "2026-12-05T01:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Celebraciones 30th ETB - ESPAÑOL",
