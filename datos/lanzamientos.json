@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T16:38:58",
+ "actualizado": "2026-12-05T02:34:49",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -295,23 +295,6 @@
    "fecha": null
   },
   {
-   "titulo": "Pokémon Dominio Delta - Elite Trainer Box Español",
-   "coleccion": "Delta Reign / Dominio Delta",
-   "tipo": "etb",
-   "tipoNombre": "ETB",
-   "precio": 69.9,
-   "moneda": "EUR",
-   "tienda": "1001TCG",
-   "idioma": "es",
-   "url": "https://1001tcg.com/products/products-etb-dominio-delta-delta-reign-pokemon-tcg",
-   "img": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050&width=320",
-   "foto": "fotos/c6a05d4e88676ac1.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
    "titulo": "ETB DOMINIO DELTA - ESPAÑOL",
    "coleccion": "Delta Reign / Dominio Delta",
    "tipo": "etb",
@@ -323,6 +306,23 @@
    "url": "https://toprocketshop.com/products/etb-dominio-delta-espanol",
    "img": "https://cdn.shopify.com/s/files/1/0955/6223/6243/files/DOMINIODELTAETB.png?v=1794390079&width=400",
    "foto": "fotos/1dfb925feb6cd9ea.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Pokémon Dominio Delta - Elite Trainer Box Español",
+   "coleccion": "Delta Reign / Dominio Delta",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 119.9,
+   "moneda": "EUR",
+   "tienda": "1001TCG",
+   "idioma": "es",
+   "url": "https://1001tcg.com/products/products-etb-dominio-delta-delta-reign-pokemon-tcg",
+   "img": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050&width=320",
+   "foto": "fotos/c6a05d4e88676ac1.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
    "lanzamiento": null,
