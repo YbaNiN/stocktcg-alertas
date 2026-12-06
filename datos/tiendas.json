@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-06T05:05:33+01:00"
+  "Toy Planet": "2026-12-06T05:15:44+01:00"
  },
  "productos": [
   {
@@ -217,6 +217,13 @@
      "direccion": "C.C. Plenilunio",
      "cp": "28022",
      "uds": 3
+    },
+    {
+     "id": "211",
+     "nombre": "Toy Planet Mostoles",
+     "direccion": "C/Badajoz, 28",
+     "cp": "28931",
+     "uds": 1
     }
    ]
   },
