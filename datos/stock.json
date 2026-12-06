@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T18:50:44",
+ "actualizado": "2026-12-06T18:53:10",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11337,6 +11337,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "ETB DOMINIO DELTA - ESPAÑOL",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 74.9,
+     "moneda": "EUR",
+     "tienda": "Top Rocket Shop",
+     "idioma": "es",
+     "url": "https://toprocketshop.com/products/etb-dominio-delta-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0955/6223/6243/files/DOMINIODELTAETB.png?v=1794390079&width=400",
+     "foto": "fotos/1dfb925feb6cd9ea.jpg",
+     "preventa": true,
+     "cardmarket": 65.12,
+     "cardmarketPct": 15,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-11-17T11:40+01:00",
+     "precioAntes": 79.9,
+     "bajadaDesde": "2026-12-06T18:55+01:00"
+    },
+    {
      "titulo": "Pokémon TCG: Delta Reign Pokémon Elite Trainer Box — Español",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -11480,27 +11501,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-04T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB DOMINIO DELTA - ESPAÑOL",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 79.9,
-     "moneda": "EUR",
-     "tienda": "Top Rocket Shop",
-     "idioma": "es",
-     "url": "https://toprocketshop.com/products/etb-dominio-delta-espanol",
-     "img": "https://cdn.shopify.com/s/files/1/0955/6223/6243/files/DOMINIODELTAETB.png?v=1794390079&width=400",
-     "foto": "fotos/1dfb925feb6cd9ea.jpg",
-     "preventa": true,
-     "cardmarket": 65.12,
-     "cardmarketPct": 23,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-17T11:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
