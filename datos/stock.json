@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:05:26",
+ "actualizado": "2026-12-06T15:15:08",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2347,6 +2347,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-10-27T15:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Bundle Celebraciones 30 Aniversario | Celebrations 30th (6 Sobres) — Español",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "booster-bundle",
+     "tipoNombre": "Booster Bundle",
+     "precio": 79.9,
+     "moneda": "EUR",
+     "tienda": "Pokemillon",
+     "idioma": "es",
+     "url": "https://pokemillon.com/products/bundle-30th-anniversary?variant=54195946455363",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
+     "foto": "fotos/91a213f34f133eae.jpg",
+     "preventa": false,
+     "cardmarket": 60.85,
+     "cardmarketPct": 31,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
+     "desde": "2026-12-06T15:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -5066,27 +5087,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": "2026-12-01T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja cartas Pokémon ETB Equlibrio Perfecto en Español",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 62.96,
-     "moneda": "EUR",
-     "tienda": "StarGeek",
-     "idioma": "es",
-     "url": "https://www.stargeek.es/equilibrio-perfecto-cartas-pokemon-sobres-blister-y-cajas-oficiales/caja-cartas-pokemon-etb-equlibrio-perfecto-en-espanol.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672401_in_400x400.jpg",
-     "foto": "fotos/6cb54c5c3b7d16c3.jpg",
-     "preventa": false,
-     "cardmarket": 58.26,
-     "cardmarketPct": 8,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-     "desde": "2026-12-01T17:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
