@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T17:38:07",
+ "actualizado": "2026-12-06T11:39:34",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -240,23 +240,6 @@
    "foto": "fotos/585e46a2d69896e3.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/delta-reign--blister",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "RESERVA – Caja de Sobres Reinado Delta (18 sobres) en Castellano",
-   "coleccion": "Delta Reign / Dominio Delta",
-   "tipo": "booster-box",
-   "tipoNombre": "Booster Box / Display",
-   "precio": 100.0,
-   "moneda": "EUR",
-   "tienda": "Monarka TCG",
-   "idioma": "es",
-   "url": "https://monarkatcg.store/p/reserva-caja-de-sobres-reinado-delta-18-sobres-en-castellano/",
-   "img": "https://i0.wp.com/monarkatcg.store/wp-content/uploads/2026/10/img_6918.jpeg?fit=960%2C960&ssl=1",
-   "foto": "fotos/bbff40cf7440de39.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
    "lanzamiento": null,
    "fecha": null
   },
