@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T19:04:47",
+ "actualizado": "2026-12-07T19:23:50",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10245,6 +10245,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Delta Reign - Booster Box",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 199.99,
+     "moneda": "EUR",
+     "tienda": "Darizard9",
+     "idioma": "es",
+     "url": "https://www.darizard9.com/products/delta-regn-boostr-box",
+     "img": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/P11222-ME06_3D_Booster_Display_36ct_Left_EN-3644x5001-40d6697.webp?v=1794237797&width=400",
+     "foto": "fotos/8a6cee8db84ebd33.jpg",
+     "preventa": false,
+     "cardmarket": 162.51,
+     "cardmarketPct": 23,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-11-29T12:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Caja Dominio Delta en español | 36 sobres Pokémon",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
@@ -10325,27 +10346,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": "2026-11-25T10:15+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Delta Reign - Booster Box",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 209.99,
-     "moneda": "EUR",
-     "tienda": "Darizard9",
-     "idioma": "es",
-     "url": "https://www.darizard9.com/products/delta-regn-boostr-box",
-     "img": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/P11222-ME06_3D_Booster_Display_36ct_Left_EN-3644x5001-40d6697.webp?v=1794237797&width=400",
-     "foto": "fotos/8a6cee8db84ebd33.jpg",
-     "preventa": false,
-     "cardmarket": 162.51,
-     "cardmarketPct": 29,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-11-29T12:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
