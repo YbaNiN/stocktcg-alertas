@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T13:49:37",
+ "actualizado": "2026-12-07T14:00:41",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1880,6 +1880,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-pack",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Sobre Pokemon Ascended Heroes USA",
+     "coleccion": "Ascended Heroes / Héroes Ascendentes",
+     "tipo": "booster-pack",
+     "tipoNombre": "Sobre / Pack",
+     "precio": 19.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "es",
+     "url": "https://pidopop.com/sobre-pokemon-ascended-heroes-usa-nuevo-94971.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672434_in_400x400.jpg",
+     "foto": "fotos/9906ff776dac7b7b.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-pack",
+     "desde": "2026-12-07T14:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
