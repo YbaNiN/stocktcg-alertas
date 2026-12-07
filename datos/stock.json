@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T10:49:23",
+ "actualizado": "2026-12-07T12:38:47",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1922,6 +1922,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--pin-collection",
      "desde": "2026-11-21T09:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon TCG Héroes Ascendentes Colección Pin Deluxe Primeros Compañeros - Español",
+     "coleccion": "Ascended Heroes / Héroes Ascendentes",
+     "tipo": "pin-collection",
+     "tipoNombre": "Pin Collection",
+     "precio": 74.9,
+     "moneda": "EUR",
+     "tienda": "Kadoplay",
+     "idioma": "es",
+     "url": "https://kadoplay.com/products/pokemon-tcg-heroes-ascendentes-coleccion-pin-deluxe-primeros-companeros-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-heroes-ascendentes-coleccion-pin-deluxe-primeros-companeros-espanol.png?v=1796643310&width=400",
+     "foto": "fotos/46e49de3d3dbe1f6.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/ascended-heroes--pin-collection",
+     "desde": "2026-12-07T12:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
