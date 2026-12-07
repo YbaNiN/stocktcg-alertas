@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T12:38:47",
+ "actualizado": "2026-12-07T12:49:48",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -659,6 +659,27 @@
      "desde": null,
      "precioAntes": 329.95,
      "bajadaDesde": "2026-11-20T16:10+01:00"
+    },
+    {
+     "titulo": "Case x4 Super Premium Collection Evoluciones Prismáticas",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection",
+     "precio": 619.99,
+     "moneda": "EUR",
+     "tienda": "Darizard9",
+     "idioma": "es",
+     "url": "https://www.darizard9.com/products/case-x4-super-premum-collection-evoluciones-prismaticas",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
+     "foto": "fotos/26394aeaba23de96.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
+     "desde": "2026-12-07T12:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Colección Premium con Figura – Evoluciones Prismáticas",
@@ -5642,6 +5663,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Pokémon TCG Oscuridad Absoluta Booster Box - Español",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 179.9,
+     "moneda": "EUR",
+     "tienda": "Kadoplay",
+     "idioma": "es",
+     "url": "https://kadoplay.com/products/pokemon-tcg-oscuridad-absoluta-booster-box-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
+     "foto": "fotos/2d95d5c132a0c8f0.jpg",
+     "preventa": false,
+     "cardmarket": 163.91,
+     "cardmarketPct": 10,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
+     "desde": "2026-12-07T12:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Caja 36 sobres: Oscuridad Absoluta (Español)",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "booster-box",
@@ -9634,6 +9676,27 @@
      "desde": "2026-12-03T10:05+01:00",
      "precioAntes": 189.9,
      "bajadaDesde": "2026-12-03T10:10+01:00"
+    },
+    {
+     "titulo": "Pokémon TCG Dominio Delta Booster Box - Español",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 179.9,
+     "moneda": "EUR",
+     "tienda": "Kadoplay",
+     "idioma": "es",
+     "url": "https://kadoplay.com/products/pokemon-tcg-dominio-delta-booster-box-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-dominio-delta-booster-box-espanol.png?v=1796644023&width=400",
+     "foto": "fotos/e20917da1cefcbe8.jpg",
+     "preventa": false,
+     "cardmarket": 163.09,
+     "cardmarketPct": 10,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-12-07T12:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Caja de Sobres Dominio Delta - Español",
