@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T21:43:04",
+ "actualizado": "2026-12-07T22:22:42",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -316,27 +316,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--booster-pack",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Sobre Fuegos Fantasmales | Phantasmal Flames m2 — Español",
-     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
-     "tipo": "booster-pack",
-     "tipoNombre": "Sobre / Pack",
-     "precio": 9.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "es",
-     "url": "https://pokemillon.com/products/sobre-fuegos-flames-m2?variant=54245022597443",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654144_in_400x400.jpg",
-     "foto": "fotos/b7cfb66e55450ee6.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--booster-pack",
-     "desde": "2026-12-07T14:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
