@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-07T19:05:38+01:00"
+  "Toy Planet": "2026-12-07T19:15:48+01:00"
  },
  "productos": [
   {
@@ -307,7 +307,7 @@
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
      "cp": "28922",
-     "uds": 5
+     "uds": 4
     },
     {
      "id": "211",
