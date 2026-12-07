@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-07T20:05:42+01:00"
+  "Toy Planet": "2026-12-07T20:33:50+01:00"
  },
  "productos": [
   {
@@ -48,7 +48,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. Plenilunio",
      "cp": "28022",
-     "uds": 7
+     "uds": 6
     },
     {
      "id": "210",
@@ -188,7 +188,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
-     "uds": 4
+     "uds": 3
     },
     {
      "id": "324",
@@ -293,7 +293,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 3
+     "uds": 2
     },
     {
      "id": "324",
