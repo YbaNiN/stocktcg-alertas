@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T16:39:26",
+ "actualizado": "2026-12-07T17:29:10",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2137,27 +2137,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "BUNDLE 30TH CELEBRACIONES BOOSTER BUNDLE POKEMON TCG (ESPAÑOL)",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "booster-bundle",
-     "tipoNombre": "Booster Bundle",
-     "precio": 49.9,
-     "moneda": "EUR",
-     "tienda": "SunnyStore",
-     "idioma": "es",
-     "url": "https://sunnystore.es/products/bundle-30th-celebraciones-booster-bundle-pokemon-tcg-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
-     "foto": "fotos/91a213f34f133eae.jpg",
-     "preventa": false,
-     "cardmarket": 60.55,
-     "cardmarketPct": -18,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
-     "desde": "2026-12-02T09:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
