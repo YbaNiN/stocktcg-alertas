@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T17:35:02",
+ "actualizado": "2026-12-07T18:05:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -888,6 +888,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--mini-tin",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Mini lata de Evoluciones Prismáticas (Español) | Pokémon TCG",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "mini-tin",
+     "tipoNombre": "Mini Tin",
+     "precio": 21.9,
+     "moneda": "EUR",
+     "tienda": "Reino de Cartas",
+     "idioma": "es",
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-tcg-evoluciones-prismaticas-mini-latas/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/593455_in_400x400.jpg",
+     "foto": "fotos/dde7990bafc5252c.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--mini-tin",
+     "desde": "2026-12-07T18:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
