@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-07T22:05:45+01:00"
+  "Toy Planet": "2026-12-07T22:15:46+01:00"
  },
  "productos": [
   {
@@ -69,7 +69,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
-     "uds": 14
+     "uds": 12
     },
     {
      "id": "333",
