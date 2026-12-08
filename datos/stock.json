@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T13:59:00",
+ "actualizado": "2026-12-08T14:19:04",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10493,27 +10493,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": "2026-12-08T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Dominio Delta Caja 36",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 199.0,
-     "moneda": "EUR",
-     "tienda": "Epic Hit Store",
-     "idioma": "es",
-     "url": "https://epichitstore.es/producto/dominio-delta-caja-36/",
-     "img": "https://epichitstore.es/wp-content/uploads/2026/09/Caja36.jpg",
-     "foto": null,
-     "preventa": false,
-     "cardmarket": 162.51,
-     "cardmarketPct": 22,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-11-17T14:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
