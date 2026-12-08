@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T13:05+01:00",
+ "actualizado": "2026-12-08T15:05+01:00",
  "campanas": [
   {
    "titulo": "Pokémon: Caja de Entrenador Élite de Megaevolución-Dominio Delta (1 Carta de pro",
@@ -483,6 +483,19 @@
    "filtro": "Héroes Ascendentes"
   },
   {
+   "titulo": "Pokémon: Minilata Megaevolución-Héroes Ascendentes: Togepi y Totodile (1 Pegatin",
+   "coleccion": "Ascended Heroes / Héroes Ascendentes",
+   "tipo": "mini-tin",
+   "tipoNombre": "Mini Tin",
+   "precio": 10.99,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0G4NS6SJY?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/41JuW7zodhL._SL500_.jpg",
+   "foto": "fotos/9bcfc7a12a248b7c.jpg",
+   "stocktcg": "https://stocktcg.net/p/ascended-heroes--mini-tin",
+   "filtro": "Héroes Ascendentes"
+  },
+  {
    "titulo": "Expositor de 18 Sobres de Mejora Megaevolución: Fuegos Fantasmales",
    "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
    "tipo": "booster-box",
@@ -600,6 +613,19 @@
    "filtro": null
   },
   {
+   "titulo": "Pokémon: Lata Mega-Charizard de JCC Pokémon: Mega-Charizard Y ex de JCC Pokémon",
+   "coleccion": "Mega Evolution",
+   "tipo": "tin",
+   "tipoNombre": "Tin",
+   "precio": 24.99,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0GMR6ZK3R?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/51EcVRk4-AL._SL500_.jpg",
+   "foto": "fotos/adb4fe71765948b9.jpg",
+   "stocktcg": "https://stocktcg.net/p/mega-evolution--tin",
+   "filtro": null
+  },
+  {
    "titulo": "Pokémon: Colección Ilustración Primer Compañero Serie 3 (3 Cartas de promoción,",
    "coleccion": "First Partner",
    "tipo": "collection-box",
@@ -675,6 +701,19 @@
    "img": "https://m.media-amazon.com/images/I/41o80fT3aAL._SL500_.jpg",
    "foto": "fotos/57a55e20c9fbf9c4.jpg",
    "stocktcg": "https://stocktcg.net/p/lumiose-city--mini-tin",
+   "filtro": null
+  },
+  {
+   "titulo": "Pokémon Colección con Pegatinas Especiales de Escarlata y Púrpura-Fulgor Negro,",
+   "coleccion": "Black Bolt",
+   "tipo": "collection-box",
+   "tipoNombre": "Collection Box",
+   "precio": 18.99,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0FB3YHTBL?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/61zhTvImU-L._SL500_.jpg",
+   "foto": "fotos/e7eeed581553130c.jpg",
+   "stocktcg": "https://stocktcg.net/p/black-bolt--collection-box",
    "filtro": null
   }
  ]
