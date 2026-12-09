@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T20:52:52",
+ "actualizado": "2026-12-09T21:24:32",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2284,27 +2284,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-12-08T00:10+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja Entrenador Elite Pokemon 30 Aniversario Espanol",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 149.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-30-aniversario-espanol-92948.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 106.66,
-     "cardmarketPct": 41,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
-     "desde": "2026-12-09T17:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
