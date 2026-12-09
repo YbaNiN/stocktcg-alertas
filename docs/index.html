@@ -112,13 +112,20 @@
   .limpiar { border: 0; background: transparent; color: var(--muted); width: 32px; height: 32px; margin-right: -8px; display: none; place-items: center; border-radius: 8px; }
   .limpiar.visible { display: grid; }
 
-  .tabs { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; margin-top: 4px; }
+  .fila-tabs { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+  .fila-tabs[hidden] { display: none; }
+  .tabs { flex: 1; min-width: 0; display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); }
+  .btn-cols { flex: none; height: 34px; padding: 0 10px; border: 0; border-radius: 9px; background: var(--chip); color: var(--text);
+    display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 600; }
+  .btn-cols svg { width: 17px; height: 17px; }
   .tabs::-webkit-scrollbar { display: none; }
   .tab {
     position: relative; flex: none; border: 0; background: transparent; padding: 12px 0 11px;
     font-size: 14.5px; font-weight: 600; color: var(--muted); white-space: nowrap;
   }
   .tab .n { font-weight: 500; color: var(--faint); margin-left: 3px; }
+  .tab.vacia { color: var(--faint); }
   .tab[aria-selected="true"] { color: var(--text); }
   .tab[aria-selected="true"]::after {
     content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2.5px; border-radius: 2px; background: var(--text);
@@ -496,6 +503,19 @@
   .amazon-ficha b { display: block; }
   .amazon-ficha span { color: var(--muted); font-size: 13px; }
 
+  /* hoja de colecciones */
+  .cols-grupo { margin: 18px 0 2px; font-size: 13px; font-weight: 600; color: var(--muted); }
+  .cols-grupo:first-child { margin-top: 10px; }
+  .col-fila { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto 22px; gap: 12px; align-items: center;
+    padding: 11px 0; border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--text); text-align: left; }
+  .col-fila:last-child { border-bottom: 0; }
+  .col-fila b { display: block; font-size: 15px; font-weight: 650; }
+  .col-fila small { display: block; font-size: 13px; color: var(--muted); margin-top: 1px; }
+  .col-fila .n { font-size: 14px; font-weight: 650; }
+  .col-fila.vacia b, .col-fila.vacia .n { color: var(--muted); font-weight: 600; }
+  .col-fila svg { width: 20px; height: 20px; color: var(--accent); }
+  .col-fila[aria-current="true"] b { color: var(--accent); }
+
   /* tiendas físicas */
   .fisica { border-bottom: 1px solid var(--line); }
   .fisica > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 12px 0; }
@@ -586,6 +606,7 @@
   <symbol id="i-rayo" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/></symbol>
   <symbol id="i-tabla" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9.5h16M4 15h16M10 4v16"/></symbol>
   <symbol id="i-sobre" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-colecciones" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m8.5 12.2 2.4 2.4 4.8-5"/></symbol>
 </svg>
 
@@ -610,7 +631,10 @@
       <input id="buscar" type="search" placeholder="Buscar producto o tienda" autocomplete="off" enterkeyhint="search">
       <button class="limpiar" id="limpiar" type="button" aria-label="Borrar búsqueda"><svg class="i"><use href="#i-x"/></svg></button>
     </label>
-    <nav class="tabs" id="tabs" role="tablist" aria-label="Colecciones"></nav>
+    <div class="fila-tabs" id="fila-tabs">
+      <nav class="tabs" id="tabs" role="tablist" aria-label="Colecciones"></nav>
+      <button class="btn-cols" id="btn-cols" type="button" aria-haspopup="dialog" aria-label="Ver todas las colecciones"><svg class="i"><use href="#i-colecciones"/></svg><span class="num" id="cols-n"></span></button>
+    </div>
   </div>
 </header>
 
@@ -662,6 +686,11 @@
 <dialog class="ficha" id="hoja-compra" aria-labelledby="compra-titulo">
   <div class="asa" aria-hidden="true"></div>
   <div id="compra-contenido" style="display:contents"></div>
+</dialog>
+
+<dialog class="ficha" id="hoja-colecciones" aria-labelledby="cols-titulo">
+  <div class="asa" aria-hidden="true"></div>
+  <div id="cols-contenido" style="display:contents"></div>
 </dialog>
 
 <dialog class="ficha" id="ajustes" aria-labelledby="ajustes-titulo">
@@ -900,7 +929,7 @@ function pintar() {
   document.querySelectorAll(".vista-btn[aria-current]").forEach((b) => b.setAttribute("aria-current", "page"));
   for (const v of ["stock", "favoritos", "lanzamientos", "reposiciones"]) $("#vista-" + v).hidden = v !== estado.vista;
   $(".buscar").hidden = estado.vista === "reposiciones";
-  $("#tabs").hidden = estado.vista === "lanzamientos";
+  $("#fila-tabs").hidden = estado.vista === "lanzamientos";
   if (!estado.datos) return;
   if (estado.vista === "lanzamientos") {
     pintarLanzamientos();
@@ -912,18 +941,75 @@ function pintar() {
   pintarStock();
 }
 
+// Cuántas cosas tiene una colección en la vista actual (lo que muestra el contador de su pestaña)
+function cuentaColeccion(nombre) {
+  if (estado.vista === "reposiciones") return reposicionesRecientes(nombre).length;
+  if (estado.vista === "favoritos" && estado.subvista === "coleccion")
+    return estado.compras.filter((c) => nombre === "__todas" || c.grupo?.startsWith(nombre + "|")).reduce((t, c) => t + (Number(c.cantidad) || 1), 0);
+  const g = estado.grupos.filter((x) => nombre === "__todas" || x.filtro === nombre);
+  return estado.vista === "favoritos" ? g.filter((x) => estado.favs.has(x.id)).length : g.length;
+}
+
+// Colecciones con algo primero (en el orden de tus avisos) y las vacías al final
+function coleccionesOrdenadas() {
+  const nombres = estado.datos.colecciones.map((c) => c.nombre);
+  const n = Object.fromEntries(nombres.map((c) => [c, cuentaColeccion(c)]));
+  return { n, con: nombres.filter((c) => n[c] > 0), sin: nombres.filter((c) => !n[c]) };
+}
+
 function pintarPestanas() {
   const colecciones = estado.datos.colecciones.map((c) => c.nombre);
   if (estado.coleccion !== "__todas" && !colecciones.includes(estado.coleccion)) estado.coleccion = "__todas";
-  const cuenta = (nombre) => {
-    if (estado.vista === "reposiciones") return reposicionesRecientes(nombre).length;
-    if (estado.vista === "favoritos" && estado.subvista === "coleccion")
-      return estado.compras.filter((c) => nombre === "__todas" || c.grupo?.startsWith(nombre + "|")).reduce((t, c) => t + (Number(c.cantidad) || 1), 0);
-    const g = estado.grupos.filter((x) => nombre === "__todas" || x.filtro === nombre);
-    return estado.vista === "favoritos" ? g.filter((x) => estado.favs.has(x.id)).length : g.length;
+  const { n, con, sin } = coleccionesOrdenadas();
+  n.__todas = cuentaColeccion("__todas");
+  $("#tabs").innerHTML = ["__todas", ...con, ...sin].map((c) =>
+    `<button class="tab${c !== "__todas" && !n[c] ? " vacia" : ""}" role="tab" data-col="${esc(c)}" aria-selected="${c === estado.coleccion}">${c === "__todas" ? "Todo" : esc(c)}<span class="n num">${n[c]}</span></button>`).join("");
+  $("#cols-n").textContent = colecciones.length;
+}
+
+// ---------------- hoja con todas las colecciones ----------------
+function queVigila(nombre) {
+  const a = (estado.filtros?.alertas || []).find((x) => x.nombre === nombre);
+  if (!a) return "";
+  const corto = { etb: "ETB", "booster-box": "booster box", "booster-bundle": "booster bundle", "ultra-premium-collection": "UPC" };
+  const tipos = (a.formatos || []).map((f) => corto[f] || ((TIPOS_FILTRO.find(([k]) => k === f) || [f, f])[1]).toLowerCase());
+  if (!tipos.length) return "Todos los productos";
+  const lista = tipos.length === 1 ? tipos[0] : `${tipos.slice(0, -1).join(", ")} y ${tipos.at(-1)}`;
+  return (tipos.length === 1 ? "Solo " : "") + lista.charAt(0).toUpperCase() + lista.slice(1);
+}
+
+function abrirColecciones() {
+  const { n, con, sin } = coleccionesOrdenadas();
+  const que = { reposiciones: ["Con reposiciones recientes", "reposiciones"], favoritos: estado.subvista === "coleccion" ? ["Con compras", "compras"] : ["Con favoritos", "favoritos"] }[estado.vista] || ["Con stock ahora", "productos"];
+  const fila = (c) => {
+    const actual = c === estado.coleccion;
+    const sub = c === "__todas" ? `${estado.datos.colecciones.length} colecciones` : queVigila(c);
+    return `<button class="col-fila${c !== "__todas" && !n[c] ? " vacia" : ""}" data-col="${esc(c)}" aria-current="${actual}">
+      <span><b>${c === "__todas" ? "Todo" : esc(c)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</span>
+      <span class="n num" aria-label="${c === "__todas" ? cuentaColeccion(c) : n[c]} ${que[1]}">${c === "__todas" ? cuentaColeccion(c) : n[c]}</span>
+      ${actual ? icono("check") : "<span></span>"}</button>`;
   };
-  $("#tabs").innerHTML = ["__todas", ...colecciones].map((c) =>
-    `<button class="tab" role="tab" data-col="${esc(c)}" aria-selected="${c === estado.coleccion}">${c === "__todas" ? "Todo" : esc(c)}<span class="n num">${cuenta(c)}</span></button>`).join("");
+  $("#cols-contenido").innerHTML = `
+    <div class="ficha-cab" style="grid-template-columns:1fr auto">
+      <div><h2 id="cols-titulo">Colecciones</h2><div class="sub">El número es lo que hay en esta pantalla</div></div>
+      <div class="ficha-acciones"><button class="btn-icono" data-accion="cerrar-cols" aria-label="Cerrar">${icono("x")}</button></div>
+    </div>
+    <div class="ficha-cuerpo">
+      ${fila("__todas")}
+      ${con.length ? `<div class="cols-grupo">${que[0]}</div>${con.map(fila).join("")}` : ""}
+      ${sin.length ? `<div class="cols-grupo">Sin nada ahora</div>${sin.map(fila).join("")}` : ""}
+    </div>`;
+  const d = $("#hoja-colecciones");
+  if (!d.open) d.showModal();
+  d.querySelector('[aria-current="true"]')?.scrollIntoView({ block: "center" });
+}
+
+function elegirColeccion(c) {
+  estado.coleccion = c; estado.tipo = "__todos"; estado.verTodasNovedades = false;
+  history.replaceState(history.state, "", c === "__todas" ? location.pathname : "#" + encodeURIComponent(c));
+  pintar();
+  $(`.tab[data-col="${CSS.escape(c)}"]`)?.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+  window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function pintarStock() {
@@ -2219,12 +2305,14 @@ $("#vistas").addEventListener("click", (e) => {
 
 // ---------------- eventos ----------------
 $("#tabs").addEventListener("click", (e) => {
-  const b = e.target.closest("[data-col]"); if (!b) return;
-  estado.coleccion = b.dataset.col; estado.tipo = "__todos"; estado.verTodasNovedades = false;
-  history.replaceState(history.state, "", estado.coleccion === "__todas" ? location.pathname : "#" + encodeURIComponent(estado.coleccion));
-  pintar();
-  $(`.tab[data-col="${CSS.escape(estado.coleccion)}"]`)?.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  const b = e.target.closest("[data-col]"); if (b) elegirColeccion(b.dataset.col);
+});
+$("#btn-cols").addEventListener("click", abrirColecciones);
+$("#hoja-colecciones").addEventListener("click", (e) => {
+  const d = e.currentTarget;
+  if (e.target === d || e.target.closest("[data-accion=cerrar-cols]")) return d.close();
+  const b = e.target.closest("[data-col]");
+  if (b) { d.close(); elegirColeccion(b.dataset.col); }
 });
 $("#tipos").addEventListener("click", (e) => {
   const b = e.target.closest("[data-tipo]"); if (!b) return;
