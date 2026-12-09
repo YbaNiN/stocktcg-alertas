@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T09:14:03",
+ "actualizado": "2026-12-09T09:23:03",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -827,27 +827,6 @@
      "desde": null,
      "precioAntes": 329.95,
      "bajadaDesde": "2026-11-20T16:10+01:00"
-    },
-    {
-     "titulo": "Case x4 Super Premium Collection Evoluciones Prismáticas",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 619.99,
-     "moneda": "EUR",
-     "tienda": "Darizard9",
-     "idioma": "es",
-     "url": "https://www.darizard9.com/products/case-x4-super-premim-collection-evoluciones-prismticas",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": "2026-12-09T09:15+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Colección Premium con Figura – Evoluciones Prismáticas",
