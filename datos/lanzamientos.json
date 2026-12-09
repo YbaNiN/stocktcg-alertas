@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T23:00:46",
+ "actualizado": "2026-12-09T23:21:49",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -92,6 +92,21 @@
      "url": "https://monarkatcg.store/p/lata-coleccion-greninja-y-sylveon-ex-celebracion-30-aniversario-pokemon/",
      "img": "https://i0.wp.com/monarkatcg.store/wp-content/uploads/2026/12/lata-celebracion-30-aniversario-30th-anniversary-collection-tin-sylveon-greninja-ex-cartas-pokemon-tcg-monarka.jpg?fit=1500%2C1500&ssl=1",
      "foto": "fotos/c2f5a8c03889a490.jpg",
+     "preventa": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--tin"
+    },
+    {
+     "titulo": "Lata 4 Sobres Pokemon 30 Aniversario Sylveon EX Y Greninja EX Sorpresa Espanol",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "tin",
+     "tipoNombre": "Tin",
+     "precio": 96.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "es",
+     "url": "https://pidopop.com/lata-4-sobres-pokemon-30-aniversario-sylveon-ex-y-greninja-ex-sorpresa-espanol-92950.html",
+     "img": "https://pidopop.com/1257660-large_default/lata-4-sobres-pokemon-30-aniversario-sylveon-ex-y-greninja-ex-sorpresa-espanol.jpg",
+     "foto": "fotos/42d0aebe294c2571.jpg",
      "preventa": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--tin"
     },
