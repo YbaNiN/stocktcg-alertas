@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-09T19:10:45+01:00"
+  "Toy Planet": "2026-12-09T19:30:58+01:00"
  },
  "productos": [
   {
@@ -70,41 +70,6 @@
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
      "uds": 12
-    },
-    {
-     "id": "333",
-     "nombre": "Toy Planet Majadahonda",
-     "direccion": "C/De San Joaquín, 3",
-     "cp": "28220",
-     "uds": 1
-    },
-    {
-     "id": "459",
-     "nombre": "Toy Planet Majadahonda",
-     "direccion": "C.C. EQUINOCCIO. C/La Fresa, 2",
-     "cp": "28222",
-     "uds": 2
-    },
-    {
-     "id": "405",
-     "nombre": "Toy Planet Pozuelo de Alarcón",
-     "direccion": "C.C. ZIELO. Avda Europa, 26B",
-     "cp": "28224",
-     "uds": 2
-    },
-    {
-     "id": "431",
-     "nombre": "Toy Planet Torrelodones",
-     "direccion": "C.C. Espacio Torrelodones",
-     "cp": "28250",
-     "uds": 2
-    },
-    {
-     "id": "284",
-     "nombre": "Toy Planet Villalba",
-     "direccion": "C.C. los Valles",
-     "cp": "28400",
-     "uds": 1
     },
     {
      "id": "324",
