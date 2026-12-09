@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T09:28:17",
+ "actualizado": "2026-12-09T10:20:26",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1544,27 +1544,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--collection-box",
      "desde": "2026-12-03T17:55+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Mega Evolution—Ascended Heroes ex Box — Español / Mega Meganium",
-     "coleccion": "Ascended Heroes / Héroes Ascendentes",
-     "tipo": "collection-box",
-     "tipoNombre": "Collection Box",
-     "precio": 39.95,
-     "moneda": "EUR",
-     "tienda": "Pokezilla",
-     "idioma": "es",
-     "url": "https://pokezilla.com/products/pokemon-tcg-mega-evolution-ascended-heroes-ex-box?variant=43720453226586",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672734_in_400x400.jpg",
-     "foto": "fotos/60d3327244e384a3.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/ascended-heroes--collection-box",
-     "desde": "2026-11-25T10:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
