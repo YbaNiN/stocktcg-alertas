@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T18:48:29",
+ "actualizado": "2026-12-09T18:56:59",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12594,6 +12594,116 @@
   {
    "nombre": "Llama Blanca",
    "productos": []
+  },
+  {
+   "nombre": "Tempestad Plateada",
+   "productos": [
+    {
+     "titulo": "Booster Box Tempestad Plateada | POKÉMON | Español",
+     "coleccion": "Silver Tempest / Tempestad Plateada",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 229.99,
+     "moneda": "EUR",
+     "tienda": "TodoHits",
+     "idioma": "es",
+     "url": "https://todohits.com/products/booster-box-tempestad-plateada-pokemon-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/283389_in_400x400.jpg",
+     "foto": "fotos/339800227e3e2dd3.jpg",
+     "preventa": false,
+     "cardmarket": 429.49,
+     "cardmarketPct": -46,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/silver-tempest--booster-box",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Tempestad PlateadaBooster Box Español",
+     "coleccion": "Silver Tempest / Tempestad Plateada",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 239.9,
+     "moneda": "EUR",
+     "tienda": "BimbaCards",
+     "idioma": "es",
+     "url": "https://bimbacards.com/pokemon/booster-box-tempestad-plateada-es/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/283389_in_400x400.jpg",
+     "foto": "fotos/339800227e3e2dd3.jpg",
+     "preventa": false,
+     "cardmarket": 429.49,
+     "cardmarketPct": -44,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/silver-tempest--booster-box",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Sword & Shield-Silver Tempest Booster Box (36 Packs) — Español",
+     "coleccion": "Silver Tempest / Tempestad Plateada",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 259.95,
+     "moneda": "EUR",
+     "tienda": "Pokezilla",
+     "idioma": "es",
+     "url": "https://pokezilla.com/products/sword-shield-silver-tempest-booster-display-box-36-packs?variant=42340191895642",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/283389_in_400x400.jpg",
+     "foto": "fotos/339800227e3e2dd3.jpg",
+     "preventa": false,
+     "cardmarket": 429.49,
+     "cardmarketPct": -39,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/silver-tempest--booster-box",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Tempestad Plateada ETB",
+     "coleccion": "Silver Tempest / Tempestad Plateada",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 149.9,
+     "moneda": "EUR",
+     "tienda": "BimbaCards",
+     "idioma": "es",
+     "url": "https://bimbacards.com/pokemon/etb-silver-tempest-pokemon-tcg/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/283401_in_400x400.jpg",
+     "foto": "fotos/c1ef2b6e89f5e06b.jpg",
+     "preventa": false,
+     "cardmarket": 138.82,
+     "cardmarketPct": 8,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/silver-tempest--etb",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Elite Trainer Box Pokémon Tempestad Plateada - Español",
+     "coleccion": "Silver Tempest / Tempestad Plateada",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 184.95,
+     "moneda": "EUR",
+     "tienda": "Kame House Cards",
+     "idioma": "es",
+     "url": "https://kamehousecards.com/products/elite-trainer-box-pokemon-tempestad-plateada-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/283401_in_400x400.jpg",
+     "foto": "fotos/c1ef2b6e89f5e06b.jpg",
+     "preventa": false,
+     "cardmarket": 138.82,
+     "cardmarketPct": 33,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/silver-tempest--etb",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    }
+   ]
   }
  ]
 }
