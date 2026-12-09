@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T13:24:15",
+ "actualizado": "2026-12-09T17:19:53",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -77,6 +77,21 @@
      "url": "https://bimbacards.com/pokemon/pokemon-30th-celebration-sylveon-ex-tin/",
      "img": "https://bimbacards.com/wp-content/uploads/2026/10/30-aniversario-lata-sylveon-scaled.webp",
      "foto": "fotos/66b1d32165b4e4e7.jpg",
+     "preventa": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--tin"
+    },
+    {
+     "titulo": "Lata Colección Greninja y Sylveon EX – Celebración 30 Aniversario – Pokemon",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "tin",
+     "tipoNombre": "Tin",
+     "precio": 45.95,
+     "moneda": "EUR",
+     "tienda": "Monarka TCG",
+     "idioma": "es",
+     "url": "https://monarkatcg.store/p/lata-coleccion-greninja-y-sylveon-ex-celebracion-30-aniversario-pokemon/",
+     "img": "https://i0.wp.com/monarkatcg.store/wp-content/uploads/2026/12/lata-celebracion-30-aniversario-30th-anniversary-collection-tin-sylveon-greninja-ex-cartas-pokemon-tcg-monarka.jpg?fit=1500%2C1500&ssl=1",
+     "foto": "fotos/c2f5a8c03889a490.jpg",
      "preventa": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--tin"
     },
