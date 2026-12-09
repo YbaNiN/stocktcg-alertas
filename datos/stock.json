@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T01:49:40",
+ "actualizado": "2026-12-09T02:31:50",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10875,6 +10875,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Caja de sobres de Dominio Delta 36 esp (español)",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 209.95,
+     "moneda": "EUR",
+     "tienda": "Three Stones Games",
+     "idioma": "es",
+     "url": "https://threestonesgames.com/products/caja-36-sobres-pokemon-jcc-dominio-delta",
+     "img": "https://wsrv.nl/?url=https%3A%2F%2Fatheneashobby.com%2F114071-large_default%2Fpokemon-tcg-dominio-delta-booster-box-36-espanol.jpg&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Fatheneashobby.com%2F114071-large_default%2Fpokemon-tcg-dominio-delta-booster-box-36-espanol.jpg",
+     "foto": "fotos/4f32965ff6cf3558.jpg",
+     "preventa": false,
+     "cardmarket": 161.04,
+     "cardmarketPct": 12,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-12-09T02:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Pokémon Dominio Delta Booster Box - Español",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
@@ -11438,6 +11459,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Elite Trainer Box - Dominio Delta (español)",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 69.95,
+     "moneda": "EUR",
+     "tienda": "Three Stones Games",
+     "idioma": "es",
+     "url": "https://threestonesgames.com/products/pokemon-tcg-dominio-delta-caja-de-entrenador-elite-castellano",
+     "img": "https://cdn.shopify.com/s/files/1/0952/6971/6315/files/Pokemon-TCG_Mega_Evolution_Delta_Reign_Elite_Trainer_Box_LA-1.webp?v=1793973007&width=320",
+     "foto": "fotos/068bb2fabe67d391.jpg",
+     "preventa": false,
+     "cardmarket": 65.86,
+     "cardmarketPct": -4,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-09T02:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
