@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T17:50:32",
+ "actualizado": "2026-12-09T20:49:46",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -138,23 +138,6 @@
    "foto": "fotos/ad0e7cf022b19a6e.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-pack",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Colección con Figura 30 Aniversario Aleatoria – Español",
-   "coleccion": "30th Celebration / Celebración 30 Aniversario",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 54.9,
-   "moneda": "EUR",
-   "tienda": "Top Rocket Shop",
-   "idioma": "es",
-   "url": "https://toprocketshop.com/products/coleccion-con-figura-30-aniversario-aleatoria-espanol-reserva",
-   "img": "https://cdn.shopify.com/s/files/1/0955/6223/6243/files/figura30.jpg?v=1794390082&width=400",
-   "foto": "fotos/4bf297d110ed29d1.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/30th-anniversary--collection-box",
    "lanzamiento": null,
    "fecha": null
   },
