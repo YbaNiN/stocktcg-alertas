@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T19:02:52",
+ "actualizado": "2026-12-09T19:13:48",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2475,27 +2475,6 @@
      "desde": null,
      "precioAntes": 74.99,
      "bajadaDesde": "2026-11-25T21:10+01:00"
-    },
-    {
-     "titulo": "Pokémon - 30 Aniversario: Bundle (6 Sobres) Español",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "booster-bundle",
-     "tipoNombre": "Booster Bundle",
-     "precio": 78.67,
-     "moneda": "EUR",
-     "tienda": "Padis Store",
-     "idioma": "es",
-     "url": "https://www.padis-store.com/44697-pokemon-30-aniversario-bundle-6-sobres-espanol.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
-     "foto": "fotos/91a213f34f133eae.jpg",
-     "preventa": false,
-     "cardmarket": 60.46,
-     "cardmarketPct": 30,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
-     "desde": "2026-10-27T15:05+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Bundle Celebraciones 30 Aniversario | Celebrations 30th (6 Sobres) — Español",
@@ -11375,27 +11354,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-19T12:31+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB POKEMON DOMINIO DELTA ELITE TRAINER BOX (ESPAÑOL)",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 69.9,
-     "moneda": "EUR",
-     "tienda": "SunnyStore",
-     "idioma": "es",
-     "url": "https://sunnystore.es/products/etb-pokemon-dominio-delta-elite-trainer-box-espanol",
-     "img": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1999990258y00.jpg?v=1794934753&width=400",
-     "foto": "fotos/718455238560c592.jpg",
-     "preventa": false,
-     "cardmarket": 66.05,
-     "cardmarketPct": 6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-21T14:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
