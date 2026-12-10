@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T09:04:37",
+ "actualizado": "2026-12-10T09:53:48",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -169,27 +169,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/mega-evolution--ultra-premium-collection",
      "desde": "2026-11-28T03:20+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Blister con 3 sobres + Promo Weavile - Megaevolución Fuegos Fantasmales - Castellano",
-     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
-     "tipo": "blister",
-     "tipoNombre": "Blister",
-     "precio": 18.99,
-     "moneda": "EUR",
-     "tienda": "Alfriki",
-     "idioma": "es",
-     "url": "https://alfriki.com/products/blister-con-1-sobre-de-pokemon-tcg-megaevolucion-imagen-4-copia",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654156_in_400x400.jpg",
-     "foto": "fotos/dbab981209708c75.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
