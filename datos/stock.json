@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T18:55:11",
+ "actualizado": "2026-12-10T19:23:40",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -619,6 +619,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Super Premium Collection Prismatic Evolutions y Evoluciones Prismáticas — Español",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection",
+     "precio": 189.95,
+     "moneda": "EUR",
+     "tienda": "Kame House Cards",
+     "idioma": "es",
+     "url": "https://kamehousecards.com/products/super-premium-collection-prismatic-evolutions-y-evoluciones-prismaticas?variant=51872557465938",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
+     "foto": "fotos/26394aeaba23de96.jpg",
+     "preventa": false,
+     "cardmarket": 250.01,
+     "cardmarketPct": -24,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
+     "desde": null,
+     "precioAntes": 249.0,
+     "bajadaDesde": "2026-12-10T19:25+01:00"
+    },
+    {
      "titulo": "Evoluciones Prismaticas Super Premium Collection",
      "coleccion": "Prismatic Evolutions",
      "tipo": "ultra-premium-collection",
@@ -680,27 +701,6 @@
      "desde": "2026-11-18T00:25+01:00",
      "precioAntes": 339.9,
      "bajadaDesde": "2026-11-18T13:10+01:00"
-    },
-    {
-     "titulo": "Super Premium Collection Prismatic Evolutions y Evoluciones Prismáticas — Español",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 249.0,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/super-premium-collection-prismatic-evolutions-y-evoluciones-prismaticas?variant=51872557465938",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": 250.01,
-     "cardmarketPct": 0,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": null,
-     "precioAntes": 290.0,
-     "bajadaDesde": "2026-12-01T13:11+01:00"
     },
     {
      "titulo": "Scarlet & Violet-Prismatic Evolutions Super-Premium Collection",
