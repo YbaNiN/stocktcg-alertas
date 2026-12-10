@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T23:18:57",
+ "actualizado": "2026-12-10T23:43:40",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -651,7 +651,7 @@
      "url": "https://flashstore.es/producto/evoluciones-prismaticas-super-premium-collection/",
      "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
      "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": true,
+     "preventa": false,
      "cardmarket": 250.01,
      "cardmarketPct": -23,
      "chollo": true,
