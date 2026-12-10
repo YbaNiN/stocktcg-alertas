@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T10:05+01:00",
+ "actualizado": "2026-12-10T14:05+01:00",
  "campanas": [
   {
    "titulo": "Pokémon: Caja de Entrenador Élite de Megaevolución-Dominio Delta (1 Carta de pro",
@@ -442,6 +442,19 @@
    "foto": "fotos/348378b61c6a7393.jpg",
    "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-bundle",
    "filtro": null
+  },
+  {
+   "titulo": "Caja de Entrenador Élite Megaevolución: Equilibrio Perfecto",
+   "coleccion": "Perfect Order / Equilibrio Perfecto",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 52.99,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0GGHXWSDC?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/51XGl-BB0WL._SL500_.jpg",
+   "foto": "fotos/3c591cc7d5726a8b.jpg",
+   "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
+   "filtro": "Equilibrio Perfecto"
   },
   {
    "titulo": "Expositor de 18 Sobres de Mejora Megaevolución: Equilibrio Perfecto",
