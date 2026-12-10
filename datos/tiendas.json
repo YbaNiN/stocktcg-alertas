@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-10T19:01:13+01:00"
+  "Toy Planet": "2026-12-10T19:10:53+01:00"
  },
  "productos": [
   {
@@ -146,7 +146,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
      "cp": "28017",
-     "uds": 4
+     "uds": 3
     },
     {
      "id": "226",
@@ -237,7 +237,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
      "cp": "28017",
-     "uds": 7
+     "uds": 6
     },
     {
      "id": "226",
@@ -293,7 +293,7 @@
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
-     "uds": 5
+     "uds": 4
     }
    ]
   },
