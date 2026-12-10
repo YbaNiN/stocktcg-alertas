@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T18:09:31",
+ "actualizado": "2026-12-10T18:13:45",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2515,6 +2515,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
      "desde": "2026-12-10T18:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon TCG 30.º Aniversario Ultra Premium Collection Espeon ex - Español",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
+     "precio": 399.9,
+     "moneda": "EUR",
+     "tienda": "Kadoplay",
+     "idioma": "es",
+     "url": "https://kadoplay.com/products/pokemon-tcg-30-aniversario-ultra-premium-collection-espeon-ex-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 311.0,
+     "cardmarketPct": 29,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
+     "desde": "2026-12-10T18:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
