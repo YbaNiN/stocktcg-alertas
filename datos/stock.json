@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T23:43:40",
+ "actualizado": "2026-12-10T23:49:32",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -619,6 +619,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Evoluciones Prismáticas Colección Super Premium Español",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection",
+     "precio": 169.9,
+     "moneda": "EUR",
+     "tienda": "BimbaCards",
+     "idioma": "es",
+     "url": "https://bimbacards.com/pokemon/coleccion-premium-con-figura-evoluciones-prismaticas-pokemon-tcg/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
+     "foto": "fotos/26394aeaba23de96.jpg",
+     "preventa": false,
+     "cardmarket": 250.01,
+     "cardmarketPct": -32,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
+     "desde": "2026-11-17T10:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Super Premium Collection Prismatic Evolutions y Evoluciones Prismáticas — Español",
      "coleccion": "Prismatic Evolutions",
      "tipo": "ultra-premium-collection",
@@ -722,27 +743,6 @@
      "desde": null,
      "precioAntes": 329.95,
      "bajadaDesde": "2026-11-20T16:10+01:00"
-    },
-    {
-     "titulo": "Colección Premium con Figura – Evoluciones Prismáticas",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "premium-collection",
-     "tipoNombre": "Premium Collection",
-     "precio": 169.9,
-     "moneda": "EUR",
-     "tienda": "BimbaCards",
-     "idioma": "es",
-     "url": "https://bimbacards.com/pokemon/coleccion-premium-con-figura-evoluciones-prismaticas-pokemon-tcg/",
-     "img": "https://bimbacards.com/wp-content/uploads/2026/01/image-psd-booster-packs.webp",
-     "foto": "fotos/7758f0e3f42711e2.jpg",
-     "preventa": false,
-     "cardmarket": 239.64,
-     "cardmarketPct": -29,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--premium-collection",
-     "desde": "2026-11-17T10:50+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Poster Collection Pokémon Prismatic Evolutions y Evoluciones Prismáticas — Español",
