@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T15:19:33",
+ "actualizado": "2026-12-10T15:25:31",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2351,6 +2351,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Pokémon - 30 Aniversario: Ultra Premium Collection - Espeon (Español)",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
+     "precio": 344.21,
+     "moneda": "EUR",
+     "tienda": "Padis Store",
+     "idioma": "es",
+     "url": "https://www.padis-store.com/44994-pokemon-30-aniversario-ultra-premium-collection-espeon-espanol.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 311.0,
+     "cardmarketPct": 11,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
+     "desde": null,
+     "precioAntes": 393.38,
+     "bajadaDesde": "2026-12-10T15:25+01:00"
+    },
+    {
      "titulo": "PKM – 30th Celebration Ultra Premium Collection – Pikachu/Umbreon (Variant B)",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -2449,27 +2470,6 @@
      "preventa": false,
      "cardmarket": 311.0,
      "cardmarketPct": 22,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon - 30 Aniversario: Ultra Premium Collection - Espeon (Español)",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 393.38,
-     "moneda": "EUR",
-     "tienda": "Padis Store",
-     "idioma": "es",
-     "url": "https://www.padis-store.com/44994-pokemon-30-aniversario-ultra-premium-collection-espeon-espanol.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 311.0,
-     "cardmarketPct": 26,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": null,
