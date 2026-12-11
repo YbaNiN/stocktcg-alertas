@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-11T04:35+01:00",
+ "actualizado": "2026-12-11T07:05+01:00",
  "campanas": [
+  {
+   "titulo": "Pokémon: Caja de Entrenador Élite de Megaevolución-Dominio Delta (1 Carta de pro",
+   "coleccion": "Delta Reign / Dominio Delta",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 52.99,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0HGG226FP?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/51GSlDk9ElL._SL500_.jpg",
+   "foto": "fotos/5fe48f1b7c1871e1.jpg",
+   "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+   "filtro": "Dominio Delta"
+  },
   {
    "titulo": "Pokémon: Blíster de 3 Sobres de Mejora de Megaevolución-Dominio Delta (1 Carta h",
    "coleccion": "Delta Reign / Dominio Delta",
@@ -480,19 +493,6 @@
    "img": "https://m.media-amazon.com/images/I/41Vjl05zcDL._SL500_.jpg",
    "foto": "fotos/74162dfcffee4933.jpg",
    "stocktcg": "https://stocktcg.net/p/ascended-heroes--mini-tin",
-   "filtro": "Héroes Ascendentes"
-  },
-  {
-   "titulo": "Colección Mega-Feraligatr ex: Héroes Ascendentes",
-   "coleccion": "Ascended Heroes / Héroes Ascendentes",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 24.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0G7HYD9WC?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/51zxPL4vusL._SL500_.jpg",
-   "foto": "fotos/d90a396ab90e751d.jpg",
-   "stocktcg": "https://stocktcg.net/p/ascended-heroes--collection-box",
    "filtro": "Héroes Ascendentes"
   },
   {
