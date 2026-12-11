@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-11T19:01:13+01:00"
+  "Toy Planet": "2026-12-11T19:10:45+01:00"
  },
  "productos": [
   {
@@ -272,7 +272,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 4
+     "uds": 3
     },
     {
      "id": "324",
