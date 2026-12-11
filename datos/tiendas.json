@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-11T18:01:10+01:00"
+  "Toy Planet": "2026-12-11T18:10:49+01:00"
  },
  "productos": [
   {
@@ -251,7 +251,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/Edgard Neville, 20",
      "cp": "28020",
-     "uds": 4
+     "uds": 3
     },
     {
      "id": "461",
