@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-11T09:01:12+01:00"
+  "Toy Planet": "2026-12-11T09:31:01+01:00"
  },
  "productos": [
   {
@@ -126,62 +126,6 @@
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
      "uds": 6
-    }
-   ]
-  },
-  {
-   "cadena": "Toy Planet",
-   "ref": "TPBAN010451",
-   "filtro": "30 Aniversario",
-   "titulo": "Pokémon TCG 30º Aniversario Booster Bundle con 6 Sobres",
-   "tipo": "booster-bundle",
-   "tipoNombre": "Booster Bundle",
-   "precio": 44.99,
-   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-booster-bundle-con-6-sobres-6-anos",
-   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010451_1.png?v=1788743597",
-   "online": false,
-   "tiendas": [
-    {
-     "id": "315",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
-     "cp": "28017",
-     "uds": 3
-    },
-    {
-     "id": "226",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "Avda. de Oporto, 71",
-     "cp": "28019",
-     "uds": 7
-    },
-    {
-     "id": "161",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/Edgard Neville, 20",
-     "cp": "28020",
-     "uds": 4
-    },
-    {
-     "id": "461",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. Plenilunio",
-     "cp": "28022",
-     "uds": 9
-    },
-    {
-     "id": "210",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/La Laguna, 10 Local 4",
-     "cp": "28047",
-     "uds": 8
-    },
-    {
-     "id": "211",
-     "nombre": "Toy Planet Mostoles",
-     "direccion": "C/Badajoz, 28",
-     "cp": "28931",
-     "uds": 4
     }
    ]
   },
@@ -315,6 +259,62 @@
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
      "uds": 2
+    }
+   ]
+  },
+  {
+   "cadena": "Toy Planet",
+   "ref": "TPBAN010451",
+   "filtro": "30 Aniversario",
+   "titulo": "Pokémon TCG 30º Aniversario Booster Bundle con 6 Sobres",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 44.99,
+   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-booster-bundle-con-6-sobres-6-anos",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010451_1.png?v=1788743597",
+   "online": false,
+   "tiendas": [
+    {
+     "id": "315",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
+     "cp": "28017",
+     "uds": 3
+    },
+    {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 7
+    },
+    {
+     "id": "161",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/Edgard Neville, 20",
+     "cp": "28020",
+     "uds": 4
+    },
+    {
+     "id": "461",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. Plenilunio",
+     "cp": "28022",
+     "uds": 9
+    },
+    {
+     "id": "210",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/La Laguna, 10 Local 4",
+     "cp": "28047",
+     "uds": 8
+    },
+    {
+     "id": "211",
+     "nombre": "Toy Planet Mostoles",
+     "direccion": "C/Badajoz, 28",
+     "cp": "28931",
+     "uds": 4
     }
    ]
   }
