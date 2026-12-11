@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-11T20:10:47+01:00"
+  "Toy Planet": "2026-12-11T20:20:46+01:00"
  },
  "productos": [
   {
@@ -197,6 +197,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN048118_1.png?v=1788743580",
    "online": false,
    "tiendas": [
+    {
+     "id": "461",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. Plenilunio",
+     "cp": "28022",
+     "uds": 2
+    },
     {
      "id": "210",
      "nombre": "Toy Planet Madrid",
