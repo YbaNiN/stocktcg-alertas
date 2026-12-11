@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T15:45:02",
+ "actualizado": "2026-12-11T16:13:32",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2015,6 +2015,27 @@
    "nombre": "30 Aniversario",
    "productos": [
     {
+     "titulo": "30 Aniversario ETB",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 79.9,
+     "moneda": "EUR",
+     "tienda": "BimbaCards",
+     "idioma": "es",
+     "url": "https://bimbacards.com/pokemon/etb-30-aniversarioetb-celebracion-30-aniversario-pokemon-tcg/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 106.66,
+     "cardmarketPct": -25,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
+     "desde": "2026-12-05T23:31+01:00",
+     "precioAntes": 99.9,
+     "bajadaDesde": "2026-12-11T16:15+01:00"
+    },
+    {
      "titulo": "Caja de Entrenador Elite Celebración 30TH ESPAÑOL — SOLO ETB",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
@@ -2074,27 +2095,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-12-05T01:05+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "30 Aniversario ETB",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 99.9,
-     "moneda": "EUR",
-     "tienda": "BimbaCards",
-     "idioma": "es",
-     "url": "https://bimbacards.com/pokemon/etb-30-aniversarioetb-celebracion-30-aniversario-pokemon-tcg/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 106.66,
-     "cardmarketPct": -6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
-     "desde": "2026-12-05T23:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
