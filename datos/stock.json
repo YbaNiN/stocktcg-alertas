@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T12:33:50",
+ "actualizado": "2026-12-11T12:38:30",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10089,27 +10089,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/surging-sparks--etb",
      "desde": "2026-11-17T10:50+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Elite Trainer Box Pokémon Surging Sparks y Chispas Fulgurantes (español)",
-     "coleccion": "Surging Sparks / Chispas Fulgurantes",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 140.0,
-     "moneda": "EUR",
-     "tienda": "HobbyGestion",
-     "idioma": "es",
-     "url": "https://hobbygestion.com/products/etb-chispas-fulgurantes-espanol",
-     "img": "https://cdn.shopify.com/s/files/1/1008/2811/9378/files/4554414383.jpg?v=1761597999&width=320",
-     "foto": "fotos/113f82467caa3485.jpg",
-     "preventa": false,
-     "cardmarket": 136.54,
-     "cardmarketPct": -12,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/surging-sparks--etb",
-     "desde": "2026-12-06T14:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
