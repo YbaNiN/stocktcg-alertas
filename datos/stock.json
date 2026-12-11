@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T17:45:46",
+ "actualizado": "2026-12-11T19:00:53",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3297,27 +3297,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-box",
      "desde": "2026-10-18T20:01+02:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Chaos Rising Booster Display (36 packs) — Spanish",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 216.0,
-     "moneda": "EUR",
-     "tienda": "Universe TCG",
-     "idioma": "es",
-     "url": "https://universetcg.com/products/pokemon-tcg-me04-booster-display-chaos-rising-booster-display-36-packs-en?variant=55602603524437",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684444_in_400x400.jpg",
-     "foto": "fotos/596314aad285ec6d.jpg",
-     "preventa": false,
-     "cardmarket": 167.02,
-     "cardmarketPct": 29,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-box",
-     "desde": "2026-12-04T13:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
