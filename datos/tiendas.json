@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-11T21:01:08+01:00"
+  "Toy Planet": "2026-12-11T21:20:44+01:00"
  },
  "productos": [
   {
@@ -230,7 +230,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. PRÍNCIPE PÍO, Paseo la Florida, s/n",
      "cp": "28008",
-     "uds": 4
+     "uds": 3
     },
     {
      "id": "315",
@@ -279,7 +279,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
-     "uds": 10
+     "uds": 30
     },
     {
      "id": "324",
@@ -293,7 +293,7 @@
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
      "cp": "28922",
-     "uds": 11
+     "uds": 8
     },
     {
      "id": "211",
