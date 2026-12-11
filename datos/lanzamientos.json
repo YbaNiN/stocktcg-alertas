@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T17:45:46",
+ "actualizado": "2026-12-11T23:24:03",
  "lanzamientos": [
   {
    "slug": "aura-seeker-jp",
@@ -20,6 +20,21 @@
    "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
    "foto": "fotos/3475a6f4a57ec163.jpg",
    "ofertas": [
+    {
+     "titulo": "Álbum Pokémon 30 Aniversario – Solo binder, sin sobres",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "booster-pack",
+     "tipoNombre": "Sobre / Pack",
+     "precio": 9.99,
+     "moneda": "EUR",
+     "tienda": "Reino de Cartas",
+     "idioma": "es",
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/30-aniversario/album-pokemon-30-aniversario-solo-binder-sin-sobres/",
+     "img": "https://reinodecartas.com/wp-content/uploads/2026/09/album-es-catalogo-ES.webp",
+     "foto": "fotos/b495011c4616059f.jpg",
+     "preventa": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-pack"
+    },
     {
      "titulo": "Pokemon Celebración 30Th Aniversario Latas",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
