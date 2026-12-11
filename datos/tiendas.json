@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-11T15:01:18+01:00"
+  "Toy Planet": "2026-12-11T15:10:49+01:00"
  },
  "productos": [
   {
@@ -146,7 +146,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
      "cp": "28017",
-     "uds": 1
+     "uds": 2
     },
     {
      "id": "226",
@@ -174,7 +174,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 8
+     "uds": 7
     },
     {
      "id": "211",
@@ -279,7 +279,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
-     "uds": 7
+     "uds": 6
     },
     {
      "id": "356",
