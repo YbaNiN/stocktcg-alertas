@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T10:23:34",
+ "actualizado": "2026-12-11T10:48:32",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10051,6 +10051,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Elite Trainer Box Pokémon Surging Sparks y Chispas Fulgurantes — Español",
+     "coleccion": "Surging Sparks / Chispas Fulgurantes",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 119.95,
+     "moneda": "EUR",
+     "tienda": "Kame House Cards",
+     "idioma": "es",
+     "url": "https://kamehousecards.com/products/elite-trainer-box-pokemon-surging-sparks-y-chispas-fulgurantes?variant=51872581878098",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/565630_in_400x400.jpg",
+     "foto": "fotos/28dd9ecb044cc77a.jpg",
+     "preventa": false,
+     "cardmarket": 136.54,
+     "cardmarketPct": -12,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/surging-sparks--etb",
+     "desde": "2026-12-11T10:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Chispas Fulgurantes ETB",
      "coleccion": "Surging Sparks / Chispas Fulgurantes",
      "tipo": "etb",
@@ -10085,7 +10106,7 @@
      "foto": "fotos/113f82467caa3485.jpg",
      "preventa": false,
      "cardmarket": 136.54,
-     "cardmarketPct": -9,
+     "cardmarketPct": -12,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/surging-sparks--etb",
      "desde": "2026-12-06T14:35+01:00",
