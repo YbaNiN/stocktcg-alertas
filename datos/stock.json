@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:39:50",
+ "actualizado": "2026-12-12T12:54:41",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1859,6 +1859,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--blister",
      "desde": "2026-11-17T10:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "[PKM] Blíster de 3 sobres + Promo - Héroes Ascendentes(Castellano) — Gastly",
+     "coleccion": "Ascended Heroes / Héroes Ascendentes",
+     "tipo": "blister",
+     "tipoNombre": "Blister",
+     "precio": 42.95,
+     "moneda": "EUR",
+     "tienda": "Shark Games Center",
+     "idioma": "es",
+     "url": "https://sharkgamescenter.es/products/pkm-blister-de-3-sobres-promo-heroes-ascendentescastellano?variant=57361930224000",
+     "img": "https://cdn.shopify.com/s/files/1/0958/5675/5072/files/me2pt5-tech-sticker-collection-169-es_-_copia_2.png?v=1764505103&width=400",
+     "foto": "fotos/4cffd94f68834dc2.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/ascended-heroes--blister",
+     "desde": "2026-12-12T12:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
