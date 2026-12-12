@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T00:08:34",
+ "actualizado": "2026-12-13T00:43:48",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -5915,6 +5915,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Display (36 sobres) - Oscuridad Absoluta [ESP]",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 169.95,
+     "moneda": "EUR",
+     "tienda": "AllInTCG",
+     "idioma": "es",
+     "url": "https://allintcg.com/products/display-36-sobres-oscuridad-absoluta-esp-1",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
+     "foto": "fotos/2d95d5c132a0c8f0.jpg",
+     "preventa": false,
+     "cardmarket": 166.43,
+     "cardmarketPct": 2,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
+     "desde": "2026-11-03T11:31+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Caja de 36 sobres de Oscuridad Absoluta ES (español)",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "booster-box",
@@ -5953,27 +5974,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
      "desde": "2026-11-08T23:05+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Display (36 sobres) - Oscuridad Absoluta [ESP]",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 174.95,
-     "moneda": "EUR",
-     "tienda": "AllInTCG",
-     "idioma": "es",
-     "url": "https://allintcg.com/products/display-36-sobres-oscuridad-absoluta-esp-1",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
-     "foto": "fotos/2d95d5c132a0c8f0.jpg",
-     "preventa": false,
-     "cardmarket": 166.43,
-     "cardmarketPct": 5,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
-     "desde": "2026-11-03T11:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
