@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:54:41",
+ "actualizado": "2026-12-12T13:14:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7637,27 +7637,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "ETB Oscuridad Absoluta | Élite Pitch Black — Español",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 89.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "es",
-     "url": "https://pokemillon.com/products/etb-pitch-black?variant=54451707707715",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 64.31,
-     "cardmarketPct": 40,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-     "desde": "2026-12-01T22:45+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Caja Entrenador Elite Pokemon Oscuridad Absoluta Espanol",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "etb",
@@ -12131,6 +12110,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-17T18:31+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "[PKM] Caja de entrenador élite Pokémon ETB - Dominio Delta (Castellano)",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 79.95,
+     "moneda": "EUR",
+     "tienda": "Shark Games Center",
+     "idioma": "es",
+     "url": "https://sharkgamescenter.es/products/pkm-caja-de-entrenador-elite-pokemon-etb-dominio-delta-castellano",
+     "img": "https://cdn.shopify.com/s/files/1/0958/5675/5072/files/DOMINIO-DELTA-ETB.jpg?v=1797073768&width=400",
+     "foto": "fotos/8a5a867bf4ff7526.jpg",
+     "preventa": false,
+     "cardmarket": 66.11,
+     "cardmarketPct": 21,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-12T13:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
