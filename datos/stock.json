@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T16:43:24",
+ "actualizado": "2026-12-12T16:55:27",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2139,6 +2139,27 @@
      "desde": "2026-11-27T11:35+01:00",
      "precioAntes": 129.99,
      "bajadaDesde": "2026-12-03T16:01+01:00"
+    },
+    {
+     "titulo": "ETB Celebraciones 30 Aniversario | Élite Celebrations 30th — Español (dañada)",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 109.9,
+     "moneda": "EUR",
+     "tienda": "Pokemillon",
+     "idioma": "es",
+     "url": "https://pokemillon.com/products/etb-30th?variant=55018315088195",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 107.49,
+     "cardmarketPct": 2,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
+     "desde": "2026-12-12T16:55+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Pokémon TCG Celebración 30th Aniversario Elite Trainer Box Español – ETB Original Sellada",
