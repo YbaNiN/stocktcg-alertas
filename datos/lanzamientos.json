@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T19:50:23",
+ "actualizado": "2026-12-12T20:38:33",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -260,23 +260,6 @@
    "foto": "fotos/65427fc2081aaa53.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/lumiose-city--mini-tin-display",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Pokemon Deck Crafters Collection",
-   "coleccion": "Deck Crafter's Collection",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 10.9,
-   "moneda": "EUR",
-   "tienda": "FlashStore",
-   "idioma": "es",
-   "url": "https://flashstore.es/producto/pokemon-deck-crafters-collection/",
-   "img": "https://flashstore.es/wp-content/uploads/2026/12/crafter.jpg",
-   "foto": "fotos/4a2d502ccee0c131.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/deck-crafters-collection--collection-box",
    "lanzamiento": null,
    "fecha": null
   },
