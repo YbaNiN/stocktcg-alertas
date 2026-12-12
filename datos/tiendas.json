@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-12T17:05:36+01:00"
+  "Toy Planet": "2026-12-12T17:15:44+01:00"
  },
  "productos": [
   {
@@ -216,7 +216,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. PRÍNCIPE PÍO, Paseo la Florida, s/n",
      "cp": "28008",
-     "uds": 3
+     "uds": 2
     },
     {
      "id": "315",
