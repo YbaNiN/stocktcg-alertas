@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-12T20:15:44+01:00"
+  "Toy Planet": "2026-12-12T21:15:47+01:00"
  },
  "productos": [
   {
@@ -97,7 +97,7 @@
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
      "cp": "28922",
-     "uds": 7
+     "uds": 6
     },
     {
      "id": "211",
@@ -125,7 +125,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "Avda. de Oporto, 71",
      "cp": "28019",
-     "uds": 7
+     "uds": 5
     },
     {
      "id": "161",
@@ -251,14 +251,14 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
-     "uds": 5
+     "uds": 1
     },
     {
      "id": "356",
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
      "cp": "28922",
-     "uds": 5
+     "uds": 2
     },
     {
      "id": "211",
