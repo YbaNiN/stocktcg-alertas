@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T13:48:05",
+ "actualizado": "2026-12-12T13:54:07",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11251,6 +11251,27 @@
      "desde": "2026-12-06T02:35+01:00",
      "precioAntes": 69.99,
      "bajadaDesde": "2026-12-12T00:35+01:00"
+    },
+    {
+     "titulo": "ETB Dominio Delta — Español",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.9,
+     "moneda": "EUR",
+     "tienda": "La Boveda Friki",
+     "idioma": "es",
+     "url": "https://labovedafriki.es/products/etb-30-dominio-delta?variant=58170101104980",
+     "img": "https://cdn.shopify.com/s/files/1/0971/8526/8052/files/ETBDominioDeltaLabovedafriki.png?v=1793902326&width=400",
+     "foto": "fotos/3d0ec3dcb258e62e.jpg",
+     "preventa": false,
+     "cardmarket": 66.11,
+     "cardmarketPct": -2,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-12T13:55+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Elite Trainer Box Dominio Delta – Pokémon (español)",
