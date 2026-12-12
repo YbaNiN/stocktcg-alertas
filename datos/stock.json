@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T14:23:09",
+ "actualizado": "2026-12-12T16:43:24",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -316,6 +316,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pokemon-day--blister",
      "desde": "2026-11-19T11:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Sobre 3 Cartas Fuegos Fantasmales | Phantasmal Flames Fun Pack m2 — Español",
+     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
+     "tipo": "booster-pack",
+     "tipoNombre": "Sobre / Pack",
+     "precio": 0.99,
+     "moneda": "EUR",
+     "tienda": "Pokemillon",
+     "idioma": "es",
+     "url": "https://pokemillon.com/products/phantasmal-flames-fun-pack?variant=54806935175491",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654144_in_400x400.jpg",
+     "foto": "fotos/b7cfb66e55450ee6.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--booster-pack",
+     "desde": "2026-12-12T16:45+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
