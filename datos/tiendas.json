@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-12T14:15:53+01:00"
+  "Toy Planet": "2026-12-12T14:35:37+01:00"
  },
  "productos": [
   {
@@ -84,13 +84,6 @@
      "direccion": "C.C. EQUINOCCIO. C/La Fresa, 2",
      "cp": "28222",
      "uds": 2
-    },
-    {
-     "id": "405",
-     "nombre": "Toy Planet Pozuelo de Alarcón",
-     "direccion": "C.C. ZIELO. Avda Europa, 26B",
-     "cp": "28224",
-     "uds": 1
     },
     {
      "id": "431",
