@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-12T17:15:44+01:00"
+  "Toy Planet": "2026-12-12T17:35:43+01:00"
  },
  "productos": [
   {
@@ -83,7 +83,7 @@
      "nombre": "Toy Planet Torrelodones",
      "direccion": "C.C. Espacio Torrelodones",
      "cp": "28250",
-     "uds": 2
+     "uds": 1
     },
     {
      "id": "284",
