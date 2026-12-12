@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T09:44:51",
+ "actualizado": "2026-12-12T09:55:24",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1229,27 +1229,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--etb",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon - ETB Héroes Ascendentes - Español — Español",
-     "coleccion": "Ascended Heroes / Héroes Ascendentes",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 100.0,
-     "moneda": "EUR",
-     "tienda": "Factory Cards",
-     "idioma": "es",
-     "url": "https://factorycardstcg.com/products/reserva-heroes-ascendentes-elite-trainer-box-etb-espanol?variant=57009782194441",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/668496_in_400x400.jpg",
-     "foto": "fotos/40799851c627c011.jpg",
-     "preventa": false,
-     "cardmarket": 112.14,
-     "cardmarketPct": -11,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/ascended-heroes--etb",
-     "desde": "2026-12-12T09:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
