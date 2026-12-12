@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T21:49:17",
+ "actualizado": "2026-12-12T23:59:53",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2208,7 +2208,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
      "tipoNombre": "ETB",
-     "precio": 160.95,
+     "precio": 160.48,
      "moneda": "EUR",
      "tienda": "Pidopop",
      "idioma": "es",
@@ -2217,7 +2217,7 @@
      "foto": "fotos/3475a6f4a57ec163.jpg",
      "preventa": false,
      "cardmarket": 106.76,
-     "cardmarketPct": 51,
+     "cardmarketPct": 50,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-12-11T09:05+01:00",
@@ -2439,7 +2439,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "booster-bundle",
      "tipoNombre": "Booster Bundle",
-     "precio": 91.95,
+     "precio": 91.47,
      "moneda": "EUR",
      "tienda": "Pidopop",
      "idioma": "es",
