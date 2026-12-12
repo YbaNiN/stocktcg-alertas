@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T09:55:24",
+ "actualizado": "2026-12-12T10:38:30",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2334,7 +2334,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "booster-bundle",
      "tipoNombre": "Booster Bundle",
-     "precio": 68.95,
+     "precio": 64.95,
      "moneda": "EUR",
      "tienda": "Kame House Cards",
      "idioma": "es",
@@ -2343,12 +2343,12 @@
      "foto": "fotos/91a213f34f133eae.jpg",
      "preventa": false,
      "cardmarket": 61.13,
-     "cardmarketPct": 13,
+     "cardmarketPct": 6,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-12-01T22:20+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
+     "precioAntes": 68.95,
+     "bajadaDesde": "2026-12-12T10:40+01:00"
     },
     {
      "titulo": "Pokémon TCG 30th Celebration Booster Bundle Español (6 Sobres) Original Sellado",
