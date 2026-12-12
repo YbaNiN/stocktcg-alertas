@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-12T18:05:36+01:00"
+  "Toy Planet": "2026-12-12T18:15:41+01:00"
  },
  "productos": [
   {
@@ -237,7 +237,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/Edgard Neville, 20",
      "cp": "28020",
-     "uds": 3
+     "uds": 2
     },
     {
      "id": "210",
@@ -272,7 +272,7 @@
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
      "cp": "28922",
-     "uds": 7
+     "uds": 6
     },
     {
      "id": "211",
