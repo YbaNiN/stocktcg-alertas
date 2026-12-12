@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-12T18:15:41+01:00"
+  "Toy Planet": "2026-12-12T18:35:39+01:00"
  },
  "productos": [
   {
@@ -70,13 +70,6 @@
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
      "uds": 12
-    },
-    {
-     "id": "333",
-     "nombre": "Toy Planet Majadahonda",
-     "direccion": "C/De San Joaquín, 3",
-     "cp": "28220",
-     "uds": 1
     },
     {
      "id": "431",
