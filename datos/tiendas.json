@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-12T14:05:46+01:00"
+  "Toy Planet": "2026-12-12T14:15:53+01:00"
  },
  "productos": [
   {
@@ -181,7 +181,7 @@
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
-     "uds": 3
+     "uds": 2
     }
    ]
   },
@@ -286,7 +286,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
-     "uds": 6
+     "uds": 5
     },
     {
      "id": "356",
