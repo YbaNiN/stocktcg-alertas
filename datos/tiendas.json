@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-12T07:01:09+01:00"
+  "Toy Planet": "2026-12-12T07:10:44+01:00"
  },
  "productos": [
   {
@@ -187,34 +187,6 @@
   },
   {
    "cadena": "Toy Planet",
-   "ref": "TPBAN048118",
-   "filtro": "30 Aniversario",
-   "titulo": "Pokémon TCG 30º Aniversario Ultra Premium Collection Edición 2",
-   "tipo": "ultra-premium-collection",
-   "tipoNombre": "Ultra Premium Collection",
-   "precio": 249.99,
-   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-ultra-premium-collection-edicion-2-6-anos",
-   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN048118_1.png?v=1788743580",
-   "online": false,
-   "tiendas": [
-    {
-     "id": "461",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. Plenilunio",
-     "cp": "28022",
-     "uds": 2
-    },
-    {
-     "id": "210",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/La Laguna, 10 Local 4",
-     "cp": "28047",
-     "uds": 2
-    }
-   ]
-  },
-  {
-   "cadena": "Toy Planet",
    "ref": "TPBAN010447",
    "filtro": "30 Aniversario",
    "titulo": "Pokémon TCG 30º Aniversario Caja de Entrenador Élite",
@@ -321,6 +293,34 @@
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
+     "uds": 2
+    }
+   ]
+  },
+  {
+   "cadena": "Toy Planet",
+   "ref": "TPBAN048118",
+   "filtro": "30 Aniversario",
+   "titulo": "Pokémon TCG 30º Aniversario Ultra Premium Collection Edición 2",
+   "tipo": "ultra-premium-collection",
+   "tipoNombre": "Ultra Premium Collection",
+   "precio": 249.99,
+   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-ultra-premium-collection-edicion-2-6-anos",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN048118_1.png?v=1788743580",
+   "online": false,
+   "tiendas": [
+    {
+     "id": "461",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. Plenilunio",
+     "cp": "28022",
+     "uds": 2
+    },
+    {
+     "id": "210",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/La Laguna, 10 Local 4",
+     "cp": "28047",
      "uds": 2
     }
    ]
