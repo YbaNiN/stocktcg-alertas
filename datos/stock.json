@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T00:39:47",
+ "actualizado": "2026-12-12T01:20:29",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12550,27 +12550,6 @@
      "preventa": false,
      "cardmarket": 423.74,
      "cardmarketPct": -43,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/silver-tempest--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Sword & Shield-Silver Tempest Booster Box (36 Packs) — Español",
-     "coleccion": "Silver Tempest / Tempestad Plateada",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 259.95,
-     "moneda": "EUR",
-     "tienda": "Pokezilla",
-     "idioma": "es",
-     "url": "https://pokezilla.com/products/sword-shield-silver-tempest-booster-display-box-36-packs?variant=42340191895642",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/283389_in_400x400.jpg",
-     "foto": "fotos/339800227e3e2dd3.jpg",
-     "preventa": false,
-     "cardmarket": 423.74,
-     "cardmarketPct": -39,
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/silver-tempest--booster-box",
      "desde": null,
