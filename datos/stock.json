@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T23:05:26",
+ "actualizado": "2026-12-13T23:19:53",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1182,6 +1182,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--booster-pack",
      "desde": "2026-11-20T00:01+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Super Premium Collection Evoluciones Prismáticas | Prismatic Evolutions — Español - Solo Tapete",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "otros",
+     "tipoNombre": "Otros",
+     "precio": 19.9,
+     "moneda": "EUR",
+     "tienda": "Pokemillon",
+     "idioma": "es",
+     "url": "https://pokemillon.com/products/super-prismatic?variant=55145905389891",
+     "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2025-02-26_212859.png?v=1751061855&width=400",
+     "foto": "fotos/f931f3887c3683b3.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": null,
+     "desde": "2026-12-13T23:20+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
