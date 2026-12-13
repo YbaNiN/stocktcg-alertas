@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T00:10:38",
+ "actualizado": "2026-12-14T00:50:17",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2877,27 +2877,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-box",
      "desde": "2026-10-21T11:10+02:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Display Box (36 Packs) — Español",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 179.95,
-     "moneda": "EUR",
-     "tienda": "Pokezilla",
-     "idioma": "es",
-     "url": "https://pokezilla.com/products/pokemon-tcg-mega-evolution-chaos-rising-booster-display-box-36-packs-preventa?variant=43087257993306",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684444_in_400x400.jpg",
-     "foto": "fotos/596314aad285ec6d.jpg",
-     "preventa": false,
-     "cardmarket": 168.07,
-     "cardmarketPct": 7,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-box",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
