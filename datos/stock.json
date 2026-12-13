@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T21:50:20",
+ "actualizado": "2026-12-13T22:13:30",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2179,6 +2179,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-12-11T09:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Booster Bundle 30 Aniversario",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "booster-bundle",
+     "tipoNombre": "Booster Bundle",
+     "precio": 54.95,
+     "moneda": "EUR",
+     "tienda": "Iberian Collect",
+     "idioma": "es",
+     "url": "https://iberiancollect.com/products/booster-bundle-30-aniversario",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
+     "foto": "fotos/91a213f34f133eae.jpg",
+     "preventa": false,
+     "cardmarket": 61.92,
+     "cardmarketPct": -11,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
+     "desde": "2026-12-13T22:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -8979,8 +9000,8 @@
      "tienda": "Universe TCG",
      "idioma": "es",
      "url": "https://universetcg.com/products/pokemon-tcg-sv10-booster-display-destined-rivals-booster-display-36-packs-en?variant=55621373460821",
-     "img": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pad_60506296418645.png?v=1795022355&width=400",
-     "foto": "fotos/0be284481f648a3d.jpg",
+     "img": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/SV10_3D_Booster_Display_36ct_Front_ES.jpg?v=1797195971&width=400",
+     "foto": "fotos/73ee4f3c1bbf0739.jpg",
      "preventa": false,
      "cardmarket": null,
      "cardmarketPct": null,
