@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T00:03:10",
+ "actualizado": "2026-12-13T17:05:11",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -260,23 +260,6 @@
    "foto": "fotos/65427fc2081aaa53.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/lumiose-city--mini-tin-display",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Booster Box de Rivales Predestinados - Español",
-   "coleccion": "Destined Rivals",
-   "tipo": "booster-box",
-   "tipoNombre": "Booster Box / Display",
-   "precio": 189.95,
-   "moneda": "EUR",
-   "tienda": "Area 151",
-   "idioma": "es",
-   "url": "https://area151.es/products/destined-rivals",
-   "img": "https://tcgplayer-cdn.tcgplayer.com/product/624679_in_400x400.jpg",
-   "foto": "fotos/fe01e654f615e5f0.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/destined-rivals--booster-box",
    "lanzamiento": null,
    "fecha": null
   },

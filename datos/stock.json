@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T16:53:14",
+ "actualizado": "2026-12-13T17:05:11",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -764,27 +764,6 @@
      "desde": null,
      "precioAntes": 329.95,
      "bajadaDesde": "2026-11-20T16:10+01:00"
-    },
-    {
-     "titulo": "Poster Collection Pokémon Prismatic Evolutions y Evoluciones Prismáticas — Español",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "collection-box",
-     "tipoNombre": "Collection Box",
-     "precio": 44.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/poster-collection-pokemon-prismatic-evolutions-y-evoluciones-prismaticas?variant=51872569753938",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/606881_in_400x400.jpg",
-     "foto": "fotos/1737d716333cf472.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--collection-box",
-     "desde": "2026-11-30T08:50+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Evoluciones Prismaticas Surprise Box",
@@ -8674,27 +8653,6 @@
      "desde": "2026-11-09T02:35+01:00",
      "precioAntes": 209.9,
      "bajadaDesde": "2026-12-12T00:35+01:00"
-    },
-    {
-     "titulo": "Booster Box de Rivales Predestinados - Español",
-     "coleccion": "Destined Rivals",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 189.95,
-     "moneda": "EUR",
-     "tienda": "Area 151",
-     "idioma": "es",
-     "url": "https://area151.es/products/destined-rivals",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/624679_in_400x400.jpg",
-     "foto": "fotos/fe01e654f615e5f0.jpg",
-     "preventa": true,
-     "cardmarket": 271.46,
-     "cardmarketPct": -30,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/destined-rivals--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Pokémon Rivales Predestinados – Caja de 36 Sobres (español)",
