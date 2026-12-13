@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T20:55:15",
+ "actualizado": "2026-12-13T21:38:34",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3341,27 +3341,6 @@
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Megaevolución: Caos Creciente - Español",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 54.99,
-     "moneda": "EUR",
-     "tienda": "TCG VAL",
-     "idioma": "es",
-     "url": "https://www.tcgval.com/products/sin-titulo-29may_16-10-53",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
-     "foto": "fotos/e6d5c1e6ca551409.jpg",
-     "preventa": false,
-     "cardmarket": 61.77,
-     "cardmarketPct": -11,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
-     "desde": null,
-     "precioAntes": 59.99,
-     "bajadaDesde": "2026-11-12T17:25+01:00"
     },
     {
      "titulo": "Elite Trainer Box Caos Creciente (español)",
