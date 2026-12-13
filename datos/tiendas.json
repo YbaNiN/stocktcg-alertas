@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-13T13:15:43+01:00"
+  "Toy Planet": "2026-12-13T13:55:40+01:00"
  },
  "productos": [
   {
@@ -70,13 +70,6 @@
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
      "uds": 12
-    },
-    {
-     "id": "431",
-     "nombre": "Toy Planet Torrelodones",
-     "direccion": "C.C. Espacio Torrelodones",
-     "cp": "28250",
-     "uds": 1
     },
     {
      "id": "324",
