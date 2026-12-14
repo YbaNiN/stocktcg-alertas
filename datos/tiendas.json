@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-14T17:05:44+01:00"
+  "Toy Planet": "2026-12-14T17:15:45+01:00"
  },
  "productos": [
   {
@@ -139,7 +139,7 @@
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
-     "uds": 2
+     "uds": 1
     }
    ]
   },
@@ -216,7 +216,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
-     "uds": 28
+     "uds": 27
     },
     {
      "id": "277",
