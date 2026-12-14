@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T17:05:11",
+ "actualizado": "2026-12-14T15:01:51",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -379,40 +379,6 @@
    "foto": "fotos/139b09192ad82863.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/mega-evolution--mini-tin",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Pokemon TCG – Lata Mega Darkrai EX – ESPAÑOL [RESERVA]",
-   "coleccion": "Mega Evolution",
-   "tipo": "tin",
-   "tipoNombre": "Tin",
-   "precio": 29.9,
-   "moneda": "EUR",
-   "tienda": "Manavortex",
-   "idioma": "es",
-   "url": "https://manavortex.es/product/pokemon-tcg-lata-mega-darkrai-ex-espanol-reserva/",
-   "img": "https://manavortex.es/wp-content/uploads/2026/08/descarga.png",
-   "foto": "fotos/f9c0abbb0537bb65.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/mega-evolution--tin",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Pokemon TCG – Lata Mega Dragonite EX – ESPAÑOL [RESERVA]",
-   "coleccion": "Mega Evolution",
-   "tipo": "tin",
-   "tipoNombre": "Tin",
-   "precio": 29.9,
-   "moneda": "EUR",
-   "tienda": "Manavortex",
-   "idioma": "es",
-   "url": "https://manavortex.es/product/pokemon-tcg-lata-mega-dragonite-ex-espanol-reserva/",
-   "img": "https://manavortex.es/wp-content/uploads/2026/08/descarga-3.png",
-   "foto": "fotos/6e0e4010f04b63eb.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/mega-evolution--tin",
    "lanzamiento": null,
    "fecha": null
   },
