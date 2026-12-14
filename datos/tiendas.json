@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-14T13:05:35+01:00"
+  "Toy Planet": "2026-12-14T13:15:47+01:00"
  },
  "productos": [
   {
@@ -195,7 +195,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
      "cp": "28017",
-     "uds": 4
+     "uds": 3
     },
     {
      "id": "226",
