@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-14T09:05:37+01:00"
+  "Toy Planet": "2026-12-14T09:35:32+01:00"
  },
  "productos": [
   {
@@ -226,6 +226,27 @@
      "uds": 28
     },
     {
+     "id": "277",
+     "nombre": "Toy Planet Aranjuez",
+     "direccion": "C.C. El Deleite",
+     "cp": "28300",
+     "uds": 6
+    },
+    {
+     "id": "273",
+     "nombre": "Toy Planet Pinto",
+     "direccion": "C.C. Éboli",
+     "cp": "28320",
+     "uds": 6
+    },
+    {
+     "id": "69",
+     "nombre": "Toy Planet Valdemoro",
+     "direccion": "C.C. el Reston",
+     "cp": "28340",
+     "uds": 6
+    },
+    {
      "id": "356",
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
@@ -253,6 +274,20 @@
    "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010190_1.png?v=1764371526",
    "online": false,
    "tiendas": [
+    {
+     "id": "277",
+     "nombre": "Toy Planet Aranjuez",
+     "direccion": "C.C. El Deleite",
+     "cp": "28300",
+     "uds": 1
+    },
+    {
+     "id": "273",
+     "nombre": "Toy Planet Pinto",
+     "direccion": "C.C. Éboli",
+     "cp": "28320",
+     "uds": 10
+    },
     {
      "id": "211",
      "nombre": "Toy Planet Mostoles",
