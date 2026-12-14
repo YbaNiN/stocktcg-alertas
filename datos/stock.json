@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T15:35:10",
+ "actualizado": "2026-12-14T17:05:23",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10768,27 +10768,6 @@
      "desde": "2026-11-12T10:10+01:00",
      "precioAntes": 214.95,
      "bajadaDesde": "2026-11-13T20:20+01:00"
-    },
-    {
-     "titulo": "Delta Reign - Booster Box",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 199.99,
-     "moneda": "EUR",
-     "tienda": "Darizard9",
-     "idioma": "es",
-     "url": "https://www.darizard9.com/products/delta-regn-boostr-box",
-     "img": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/P11222-ME06_3D_Booster_Display_36ct_Left_EN-3644x5001-40d6697.webp?v=1794237797&width=400",
-     "foto": "fotos/8a6cee8db84ebd33.jpg",
-     "preventa": false,
-     "cardmarket": 163.92,
-     "cardmarketPct": 22,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-11-29T12:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Caja Dominio Delta en español | 36 sobres Pokémon",
