@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T00:07:57",
+ "actualizado": "2026-12-15T00:33:02",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -4900,27 +4900,6 @@
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Megaevolución: Equilibrio Perfecto - Español",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 54.99,
-     "moneda": "EUR",
-     "tienda": "TCG VAL",
-     "idioma": "es",
-     "url": "https://www.tcgval.com/products/sin-titulo-17abr_18-02",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672401_in_400x400.jpg",
-     "foto": "fotos/6cb54c5c3b7d16c3.jpg",
-     "preventa": false,
-     "cardmarket": 58.47,
-     "cardmarketPct": -6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-     "desde": null,
-     "precioAntes": 59.99,
-     "bajadaDesde": "2026-11-12T17:25+01:00"
     },
     {
      "titulo": "Pokémon - ETB Equilibrio Perfecto - Español",
