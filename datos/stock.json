@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T15:01:51",
+ "actualizado": "2026-12-14T15:35:10",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -4877,27 +4877,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
      "desde": "2026-10-18T20:01+02:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon - ETB Equilibrio Perfecto - Español",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 50.0,
-     "moneda": "EUR",
-     "tienda": "Factory Cards",
-     "idioma": "es",
-     "url": "https://factorycardstcg.com/products/pokemon-caja-de-enrenador-elite-etb-orden-perfecto-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672401_in_400x400.jpg",
-     "foto": "fotos/6cb54c5c3b7d16c3.jpg",
-     "preventa": false,
-     "cardmarket": 58.47,
-     "cardmarketPct": -14,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-     "desde": "2026-12-12T09:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
