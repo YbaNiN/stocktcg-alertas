@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T16:09:45",
+ "actualizado": "2026-12-15T16:19:14",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12330,27 +12330,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/stellar-crown--etb",
      "desde": "2026-12-01T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon - Escarlata y Púrpura 7 Corona Astral SV07: Caja de Entrenador de Elite (Español)",
-     "coleccion": "Stellar Crown",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 78.67,
-     "moneda": "EUR",
-     "tienda": "Padis Store",
-     "idioma": "es",
-     "url": "https://www.padis-store.com/44005-pokemon-escarlata-y-purpura-7-corona-astral-caja-de-entrenador-de-elite-espanol.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/557350_in_400x400.jpg",
-     "foto": "fotos/1fb2eb176ffcf2f4.jpg",
-     "preventa": false,
-     "cardmarket": 93.42,
-     "cardmarketPct": -16,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/stellar-crown--etb",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
