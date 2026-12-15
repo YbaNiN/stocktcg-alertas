@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T15:01:51",
+ "actualizado": "2026-12-15T17:44:11",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -175,23 +175,6 @@
    "foto": "fotos/bfcc5b3249610bf5.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/30th-anniversary--mini-tin",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "30th Celebration Ultra-Premium Collection Umbreon ex - Español",
-   "coleccion": "30th Celebration / Celebración 30 Aniversario",
-   "tipo": "ultra-premium-collection",
-   "tipoNombre": "Ultra Premium Collection",
-   "precio": 370.0,
-   "moneda": "EUR",
-   "tienda": "Area 151",
-   "idioma": "es",
-   "url": "https://area151.es/products/pokemon-30th-celebration-ultra-premium-collection-espeon",
-   "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-   "foto": "fotos/3330da7a6eebd854.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection",
    "lanzamiento": null,
    "fecha": null
   },
