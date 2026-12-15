@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T11:02:56",
+ "actualizado": "2026-12-15T11:35:05",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1947,6 +1947,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Pokémon - Megaevolución 1 Héroes Ascendentes ME01: Sobre (10 Cartas) Español Latino",
+     "coleccion": "Ascended Heroes / Héroes Ascendentes",
+     "tipo": "booster-pack",
+     "tipoNombre": "Sobre / Pack",
+     "precio": 10.82,
+     "moneda": "EUR",
+     "tienda": "Padis Store",
+     "idioma": "es",
+     "url": "https://www.padis-store.com/44167-pokemon-heroes-ascendentes-sobre-10-espanol-latino.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672434_in_400x400.jpg",
+     "foto": "fotos/9906ff776dac7b7b.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-pack",
+     "desde": null,
+     "precioAntes": 13.77,
+     "bajadaDesde": "2026-12-15T11:35+01:00"
+    },
+    {
      "titulo": "Héroes Ascendentes Booster Pack",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
      "tipo": "booster-pack",
@@ -1964,27 +1985,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-pack",
      "desde": "2026-11-17T10:50+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon - Megaevolución 1 Héroes Ascendentes ME01: Sobre (10 Cartas) Español Latino",
-     "coleccion": "Ascended Heroes / Héroes Ascendentes",
-     "tipo": "booster-pack",
-     "tipoNombre": "Sobre / Pack",
-     "precio": 13.77,
-     "moneda": "EUR",
-     "tienda": "Padis Store",
-     "idioma": "es",
-     "url": "https://www.padis-store.com/44167-pokemon-heroes-ascendentes-sobre-10-espanol-latino.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672434_in_400x400.jpg",
-     "foto": "fotos/9906ff776dac7b7b.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-pack",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
