@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T13:30:37",
+ "actualizado": "2026-12-16T13:45:32",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -43,6 +43,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--etb",
      "desde": "2026-12-08T02:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Fuegos Fantasmales ETB",
+     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 99.9,
+     "moneda": "EUR",
+     "tienda": "BimbaCards",
+     "idioma": "es",
+     "url": "https://bimbacards.com/pokemon/etb-fuegos-fantasmales-pokemon-tcg/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654136_in_400x400.jpg",
+     "foto": "fotos/f07ecea19094f29d.jpg",
+     "preventa": false,
+     "cardmarket": 84.32,
+     "cardmarketPct": 18,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--etb",
+     "desde": "2026-12-16T13:45+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
