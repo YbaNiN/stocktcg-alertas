@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T15:34:40",
+ "actualizado": "2026-12-16T16:24:21",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -5129,27 +5129,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Equilibrio Perfecto (ESP)",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 59.99,
-     "moneda": "EUR",
-     "tienda": "ElBazarTCG",
-     "idioma": "es",
-     "url": "https://elbazartcg.com/products/etb-equilibrio-perfecto",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672401_in_400x400.jpg",
-     "foto": "fotos/6cb54c5c3b7d16c3.jpg",
-     "preventa": false,
-     "cardmarket": 59.59,
-     "cardmarketPct": 1,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-     "desde": "2026-12-14T22:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
