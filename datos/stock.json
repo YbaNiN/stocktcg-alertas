@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:49:33",
+ "actualizado": "2026-12-16T23:09:41",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -5620,7 +5620,7 @@
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "etb",
      "tipoNombre": "ETB",
-     "precio": 75.99,
+     "precio": 74.99,
      "moneda": "EUR",
      "tienda": "Pokebank",
      "idioma": "es",
@@ -5629,7 +5629,7 @@
      "foto": "fotos/6cb54c5c3b7d16c3.jpg",
      "preventa": false,
      "cardmarket": 60.3,
-     "cardmarketPct": 26,
+     "cardmarketPct": 24,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": null,
