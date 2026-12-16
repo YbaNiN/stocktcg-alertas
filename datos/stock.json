@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T15:00:23",
+ "actualizado": "2026-12-16T15:05:15",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -640,27 +640,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Super Premium Collection Evoluciones Prismáticas | POKÉMON | Español",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 179.99,
-     "moneda": "EUR",
-     "tienda": "TodoHits",
-     "idioma": "es",
-     "url": "https://todohits.com/products/super-premium-collection-evoluciones-prismaticas-ex-pokemon-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": 233.99,
-     "cardmarketPct": -23,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": "2026-12-16T15:01+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Evoluciones Prismaticas Super Premium Collection",
      "coleccion": "Prismatic Evolutions",
      "tipo": "ultra-premium-collection",
@@ -728,7 +707,7 @@
      "coleccion": "Prismatic Evolutions",
      "tipo": "ultra-premium-collection",
      "tipoNombre": "Ultra Premium Collection",
-     "precio": 220.0,
+     "precio": 199.9,
      "moneda": "EUR",
      "tienda": "BimbaCards",
      "idioma": "es",
@@ -737,12 +716,12 @@
      "foto": "fotos/26394aeaba23de96.jpg",
      "preventa": false,
      "cardmarket": 233.99,
-     "cardmarketPct": -6,
-     "chollo": false,
+     "cardmarketPct": -15,
+     "chollo": true,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
      "desde": "2026-11-18T00:25+01:00",
-     "precioAntes": 339.9,
-     "bajadaDesde": "2026-11-18T13:10+01:00"
+     "precioAntes": 220.0,
+     "bajadaDesde": "2026-12-16T15:05+01:00"
     },
     {
      "titulo": "Scarlet & Violet-Prismatic Evolutions Super-Premium Collection",
