@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T10:55:00",
+ "actualizado": "2026-12-16T12:55:00",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11064,6 +11064,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Dominio Delta ETB - ESPAÑOL",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.95,
+     "moneda": "EUR",
+     "tienda": "Elite Store TCG",
+     "idioma": "es",
+     "url": "https://elitestoretcg.com/products/dominio-delta-etb-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0917/5485/6776/files/deltaetb.jpg?v=1794763186&width=400",
+     "foto": "fotos/5fc9915666c7b494.jpg",
+     "preventa": false,
+     "cardmarket": 66.26,
+     "cardmarketPct": -2,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-11-15T18:25+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Pokémon - ETB Dominio Delta - Español",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -11144,27 +11165,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-06T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Dominio Delta ETB - ESPAÑOL",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 66.95,
-     "moneda": "EUR",
-     "tienda": "Elite Store TCG",
-     "idioma": "es",
-     "url": "https://elitestoretcg.com/products/dominio-delta-etb-espanol",
-     "img": "https://cdn.shopify.com/s/files/1/0917/5485/6776/files/deltaetb.jpg?v=1794763186&width=400",
-     "foto": "fotos/5fc9915666c7b494.jpg",
-     "preventa": false,
-     "cardmarket": 66.26,
-     "cardmarketPct": 1,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-15T18:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
