@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T17:44:11",
+ "actualizado": "2026-12-16T12:48:23",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -430,6 +430,23 @@
    "foto": "fotos/a9552c75ae6e0933.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/mega-forces--tin",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Pokémon TCG - Booster box Origen perdido (Español)",
+   "coleccion": "Lost Origin / Origen Perdido",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 299.98,
+   "moneda": "EUR",
+   "tienda": "JJCollection",
+   "idioma": "es",
+   "url": "https://jjcollection.es/products/pokemon-tcg-booster-box-origen-perdido-espanol",
+   "img": "https://tcgplayer-cdn.tcgplayer.com/product/277324_in_400x400.jpg",
+   "foto": "fotos/7f6ccc834451603c.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/lost-origin--booster-box",
    "lanzamiento": null,
    "fecha": null
   },
