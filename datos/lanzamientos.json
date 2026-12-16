@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T12:48:23",
+ "actualizado": "2026-12-16T13:56:39",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -243,23 +243,6 @@
    "foto": "fotos/65427fc2081aaa53.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/lumiose-city--mini-tin-display",
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "Reserva Blíster 3 Sobres Dominio Delta",
-   "coleccion": "Delta Reign / Dominio Delta",
-   "tipo": "blister",
-   "tipoNombre": "Blister",
-   "precio": 18.9,
-   "moneda": "EUR",
-   "tienda": "La Nave TCG",
-   "idioma": "es",
-   "url": "https://lanavetcg.com/products/reserva-blister-3-sobres-dominio-delta",
-   "img": "https://cdn.shopify.com/s/files/1/0960/7653/0039/files/BLISTER_009906d4-3ef0-4fe1-b3da-02cc21e9bd6a.png?v=1793282316&width=400",
-   "foto": "fotos/00b2f57eb69f0eb6.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/delta-reign--blister",
    "lanzamiento": null,
    "fecha": null
   },

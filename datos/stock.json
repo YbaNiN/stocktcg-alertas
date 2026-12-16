@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T13:48:22",
+ "actualizado": "2026-12-16T13:56:39",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1252,6 +1252,27 @@
      "desde": "2026-12-06T02:35+01:00",
      "precioAntes": 139.9,
      "bajadaDesde": "2026-12-08T02:35+01:00"
+    },
+    {
+     "titulo": "ETB Héroes Ascendentes | Élite Ascended Heroes — Español (Dañada)",
+     "coleccion": "Ascended Heroes / Héroes Ascendentes",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 129.99,
+     "moneda": "EUR",
+     "tienda": "Pokemillon",
+     "idioma": "es",
+     "url": "https://pokemillon.com/products/etb-ascended-heroes?variant=55151437611331",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/668496_in_400x400.jpg",
+     "foto": "fotos/40799851c627c011.jpg",
+     "preventa": false,
+     "cardmarket": 114.2,
+     "cardmarketPct": 14,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/ascended-heroes--etb",
+     "desde": "2026-12-16T14:01+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Heroes Ascendentes ETB (español)",
