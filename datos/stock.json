@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:29:33",
+ "actualizado": "2026-12-17T08:07:40",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2477,6 +2477,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Celebraciones 30th Ultra Premium Collection Espeon",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
+     "precio": 329.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/celebraciones-30th-ultra-premium-collection-espeon/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 305.25,
+     "cardmarketPct": 8,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
+     "desde": "2026-12-11T17:45+01:00",
+     "precioAntes": 399.9,
+     "bajadaDesde": "2026-12-17T08:10+01:00"
+    },
+    {
      "titulo": "PKM – 30th Celebration Ultra Premium Collection – Pikachu/Espeon (Variant A)",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -2582,27 +2603,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Celebraciones 30th Ultra Premium Collection Espeon",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 399.9,
-     "moneda": "EUR",
-     "tienda": "FlashStore",
-     "idioma": "es",
-     "url": "https://flashstore.es/producto/celebraciones-30th-ultra-premium-collection-espeon/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": true,
-     "cardmarket": 305.25,
-     "cardmarketPct": 31,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2026-12-11T17:45+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Celebraciones 30th Ultra Premium Collection Umbreon",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -2614,7 +2614,7 @@
      "url": "https://flashstore.es/producto/celebraciones-30th-ultra-premium-collection-umbreon/",
      "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
      "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": true,
+     "preventa": false,
      "cardmarket": 305.25,
      "cardmarketPct": 31,
      "chollo": false,
