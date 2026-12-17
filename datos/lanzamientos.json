@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T08:07:40",
+ "actualizado": "2026-12-17T13:05:29",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -481,6 +481,23 @@
    "foto": "fotos/2d95d5c132a0c8f0.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "RESERVA PIKACHU GIFT BOX",
+   "coleccion": "Otros",
+   "tipo": "collection-box",
+   "tipoNombre": "Collection Box",
+   "precio": 240.0,
+   "moneda": "EUR",
+   "tienda": "Poke Poke Cards",
+   "idioma": "es",
+   "url": "https://pokepokecards.com/products/reserva-pikachu-gift-box",
+   "img": "https://cdn.shopify.com/s/files/1/1011/4102/1001/files/WhatsApp_Image_2026-12-17_at_11.02.51.jpg?v=1797508522&width=400",
+   "foto": "fotos/307ab02a78d78f12.jpg",
+   "preventa": true,
+   "stocktcg": null,
    "lanzamiento": null,
    "fecha": null
   },
