@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:08:14",
+ "actualizado": "2026-12-17T13:23:49",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -615,27 +615,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
      "desde": "2026-11-08T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Super Premium Collection Evoluciones Prismáticas",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 159.99,
-     "moneda": "EUR",
-     "tienda": "Darizard9",
-     "idioma": "es",
-     "url": "https://www.darizard9.com/products/super-premium-collction-voluones-prismatics",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": 230.65,
-     "cardmarketPct": -31,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": "2026-12-17T13:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -2313,7 +2292,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
      "tipoNombre": "ETB",
-     "precio": 160.95,
+     "precio": 149.95,
      "moneda": "EUR",
      "tienda": "Pidopop",
      "idioma": "es",
@@ -2322,12 +2301,12 @@
      "foto": "fotos/3475a6f4a57ec163.jpg",
      "preventa": false,
      "cardmarket": 105.31,
-     "cardmarketPct": 53,
+     "cardmarketPct": 42,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-12-11T09:05+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
+     "precioAntes": 160.95,
+     "bajadaDesde": "2026-12-17T13:25+01:00"
     },
     {
      "titulo": "30 Aniversario Booster Bundle",
@@ -2502,7 +2481,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "booster-bundle",
      "tipoNombre": "Booster Bundle",
-     "precio": 91.95,
+     "precio": 79.95,
      "moneda": "EUR",
      "tienda": "Pidopop",
      "idioma": "es",
@@ -2511,12 +2490,12 @@
      "foto": "fotos/91a213f34f133eae.jpg",
      "preventa": false,
      "cardmarket": 62.1,
-     "cardmarketPct": 48,
+     "cardmarketPct": 29,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-12-11T09:31+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
+     "precioAntes": 91.95,
+     "bajadaDesde": "2026-12-17T13:25+01:00"
     },
     {
      "titulo": "Celebraciones 30th Ultra Premium Collection Espeon",
