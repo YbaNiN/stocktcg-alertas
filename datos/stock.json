@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T17:24:36",
+ "actualizado": "2026-12-17T17:30:43",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1985,27 +1985,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--blister",
      "desde": "2026-11-29T18:25+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Blister 3 Sobres Héroes Ascendentes | POKÉMON | Español — Charmander",
-     "coleccion": "Ascended Heroes / Héroes Ascendentes",
-     "tipo": "blister",
-     "tipoNombre": "Blister",
-     "precio": 27.99,
-     "moneda": "EUR",
-     "tienda": "TodoHits",
-     "idioma": "es",
-     "url": "https://todohits.com/products/blister-3-sobres-heroes-ascendentes-pokemon-espanol?variant=52815219458385",
-     "img": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_3_Heroes_Ascendentes_POK_MON_Espa_ol.jpg?v=1770725312&width=400",
-     "foto": "fotos/d22732314dd848e0.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/ascended-heroes--blister",
-     "desde": "2026-12-17T17:20+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
