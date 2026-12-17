@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:29:20",
+ "actualizado": "2026-12-17T18:38:13",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2313,7 +2313,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
      "tipoNombre": "ETB",
-     "precio": 134.99,
+     "precio": 132.99,
      "moneda": "EUR",
      "tienda": "LavaLootTCG",
      "idioma": "es",
@@ -2322,7 +2322,7 @@
      "foto": "fotos/3475a6f4a57ec163.jpg",
      "preventa": false,
      "cardmarket": 105.31,
-     "cardmarketPct": 28,
+     "cardmarketPct": 26,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": null,
