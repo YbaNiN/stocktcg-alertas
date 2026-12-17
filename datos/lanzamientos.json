@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T00:00:20",
+ "actualizado": "2026-12-17T01:23:50",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -294,6 +294,40 @@
    "foto": "fotos/11c7dfa65a58ac0a.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Caja 36 Sobres Dominio Delta | Delta Reign — Español",
+   "coleccion": "Delta Reign / Dominio Delta",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 209.9,
+   "moneda": "EUR",
+   "tienda": "Pokemillon",
+   "idioma": "es",
+   "url": "https://pokemillon.com/products/caja-36-sobres-dominio-delta-delta-reign?variant=54759175717187",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign.webp?v=1788134375&width=400",
+   "foto": "fotos/03b2b7431b52ac52.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "ETB Dominio Delta | Élite Delta Reign — Español",
+   "coleccion": "Delta Reign / Dominio Delta",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 69.9,
+   "moneda": "EUR",
+   "tienda": "Pokemillon",
+   "idioma": "es",
+   "url": "https://pokemillon.com/products/etb-dominio-delta-elite-delta-reign?variant=54759146684739",
+   "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_Elite_Pokemon__Dominio_Delta.png?v=1796247312&width=400",
+   "foto": "fotos/bd599aff2b64ad23.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
    "lanzamiento": null,
    "fecha": null
   },
