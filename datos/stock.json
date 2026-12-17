@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:59:09",
+ "actualizado": "2026-12-17T22:17:49",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -619,6 +619,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Super Premium Collection Evoluciones Prismáticas",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection",
+     "precio": 159.99,
+     "moneda": "EUR",
+     "tienda": "Darizard9",
+     "idioma": "es",
+     "url": "https://www.darizard9.com/products/super-premium-colction-vluones-prismatics",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
+     "foto": "fotos/26394aeaba23de96.jpg",
+     "preventa": false,
+     "cardmarket": 225.64,
+     "cardmarketPct": -29,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
+     "desde": "2026-12-17T22:20+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Evoluciones Prismáticas Colección Super Premium Español",
      "coleccion": "Prismatic Evolutions",
      "tipo": "ultra-premium-collection",
@@ -743,6 +764,27 @@
      "desde": null,
      "precioAntes": 329.95,
      "bajadaDesde": "2026-11-20T16:10+01:00"
+    },
+    {
+     "titulo": "Pack 2 Super Premium Evoluciones Prismáticas",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection",
+     "precio": 319.99,
+     "moneda": "EUR",
+     "tienda": "Darizard9",
+     "idioma": "es",
+     "url": "https://www.darizard9.com/products/pack-2-supr-premium-evluciones-primatics",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
+     "foto": "fotos/26394aeaba23de96.jpg",
+     "preventa": false,
+     "cardmarket": 225.64,
+     "cardmarketPct": 42,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
+     "desde": "2026-12-17T22:20+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Evoluciones Prismaticas Surprise Box",
