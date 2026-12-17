@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T17:39:33",
+ "actualizado": "2026-12-17T18:29:20",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2292,7 +2292,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
      "tipoNombre": "ETB",
-     "precio": 129.9,
+     "precio": 119.9,
      "moneda": "EUR",
      "tienda": "Pokemillon",
      "idioma": "es",
@@ -2301,12 +2301,12 @@
      "foto": "fotos/3475a6f4a57ec163.jpg",
      "preventa": false,
      "cardmarket": 105.31,
-     "cardmarketPct": 23,
+     "cardmarketPct": 14,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-12-16T13:30+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
+     "precioAntes": 129.9,
+     "bajadaDesde": "2026-12-17T18:30+01:00"
     },
     {
      "titulo": "Pokémon TCG Celebración 30th Aniversario Elite Trainer Box Español – ETB Original Sellada",
