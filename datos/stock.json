@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T16:59:39",
+ "actualizado": "2026-12-17T17:13:23",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10110,27 +10110,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/surging-sparks--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Surging Sparks Booster Display (36 packs) — Spanish",
-     "coleccion": "Surging Sparks / Chispas Fulgurantes",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 252.0,
-     "moneda": "EUR",
-     "tienda": "Universe TCG",
-     "idioma": "es",
-     "url": "https://universetcg.com/products/pokemon-tcg-sv8-booster-display-surging-sparks-booster-display-36-packs-en?variant=55602579439957",
-     "img": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/P9508_SV08_3D_Booster_Display_36ct_Front_ES.jpg?v=1797328771&width=400",
-     "foto": "fotos/32f18f77c0a4d4a5.jpg",
-     "preventa": false,
-     "cardmarket": 62.91,
-     "cardmarketPct": 301,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/surging-sparks--booster-box",
-     "desde": "2026-12-04T13:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
