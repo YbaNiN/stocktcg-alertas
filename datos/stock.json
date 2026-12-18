@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:44:40",
+ "actualizado": "2026-12-18T14:28:56",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6398,6 +6398,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Booster Box Pitch Black",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 209.99,
+     "moneda": "EUR",
+     "tienda": "Darizard9",
+     "idioma": "es",
+     "url": "https://www.darizard9.com/products/booster-box-pith-black",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
+     "foto": "fotos/2d95d5c132a0c8f0.jpg",
+     "preventa": false,
+     "cardmarket": 168.6,
+     "cardmarketPct": 25,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
+     "desde": "2026-12-18T14:30+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Caja de 36 sobres de Oscuridad Absoluta ES (español)",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "booster-box",
@@ -11295,6 +11316,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Elite Trainer Box Dominio Delta",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 65.99,
+     "moneda": "EUR",
+     "tienda": "Darizard9",
+     "idioma": "es",
+     "url": "https://www.darizard9.com/products/eite-trainr-box-dominio-dlta",
+     "img": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/pokemon-dominio-delta-caja-de-entrenador-elite-sobres-y-accesorios-coleccionables-espanol-comprar.jpg?v=1794832536&width=400",
+     "foto": "fotos/9a494b93aa1a9d06.jpg",
+     "preventa": false,
+     "cardmarket": 66.15,
+     "cardmarketPct": 0,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-18T14:30+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Elite Trainer Box Dominio Delta – Pokémon (español)",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -11963,27 +12005,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-18T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja Entrenador Elite Pokemon Dominio Delta Espanol",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 79.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-dominio-delta-espanol-94093.html",
-     "img": "https://pidopop.com/1267234-large_default/caja-entrenador-elite-pokemon-dominio-delta-espanol.jpg",
-     "foto": "fotos/dbcd6a2b606b3383.jpg",
-     "preventa": false,
-     "cardmarket": 66.15,
-     "cardmarketPct": 21,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-19T13:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
