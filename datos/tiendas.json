@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-18T18:16:11+01:00"
+  "Toy Planet": "2026-12-18T19:05:37+01:00"
  },
  "productos": [
   {
@@ -181,6 +181,34 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
+     "uds": 2
+    },
+    {
+     "id": "277",
+     "nombre": "Toy Planet Aranjuez",
+     "direccion": "C.C. El Deleite",
+     "cp": "28300",
+     "uds": 2
+    },
+    {
+     "id": "273",
+     "nombre": "Toy Planet Pinto",
+     "direccion": "C.C. Éboli",
+     "cp": "28320",
+     "uds": 2
+    },
+    {
+     "id": "69",
+     "nombre": "Toy Planet Valdemoro",
+     "direccion": "C.C. el Reston",
+     "cp": "28340",
+     "uds": 2
+    },
+    {
+     "id": "404",
+     "nombre": "Toy Planet Arroyomolinos",
+     "direccion": "C.C. Xanadú, Local 419 - Planta Baja. Calle Puerto de Navacerrada, km 23,5",
+     "cp": "28939",
      "uds": 2
     }
    ]
