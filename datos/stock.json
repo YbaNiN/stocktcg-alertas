@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:50:25",
+ "actualizado": "2026-12-18T18:53:19",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -661,6 +661,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Super Premium Collection Prismatic Evolutions y Evoluciones Prismáticas — Español",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection",
+     "precio": 189.95,
+     "moneda": "EUR",
+     "tienda": "Kame House Cards",
+     "idioma": "es",
+     "url": "https://kamehousecards.com/products/super-premium-collection-prismatic-evolutions-y-evoluciones-prismaticas?variant=51872557465938",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
+     "foto": "fotos/26394aeaba23de96.jpg",
+     "preventa": false,
+     "cardmarket": 225.64,
+     "cardmarketPct": -16,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
+     "desde": "2026-12-18T18:55+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Super Premium Collection Evoluciones Prismáticas | Prismatic Evolutions — Español",
      "coleccion": "Prismatic Evolutions",
      "tipo": "ultra-premium-collection",
@@ -734,7 +755,7 @@
      "idioma": "es",
      "url": "https://bimbacards.com/pokemon/coleccion-premium-con-figura-evoluciones-prismaticas-pokemon-tcg/",
      "img": "https://bimbacards.com/wp-content/uploads/2026/01/image-psd-booster-packs.webp",
-     "foto": null,
+     "foto": "fotos/7758f0e3f42711e2.jpg",
      "preventa": false,
      "cardmarket": 239.64,
      "cardmarketPct": -29,
