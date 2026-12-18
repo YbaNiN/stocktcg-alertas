@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T07:39:22",
+ "actualizado": "2026-12-18T08:10:44",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11295,6 +11295,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Dominio Delta ETB",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 67.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/dominio-delta-etb/",
+     "img": "https://flashstore.es/wp-content/uploads/2026/08/deltaetb.jpg",
+     "foto": "fotos/a33b85bcbc70db5e.jpg",
+     "preventa": false,
+     "cardmarket": 66.15,
+     "cardmarketPct": 3,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-03T12:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Dominio Delta ETB – Caja de Entrenador Élite ESP | Pokémon TCG",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -11333,27 +11354,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-17T01:25+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Dominio Delta ETB",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 69.9,
-     "moneda": "EUR",
-     "tienda": "FlashStore",
-     "idioma": "es",
-     "url": "https://flashstore.es/producto/dominio-delta-etb/",
-     "img": "https://flashstore.es/wp-content/uploads/2026/08/deltaetb.jpg",
-     "foto": "fotos/a33b85bcbc70db5e.jpg",
-     "preventa": false,
-     "cardmarket": 66.15,
-     "cardmarketPct": 6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-12-03T12:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
