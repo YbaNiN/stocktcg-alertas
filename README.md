@@ -40,10 +40,10 @@ Pestaña **Actions** → **Vigilar stock** → menú `···` → **Disable work
   schema.org de la propia página) y sigue avisando de las reposiciones. Lo que no se deja leer se
   completa con el feed de reposiciones de StockTCG, si avanza. No detecta productos nuevos. Te avisa
   al entrar y al salir de este modo, y la app muestra un aviso mientras dure.
-- **Segunda fuente: stocktcg.es** (otra web, independiente de stocktcg.net). En cada comprobación se leen
-  sus páginas de comparador de Pokémon en español: añade las ofertas de tiendas que stocktcg.net no
+- **Segunda fuente: stocktcg.es** (otra web, independiente de stocktcg.net). Cada 3 horas se leen, despacio,
+  las que interesan de sus páginas de comparador de Pokémon en español: añade las ofertas de tiendas que stocktcg.net no
   vigila (se reconocen por el dominio) en la misma ficha del producto, y con StockTCG atascado también
-  sirve para saber qué se ha repuesto en las tiendas que no se dejan leer. Si alguna página falla, esa
-  comprobación se queda con lo anterior.
+  sirve para saber qué se ha repuesto en las tiendas que no se dejan leer. Si falla, se
+  mantiene lo anterior un máximo de 8 horas; si nos rechaza, no se insiste en 12 horas.
 - **Tiendas físicas de Madrid** (`tiendas_fisicas.py`): cada 10 minutos consulta el stock por tienda de Toy Planet de los productos que cumplen tus filtros y avisa cuando entran unidades. Se desactiva con `avisar_tiendas_fisicas = false` en `[general]`.
 - **Toys R Us** (`toysrus_local.py`): igual, pero desde el PC, porque no atiende a los servidores de GitHub. La lanza cada 10 minutos la tarea de Windows "Stock TCG - Toys R Us"; registro en `estado/toysrus.log`. El PC manda el stock al monitor por un canal privado de ntfy (`canal_pc.py`) para que salga en la app; el monitor avisa si pasa 2 horas sin noticias (de 10 a 22 h) y el PC avisa si Toys R Us no responde.

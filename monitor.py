@@ -22,9 +22,11 @@ import json
 import os
 import re
 import sys
+import time
 import tomllib
 import traceback
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
@@ -823,7 +825,7 @@ def escribir_datos_web(grupos, info, ts_catalogo, fotos=None, retraso=None):
     return True
 
 
-def actualizar_historial(coinciden, eventos, disponibles, obsoletas, ahora):
+def actualizar_historial(coinciden, eventos, disponibles, obsoletas, ahora, sin_noticias=frozenset()):
     """Guarda en datos/historial.json el precio mínimo de cada día por producto y cada reposición
     (cuándo entró y cuándo se agotó). Solo reescribe el archivo si algo ha cambiado."""
     try:
@@ -833,6 +835,8 @@ def actualizar_historial(coinciden, eventos, disponibles, obsoletas, ahora):
     precios = hist.setdefault("precios", {})
     reposiciones = hist.setdefault("reposiciones", [])
     antes = json.dumps(hist, sort_keys=True)
+    # De estas ya no se sabe cuándo se agotaron: se borran para no falsear las estadísticas
+    reposiciones[:] = [r for r in reposiciones if r.get("salida") or r["id"] not in sin_noticias]
     hoy = ahora[:10]
 
     for item, alerta in coinciden:
@@ -996,6 +1000,12 @@ def leer_tiendas(items):
 # ---------------------------------------------------------------- segunda fuente: stocktcg.es
 
 ES_BASE = "https://stocktcg.es"
+# Es la web de otra persona: se lee poco, despacio y solo lo necesario (leerla entera cada 5 minutos hizo que nos limitaran)
+ES_CADA = timedelta(hours=3)       # entre lecturas buenas
+ES_PAUSA = 1                       # segundos entre páginas
+ES_REINTENTO = timedelta(hours=1)  # tras un fallo suelto
+ES_ESPERA = timedelta(hours=12)    # si nos rechaza (demasiadas peticiones, prohibido), no se insiste
+ES_CADUCA = timedelta(hours=8)     # sin lecturas buenas durante esto, sus ofertas se retiran: ya no se sabe si siguen
 # categoría de stocktcg.es -> (fmt, fmtName) como los usa stocktcg.net
 ES_FORMATOS = {"booster box": ("booster-box", "Booster Box / Display"), "etb": ("etb", "ETB"),
                "bundle": ("booster-bundle", "Booster Bundle"), "sobre": ("booster-pack", "Sobre / Pack"),
@@ -1008,25 +1018,72 @@ def url_comparable(url):
     return p.netloc.lower().removeprefix("www.") + urllib.parse.unquote(p.path).rstrip("/").lower()
 
 
-def leer_stocktcg_es():
-    """Lee las páginas de comparador de Pokémon en español de stocktcg.es (otra web, independiente de
-    stocktcg.net). Cada una trae las tiendas con stock (precio, enlace) en datos schema.org.
-    Devuelve la lista de ofertas o None si no se ha podido leer entera (así no hay falsos avisos)."""
-    from concurrent.futures import ThreadPoolExecutor
+def pagina_es_util(url, alertas):
+    """¿Puede esta página del comparador tener algo de los filtros? Las direcciones llevan las palabras del producto
+    en orden alfabético y sin artículos, y acaban en la categoría: .../pokemon-delta-dominio-etb-es"""
+    nombre = url.rsplit("/pokemon-", 1)[-1].removesuffix("-es")
+    palabras = set(nombre.split("-"))
+    sobran = {"de", "del", "la", "el", "y", "x", "premium", "celebracion"}
+    tipo = ("etb" if nombre.endswith("etb") else "booster-box" if nombre.endswith("booster-box")
+            else "booster-bundle" if nombre.endswith("bundle") else "blister" if "blister" in palabras
+            else "booster-pack" if nombre.endswith("sobre") else None)
+    for a in alertas:
+        if a.get("formatos") and tipo not in a["formatos"]:
+            continue
+        if not a.get("palabras") or any(set(normalizar(f).split()) - sobran <= palabras for f in a["palabras"]):
+            return True
+    return False
+
+
+def leer_pagina_es(url):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        datos = resp.read(3_000_000)
+        if resp.headers.get("Content-Encoding") == "gzip":
+            datos = gzip.decompress(datos)
+    time.sleep(ES_PAUSA)
+    return datos.decode("utf-8", "replace")
+
+
+def ofertas_es(anterior, alertas, ahora):
+    """(ofertas nuevas o None si no toca o no se ha podido leer, estado de la fuente para la próxima vez)."""
+    es = dict((anterior or {}).get("es") or {})
+    if anterior and not es and "es_items" in anterior:
+        es = {"proximo": (ahora + ES_ESPERA).isoformat()}  # viene de la versión que leía demasiado: primero, descansar
+    if es.get("proximo") and ahora < datetime.fromisoformat(es["proximo"]):
+        return None, es
+    espera = ES_REINTENTO
     try:
-        mapa = leer_pagina(ES_BASE + "/sitemap.xml")
+        ofertas = leer_stocktcg_es(alertas)
+        es["ts"], espera = ahora.isoformat(), ES_CADA
+    except urllib.error.HTTPError as e:
+        ofertas = None
+        if e.code in (401, 403, 429):
+            espera = ES_ESPERA
+        print(f"  stocktcg.es responde {e.code}: no se vuelve a probar hasta dentro de {espera.total_seconds() / 3600:.0f} h.")
     except Exception as e:
-        print("  stocktcg.es no responde:", e)
-        return None
-    paginas = [u for u in re.findall(r"<loc>([^<]*)</loc>", mapa) if "/comparador/pokemon-" in u and u.endswith("-es")]
+        ofertas = None
+        print(f"  stocktcg.es no se ha podido leer ({type(e).__name__}: {e}).")
+    es["proximo"] = (ahora + espera).isoformat()
+    return ofertas, es
+
+
+def es_vigente(es, ahora):
+    return bool(es.get("ts")) and ahora - datetime.fromisoformat(es["ts"]) < ES_CADUCA
+
+
+def leer_stocktcg_es(alertas):
+    """Lee las páginas de comparador de stocktcg.es (otra web, independiente de stocktcg.net) que pueden tener algo
+    de los filtros. Cada una trae las tiendas con stock (precio, enlace) en datos schema.org.
+    Si alguna falla se descarta todo: con una lectura a medias parecería que se han agotado cosas."""
+    mapa = leer_pagina_es(ES_BASE + "/sitemap.xml")
+    paginas = [u for u in re.findall(r"<loc>([^<]*)</loc>", mapa)
+               if "/comparador/pokemon-" in u and u.endswith("-es") and pagina_es_util(u, alertas)]
     if not paginas:
-        return None
+        raise RuntimeError("no hay páginas de comparador en su mapa")
 
     def una(url):
-        try:
-            html = leer_pagina(url)
-        except Exception:
-            return None
+        html = leer_pagina_es(url)
         for bloque in LD_JSON.findall(html):
             try:
                 datos = json.loads(bloque)
@@ -1051,14 +1108,13 @@ def leer_stocktcg_es():
                 return lista
         return None
 
-    with ThreadPoolExecutor(8) as ex:
-        resultados = list(ex.map(una, paginas))
-    fallidas = sum(r is None for r in resultados)
-    if fallidas:
-        print(f"  stocktcg.es: {fallidas} de {len(paginas)} páginas sin leer; no se usa en esta comprobación.")
-        return None
-    ofertas = [o for r in resultados for o in r]
-    print(f"stocktcg.es: {len(ofertas)} ofertas en stock en {len(paginas)} productos de Pokémon en español.")
+    ofertas = []
+    for url in paginas:
+        lista = una(url)
+        if lista is None:
+            raise RuntimeError("una página no tiene el formato esperado")
+        ofertas += lista
+    print(f"stocktcg.es: {len(ofertas)} ofertas en stock en {len(paginas)} páginas.")
     return ofertas
 
 
@@ -1103,12 +1159,9 @@ def mezclar_stocktcg_es(items, ofertas, alertas, general, respaldo, anterior):
     else:
         extras = []
 
-    # Si stocktcg.es falla, o una oferta desaparece una sola vez, se mantiene lo anterior (evita avisos repetidos)
-    actuales = {clave(o) for o in extras}
-    for o in (anterior or {}).get("es_items") or []:
-        if clave(o) not in actuales and (ofertas is None or o.get("faltas", 0) < 1):
-            extras.append({**o, "faltas": 0 if ofertas is None else o.get("faltas", 0) + 1})
-    extras = [{k: v for k, v in o.items() if k != "faltas"} | ({"faltas": o["faltas"]} if o.get("faltas") else {}) for o in extras]
+    # Entre lecturas (o si una falla) se mantiene lo último que se leyó; quien llama ya ha quitado lo caducado
+    if ofertas is None:
+        extras = [{k: v for k, v in o.items() if k != "faltas"} for o in (anterior or {}).get("es_items") or []]
     return items + extras, extras, tocados
 
 
@@ -1189,16 +1242,24 @@ def comprobar(solo_resumen, anterior):
     sin_bajadas = respaldo["tocados"] if respaldo and not en_respaldo_antes else set()
     silenciar = set((anterior or {}).get("respaldo_leidos") or []) if not respaldo and en_respaldo_antes else set()
 
-    ofertas_es = leer_stocktcg_es()
-    items, es_items, tocados_es = mezclar_stocktcg_es(list(datos["items"]), ofertas_es, alertas, general, respaldo, anterior)
+    momento = datetime.now(MADRID)
+    leidas_es, es = ofertas_es(anterior, alertas, momento)
+    tenia_es = es_vigente((anterior or {}).get("es") or {}, momento)
+    previas_es = (anterior or {}).get("es_items") or []
+    items, es_items, tocados_es = mezclar_stocktcg_es(list(datos["items"]), leidas_es, alertas, general, respaldo,
+                                                      {"es_items": previas_es if es_vigente(es, momento) else []})
+    # Lo que se retira por no saber ya nada de ello no cuenta como agotado
+    sin_noticias = set() if es_vigente(es, momento) else {clave(o) for o in previas_es}
+    if sin_noticias:
+        print(f"Se retiran {len(sin_noticias)} ofertas de stocktcg.es: hace más de {ES_CADUCA.total_seconds() / 3600:.0f} h que no se puede leer.")
     print(f"stocktcg.es aporta {len(es_items)} ofertas de tiendas que stocktcg.net no vigila"
           + (f" y {len(tocados_es)} reposiciones de tiendas que no se dejan leer" if tocados_es else "") + ".")
     if respaldo:
         respaldo["tocados"] |= tocados_es
         if not en_respaldo_antes:
             sin_bajadas = respaldo["tocados"]
-    if anterior is not None and "es_items" not in anterior:
-        silenciar = silenciar | {clave(o) for o in es_items}  # primera vez con stocktcg.es: no es reposición
+    if anterior is not None and not tenia_es:
+        silenciar = silenciar | {clave(o) for o in es_items}  # primera lectura, o la primera tras un parón: no son reposiciones
     items = [corregir_tipo(i) for i in items]
     obsoletas = set(datos.get("stale_stores", []))
     print(f"Catálogo de {datos.get('ts')}: {len(items)} productos ({len(obsoletas)} tiendas sin actualizar)")
@@ -1304,14 +1365,14 @@ def comprobar(solo_resumen, anterior):
 
     nuevo_estado = {"ts": datos.get("ts"), "filtros": huella, "tiendas": tiendas, "seguidos": seguidos, "errores": 0,
                     "preventas_es": sorted({clave(i) for i in preventas_es}), "calendario": calendario,
-                    "alertas_app": alertas_app, "amazon": amazon, "es_items": es_items,
+                    "alertas_app": alertas_app, "amazon": amazon, "es_items": es_items, "es": es,
                     # si la página nunca se ha podido leer, no se toca la lista (así no llegan avisos de todas de golpe)
                     "amazon_vistas": sorted(c["url"] for c in campanas) if amazon.get("ts") else (anterior or {}).get("amazon_vistas")}
     if respaldo:
         nuevo_estado["modo_respaldo"] = (anterior or {}).get("modo_respaldo") or ahora
         nuevo_estado["respaldo_leidos"] = sorted(respaldo["leidos"] | respaldo["tocados"])
 
-    if actualizar_historial(coinciden, eventos if misma_config else [], disponibles, obsoletas, ahora):
+    if actualizar_historial(coinciden, eventos if misma_config else [], disponibles, obsoletas, ahora, sin_noticias):
         print("datos/historial.json actualizado.")
 
     if not misma_config:
