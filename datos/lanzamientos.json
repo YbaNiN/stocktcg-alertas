@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T16:38:34",
+ "actualizado": "2026-12-18T19:30:27",
  "lanzamientos": [
   {
    "slug": "30-aniversario-oleada-5",
@@ -498,23 +498,6 @@
    "foto": "fotos/307ab02a78d78f12.jpg",
    "preventa": true,
    "stocktcg": null,
-   "lanzamiento": null,
-   "fecha": null
-  },
-  {
-   "titulo": "RESERVA Pokémon Center Tohoku Special Box",
-   "coleccion": "Pokémon Center Exclusive",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 99.9,
-   "moneda": "EUR",
-   "tienda": "La Nave TCG",
-   "idioma": "es",
-   "url": "https://lanavetcg.com/products/reserva",
-   "img": "https://cdn.shopify.com/s/files/1/0960/7653/0039/files/1_592b1956-4db0-4e85-811b-1991c8e3a6fe.png?v=1795877134&width=400",
-   "foto": "fotos/3f8d67e1335951f7.jpg",
-   "preventa": true,
-   "stocktcg": "https://stocktcg.net/p/pokemon-center-exclusive--collection-box",
    "lanzamiento": null,
    "fecha": null
   },
