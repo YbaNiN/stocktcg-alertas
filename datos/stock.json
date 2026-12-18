@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T16:38:34",
+ "actualizado": "2026-12-18T17:08:44",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -636,6 +636,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
      "desde": "2026-11-17T10:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "SUPER PREMIUM COLLECTION EVOLUCIONES PRISMÁTICAS SPC POKEMON (ESPAÑOL)",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection",
+     "precio": 179.9,
+     "moneda": "EUR",
+     "tienda": "SunnyStore",
+     "idioma": "es",
+     "url": "https://sunnystore.es/products/pokemon-tcg-super-premium-collection-evoluciones-prismaticas-espanol-spc",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
+     "foto": "fotos/26394aeaba23de96.jpg",
+     "preventa": false,
+     "cardmarket": 225.64,
+     "cardmarketPct": -20,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
+     "desde": "2026-12-18T17:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
