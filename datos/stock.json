@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:10:07",
+ "actualizado": "2026-12-18T07:39:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12328,27 +12328,6 @@
      "cardmarket": 93.42,
      "cardmarketPct": -27,
      "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/stellar-crown--etb",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB POKEMON TCG ELITE TRAINER BOX STELLAR CROWN CORONA ASTRAL (ESPAÑOL)",
-     "coleccion": "Stellar Crown",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 74.9,
-     "moneda": "EUR",
-     "tienda": "SunnyStore",
-     "idioma": "es",
-     "url": "https://sunnystore.es/products/etb-pokemon-tcg-elite-trainer-box-evoluciones-prismaticas-sv8-5-espanol-copia",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/557350_in_400x400.jpg",
-     "foto": "fotos/1fb2eb176ffcf2f4.jpg",
-     "preventa": false,
-     "cardmarket": 95.01,
-     "cardmarketPct": -21,
-     "chollo": true,
      "stocktcg": "https://stocktcg.net/p/stellar-crown--etb",
      "desde": null,
      "precioAntes": null,
