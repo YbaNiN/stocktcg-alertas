@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:10:44",
+ "actualizado": "2026-12-18T09:19:01",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -4398,27 +4398,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokemon TCG: Perfect Order – Booster Box [ESPAÑOL]",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 153.9,
-     "moneda": "EUR",
-     "tienda": "Manavortex",
-     "idioma": "es",
-     "url": "https://manavortex.es/product/pokemon-tcg-perfect-order-booster-box-espanol/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672394_in_400x400.jpg",
-     "foto": "fotos/a28fe6709aa672ea.jpg",
-     "preventa": false,
-     "cardmarket": 168.48,
-     "cardmarketPct": -9,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
-     "desde": "2026-12-15T10:01+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Caja de sobres de cartas Pokémon Booster Bundle Megaevolución - Equilibrio Perfecto (español)",
      "coleccion": "Perfect Order / Equilibrio Perfecto",
      "tipo": "booster-box",
@@ -4457,6 +4436,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
      "desde": "2026-11-30T14:35+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokemon TCG: Perfect Order – Booster Box [ESPAÑOL]",
+     "coleccion": "Perfect Order / Equilibrio Perfecto",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 163.9,
+     "moneda": "EUR",
+     "tienda": "Manavortex",
+     "idioma": "es",
+     "url": "https://manavortex.es/product/pokemon-tcg-perfect-order-booster-box-espanol/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672394_in_400x400.jpg",
+     "foto": "fotos/a28fe6709aa672ea.jpg",
+     "preventa": false,
+     "cardmarket": 168.48,
+     "cardmarketPct": -3,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
+     "desde": "2026-12-15T10:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
