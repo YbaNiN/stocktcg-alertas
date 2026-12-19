@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-19T10:05:36+01:00"
+  "Toy Planet": "2026-12-19T10:15:47+01:00"
  },
  "productos": [
   {
@@ -226,6 +226,13 @@
    "online": false,
    "tiendas": [
     {
+     "id": "315",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
+     "cp": "28017",
+     "uds": 1
+    },
+    {
      "id": "226",
      "nombre": "Toy Planet Madrid",
      "direccion": "Avda. de Oporto, 71",
@@ -237,7 +244,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 13
+     "uds": 11
     },
     {
      "id": "416",
