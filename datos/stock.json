@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:29:19",
+ "actualizado": "2026-12-19T19:43:51",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -8756,27 +8756,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/destined-rivals--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Destined Rivals Booster Display (36 packs) — Spanish",
-     "coleccion": "Destined Rivals",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 252.0,
-     "moneda": "EUR",
-     "tienda": "Universe TCG",
-     "idioma": "es",
-     "url": "https://universetcg.com/products/pokemon-tcg-sv10-booster-display-destined-rivals-booster-display-36-packs-en?variant=55621373460821",
-     "img": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/SV10_3D_Booster_Display_36ct_Front_ES.jpg?v=1797328644&width=400",
-     "foto": "fotos/5e0a44b3a15fca5d.jpg",
-     "preventa": false,
-     "cardmarket": null,
-     "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/destined-rivals--booster-box",
-     "desde": "2026-12-04T13:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
