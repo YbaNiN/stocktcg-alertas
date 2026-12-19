@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-19T12:05:38+01:00"
+  "Toy Planet": "2026-12-19T12:16:31+01:00"
  },
  "productos": [
   {
@@ -174,7 +174,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 35
+     "uds": 32
     },
     {
      "id": "456",
