@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T11:20:10",
+ "actualizado": "2026-12-19T12:05:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11144,6 +11144,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-18T14:30+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Dominio Delta (ESP)",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 66.99,
+     "moneda": "EUR",
+     "tienda": "ElBazarTCG",
+     "idioma": "es",
+     "url": "https://elbazartcg.com/products/etb-dominio-delta-esp",
+     "img": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBesp.png?v=1794503032&width=400",
+     "foto": "fotos/b0502da245933949.jpg",
+     "preventa": false,
+     "cardmarket": 65.94,
+     "cardmarketPct": 2,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-19T12:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
