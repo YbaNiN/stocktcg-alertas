@@ -1,8 +1,92 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-19T16:01:11+01:00"
+  "Toy Planet": "2026-12-19T16:10:51+01:00"
  },
  "productos": [
+  {
+   "cadena": "Toy Planet",
+   "ref": "TPBAN010451",
+   "filtro": "30 Aniversario",
+   "titulo": "Pokémon TCG 30º Aniversario Booster Bundle con 6 Sobres",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 44.99,
+   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-booster-bundle-con-6-sobres-6-anos",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010451_1.png?v=1788743597",
+   "online": false,
+   "tiendas": [
+    {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 4
+    },
+    {
+     "id": "461",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. Plenilunio",
+     "cp": "28022",
+     "uds": 3
+    },
+    {
+     "id": "210",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/La Laguna, 10 Local 4",
+     "cp": "28047",
+     "uds": 4
+    },
+    {
+     "id": "324",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
+     "cp": "28917",
+     "uds": 4
+    }
+   ]
+  },
+  {
+   "cadena": "Toy Planet",
+   "ref": "TPBAN010447",
+   "filtro": "30 Aniversario",
+   "titulo": "Pokémon TCG 30º Aniversario Caja de Entrenador Élite",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 119.99,
+   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-caja-de-entrenador-elite-6-anos",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010447_1.png?v=1788743555",
+   "online": false,
+   "tiendas": [
+    {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 6
+    },
+    {
+     "id": "210",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/La Laguna, 10 Local 4",
+     "cp": "28047",
+     "uds": 11
+    },
+    {
+     "id": "416",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
+     "cp": "28054",
+     "uds": 10
+    },
+    {
+     "id": "356",
+     "nombre": "Toy Planet Alcorcón",
+     "direccion": "C.C. Tres Aguas",
+     "cp": "28922",
+     "uds": 1
+    }
+   ]
+  },
   {
    "cadena": "Toy Planet",
    "ref": "TPBAN010438",
@@ -96,48 +180,6 @@
   },
   {
    "cadena": "Toy Planet",
-   "ref": "TPBAN010451",
-   "filtro": "30 Aniversario",
-   "titulo": "Pokémon TCG 30º Aniversario Booster Bundle con 6 Sobres",
-   "tipo": "booster-bundle",
-   "tipoNombre": "Booster Bundle",
-   "precio": 44.99,
-   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-booster-bundle-con-6-sobres-6-anos",
-   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010451_1.png?v=1788743597",
-   "online": false,
-   "tiendas": [
-    {
-     "id": "226",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "Avda. de Oporto, 71",
-     "cp": "28019",
-     "uds": 4
-    },
-    {
-     "id": "461",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. Plenilunio",
-     "cp": "28022",
-     "uds": 3
-    },
-    {
-     "id": "210",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/La Laguna, 10 Local 4",
-     "cp": "28047",
-     "uds": 4
-    },
-    {
-     "id": "324",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
-     "cp": "28917",
-     "uds": 4
-    }
-   ]
-  },
-  {
-   "cadena": "Toy Planet",
    "ref": "TPBAN048118",
    "filtro": "30 Aniversario",
    "titulo": "Pokémon TCG 30º Aniversario Ultra Premium Collection Edición 2",
@@ -210,48 +252,6 @@
      "direccion": "C.C. Xanadú, Local 419 - Planta Baja. Calle Puerto de Navacerrada, km 23,5",
      "cp": "28939",
      "uds": 2
-    }
-   ]
-  },
-  {
-   "cadena": "Toy Planet",
-   "ref": "TPBAN010447",
-   "filtro": "30 Aniversario",
-   "titulo": "Pokémon TCG 30º Aniversario Caja de Entrenador Élite",
-   "tipo": "etb",
-   "tipoNombre": "ETB",
-   "precio": 119.99,
-   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-caja-de-entrenador-elite-6-anos",
-   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010447_1.png?v=1788743555",
-   "online": false,
-   "tiendas": [
-    {
-     "id": "226",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "Avda. de Oporto, 71",
-     "cp": "28019",
-     "uds": 6
-    },
-    {
-     "id": "210",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/La Laguna, 10 Local 4",
-     "cp": "28047",
-     "uds": 11
-    },
-    {
-     "id": "416",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
-     "cp": "28054",
-     "uds": 13
-    },
-    {
-     "id": "356",
-     "nombre": "Toy Planet Alcorcón",
-     "direccion": "C.C. Tres Aguas",
-     "cp": "28922",
-     "uds": 1
     }
    ]
   },
