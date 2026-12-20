@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T20:18:22",
+ "actualizado": "2026-12-20T20:50:03",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11096,7 +11096,7 @@
      "url": "https://toprocketshop.com/products/etb-dominio-delta-espanol",
      "img": "https://cdn.shopify.com/s/files/1/0955/6223/6243/files/DOMINIODELTAETB.png?v=1794390079&width=400",
      "foto": "fotos/1dfb925feb6cd9ea.jpg",
-     "preventa": true,
+     "preventa": false,
      "cardmarket": 65.91,
      "cardmarketPct": 6,
      "chollo": false,
