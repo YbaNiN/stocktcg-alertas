@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:46:36",
+ "actualizado": "2026-12-20T22:50:25",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10014,6 +10014,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Dominio Delta – Caja 36 Sobres – Pokémon",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 189.95,
+     "moneda": "EUR",
+     "tienda": "Monarka TCG",
+     "idioma": "es",
+     "url": "https://monarkatcg.store/p/dominio-delta-caja-36-sobres-pokemon/",
+     "img": "https://i0.wp.com/monarkatcg.store/wp-content/uploads/2026/12/booster-box-caja-36-sobres-dominio-delta-pokemon-tcg-monarka.webp?fit=1500%2C1500&ssl=1",
+     "foto": "fotos/2051f1219fc81bab.jpg",
+     "preventa": false,
+     "cardmarket": 163.78,
+     "cardmarketPct": 16,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-12-20T22:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Pokémon Dominio Delta Booster Box - Español",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
@@ -11081,6 +11102,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-11-27T12:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Caja de Entrenador Elite Mega Rayquaza – Dominio Delta – Pokémon",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 68.95,
+     "moneda": "EUR",
+     "tienda": "Monarka TCG",
+     "idioma": "es",
+     "url": "https://monarkatcg.store/p/etb-caja-de-entrenador-elite-mega-rayquaza-dominio-delta-pokemon/",
+     "img": "https://i0.wp.com/monarkatcg.store/wp-content/uploads/2026/12/etb-caja-de-entrenador-elite-dominio-delta-mega-rayquaza-pokemon-tcg-monarka.webp?fit=1500%2C1500&ssl=1",
+     "foto": "fotos/732e648087aa7bd8.jpg",
+     "preventa": false,
+     "cardmarket": 65.91,
+     "cardmarketPct": 5,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-20T22:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
