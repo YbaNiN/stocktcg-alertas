@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T16:24:40",
+ "actualizado": "2026-12-20T16:39:03",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11104,27 +11104,6 @@
      "desde": "2026-11-17T11:40+01:00",
      "precioAntes": 74.9,
      "bajadaDesde": "2026-12-18T16:40+01:00"
-    },
-    {
-     "titulo": "Caja de Entrenador Élite Dominio Delta | Español",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 69.9,
-     "moneda": "EUR",
-     "tienda": "Dark Vault",
-     "idioma": "es",
-     "url": "https://darkvault.es/products/caja-de-entrenador-elite-dominio-delta-espanol",
-     "img": "https://cdn.shopify.com/s/files/1/0964/9605/8709/files/903955.png?v=1795087465&width=400",
-     "foto": "fotos/240f0f62eef452f3.jpg",
-     "preventa": false,
-     "cardmarket": 65.79,
-     "cardmarketPct": 6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-19T12:31+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "PKM – Megaevolución: Dominio Delta – Caja de Entrenador de Élite",
