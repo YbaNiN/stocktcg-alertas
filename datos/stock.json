@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T20:50:03",
+ "actualizado": "2026-12-20T21:38:19",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2748,6 +2748,27 @@
      "desde": "2026-12-11T17:45+01:00",
      "precioAntes": 399.9,
      "bajadaDesde": "2026-12-17T08:10+01:00"
+    },
+    {
+     "titulo": "Celebraciones 30th Ultra Premium Collection Espeon - ESPAÑOL",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
+     "precio": 329.95,
+     "moneda": "EUR",
+     "tienda": "Elite Store TCG",
+     "idioma": "es",
+     "url": "https://elitestoretcg.com/products/celebraciones-30th-ultra-premium-collection-espeon-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 304.6,
+     "cardmarketPct": 8,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
+     "desde": "2026-12-20T21:40+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "PKM – 30th Celebration Ultra Premium Collection – Pikachu/Umbreon (Variant B)",
