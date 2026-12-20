@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:38:14",
+ "actualizado": "2026-12-20T17:44:25",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7343,6 +7343,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Pokémon Megaevolución Oscuridad Absoluta Caja de entrenador élite +6 años",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 85.0,
+     "moneda": "EUR",
+     "tienda": "Carrefour",
+     "idioma": "es",
+     "url": "https://www.awin1.com/cread.php?awinmid=25399&awinaffid=2927937&clickref=stocktcg_carrefour&ued=https%3A%2F%2Fwww.carrefour.es%2Fpokemon-megaevolucion-oscuridad-absoluta-caja-de-entrenador-elite-6-anos%2FVC4A-34198433%2Fp",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+     "foto": "fotos/0a158a6c5402619f.jpg",
+     "preventa": false,
+     "cardmarket": 65.51,
+     "cardmarketPct": 30,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
+     "desde": "2026-12-09T18:25+01:00",
+     "precioAntes": 100.99,
+     "bajadaDesde": "2026-12-20T17:45+01:00"
+    },
+    {
      "titulo": "Caja Entrenador Elite Pokemon Oscuridad Absoluta Espanol",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "etb",
@@ -7383,27 +7404,6 @@
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon Megaevolución Oscuridad Absoluta Caja de entrenador élite +6 años",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 100.99,
-     "moneda": "EUR",
-     "tienda": "Carrefour",
-     "idioma": "es",
-     "url": "https://www.awin1.com/cread.php?awinmid=25399&awinaffid=2927937&clickref=stocktcg_carrefour&ued=https%3A%2F%2Fwww.carrefour.es%2Fpokemon-megaevolucion-oscuridad-absoluta-caja-de-entrenador-elite-6-anos%2FVC4A-34198433%2Fp",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 65.51,
-     "cardmarketPct": 54,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-     "desde": "2026-12-09T18:25+01:00",
-     "precioAntes": 101.37,
-     "bajadaDesde": "2026-12-18T13:45+01:00"
     }
    ]
   },
