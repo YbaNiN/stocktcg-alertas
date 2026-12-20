@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T19:29:37",
+ "actualizado": "2026-12-20T20:18:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6520,27 +6520,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
      "desde": "2026-12-12T09:01+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG – Caja de Entrenador Élite Oscuridad Absoluta – Español",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 59.95,
-     "moneda": "EUR",
-     "tienda": "LorcanosTCG",
-     "idioma": "es",
-     "url": "https://lorcanostcg.com/products/caja-entrenador-elite-oscuridad-absoluta-pokemon-tcg",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 65.6,
-     "cardmarketPct": -9,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
