@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T18:30:07",
+ "actualizado": "2026-12-21T18:50:09",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3803,27 +3803,6 @@
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Caos Creciente – Español Elite Trainer Box",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 57.99,
-     "moneda": "EUR",
-     "tienda": "TopDeck",
-     "idioma": "es",
-     "url": "https://topdeck.es/tienda-de-cartas-coleccionables/etb-chaos-rising-caos-creciente/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
-     "foto": "fotos/e6d5c1e6ca551409.jpg",
-     "preventa": false,
-     "cardmarket": 63.84,
-     "cardmarketPct": -9,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
-     "desde": null,
-     "precioAntes": 69.99,
-     "bajadaDesde": "2026-10-21T10:05+02:00"
     },
     {
      "titulo": "Caos Creciente ETB",
