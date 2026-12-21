@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:55:12",
+ "actualizado": "2026-12-21T17:08:51",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -9055,6 +9055,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
      "desde": "2026-12-21T00:51+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "CAJA POKEMON SV3 LLAMAS OBSIDIANAS 36 SOBRES (ESPAÑOL)",
+     "coleccion": "Obsidian Flames",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 184.9,
+     "moneda": "EUR",
+     "tienda": "SunnyStore",
+     "idioma": "es",
+     "url": "https://sunnystore.es/products/caja-pokemon-sv3-llamas-obsidianas-36-sobres-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/501257_in_400x400.jpg",
+     "foto": "fotos/1ae5b73e408870a6.jpg",
+     "preventa": false,
+     "cardmarket": 246.13,
+     "cardmarketPct": -25,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
+     "desde": "2026-12-21T17:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
