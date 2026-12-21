@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:24:53",
+ "actualizado": "2026-12-21T14:54:00",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11461,6 +11461,27 @@
      "desde": "2026-11-17T11:40+01:00",
      "precioAntes": 74.9,
      "bajadaDesde": "2026-12-18T16:40+01:00"
+    },
+    {
+     "titulo": "ETB POKEMON DOMINIO DELTA ELITE TRAINER BOX (ESPAÑOL)",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 69.9,
+     "moneda": "EUR",
+     "tienda": "SunnyStore",
+     "idioma": "es",
+     "url": "https://sunnystore.es/products/etb-pokemon-dominio-delta-elite-trainer-box-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1999990258y00.jpg?v=1794934753&width=400",
+     "foto": "fotos/718455238560c592.jpg",
+     "preventa": false,
+     "cardmarket": 65.91,
+     "cardmarketPct": 6,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-21T14:55+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "ETB Dominio delta (español)",
