@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-21T15:05:41+01:00"
+  "Toy Planet": "2026-12-21T15:15:52+01:00"
  },
  "productos": [
   {
@@ -55,7 +55,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 28
+     "uds": 26
     },
     {
      "id": "456",
@@ -132,7 +132,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
-     "uds": 3
+     "uds": 2
     }
    ]
   },
@@ -174,7 +174,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 13
+     "uds": 12
     },
     {
      "id": "456",
@@ -195,7 +195,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
-     "uds": 2
+     "uds": 3
     },
     {
      "id": "356",
@@ -237,14 +237,14 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 11
+     "uds": 8
     },
     {
      "id": "456",
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. LA GAVIA . C/Adolfo Bioy Casares, 2 local B113",
      "cp": "28051",
-     "uds": 2
+     "uds": 1
     },
     {
      "id": "416",
@@ -252,6 +252,13 @@
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
      "uds": 8
+    },
+    {
+     "id": "324",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
+     "cp": "28917",
+     "uds": 1
     }
    ]
   },
