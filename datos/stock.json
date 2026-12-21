@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T04:03:19",
+ "actualizado": "2026-12-21T07:59:52",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3149,27 +3149,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pkm 30th Ultra Premium Collection Variant B Night Pikachu Umbreon",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 400.0,
-     "moneda": "EUR",
-     "tienda": "Minas de Moria",
-     "idioma": "es",
-     "url": "https://minasdemoria.com/juegos-de-cartas-coleccionables/16892-pkm-30th-ultra-premium-collection-variant-b-night-pikachu-umbreon.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 304.6,
-     "cardmarketPct": 31,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
-     "desde": "2026-12-09T21:45+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Pokémon TCG: Umbreon 30 Aniversario Especial Ultra-Premium Collection — Español",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -3187,6 +3166,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
      "desde": "2026-12-02T20:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pkm 30th Ultra Premium Collection Variant B Night Pikachu Umbreon",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
+     "precio": 450.0,
+     "moneda": "EUR",
+     "tienda": "Minas de Moria",
+     "idioma": "es",
+     "url": "https://minasdemoria.com/juegos-de-cartas-coleccionables/16892-pkm-30th-ultra-premium-collection-variant-b-night-pikachu-umbreon.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 304.6,
+     "cardmarketPct": 48,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
+     "desde": "2026-12-09T21:45+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
