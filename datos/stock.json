@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T13:03:21",
+ "actualizado": "2026-12-21T13:55:18",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -5948,6 +5948,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon Megaevolución Equilibrio Perfecto, Caja Entrenador Élite +6 años (Unboxing)",
+     "coleccion": "Perfect Order / Equilibrio Perfecto",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 120.0,
+     "moneda": "EUR",
+     "tienda": "Carrefour",
+     "idioma": "es",
+     "url": "https://www.awin1.com/cread.php?awinmid=25399&awinaffid=2927937&clickref=stocktcg_carrefour&ued=https%3A%2F%2Fwww.carrefour.es%2Fpokemon-megaevolucion-equilibrio-perfecto-caja-entrenador-elite-6-anos-unboxing%2FVC4A-33279454%2Fp",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672401_in_400x400.jpg",
+     "foto": "fotos/6cb54c5c3b7d16c3.jpg",
+     "preventa": false,
+     "cardmarket": 60.96,
+     "cardmarketPct": 97,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
+     "desde": "2026-12-21T13:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
