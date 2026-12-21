@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T01:33:24",
+ "actualizado": "2026-12-21T01:50:32",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -743,27 +743,6 @@
      "desde": "2026-11-18T00:25+01:00",
      "precioAntes": 220.0,
      "bajadaDesde": "2026-12-16T15:05+01:00"
-    },
-    {
-     "titulo": "Pokémon JCC Évolutions Prismatiques Super Premium Collection FR",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 229.0,
-     "moneda": "EUR",
-     "tienda": "VintiCards",
-     "idioma": "es",
-     "url": "https://vinticards.com/product/pokemon-jcc-evolutions-prismatiques-super-premium-collection-fr/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": 226.09,
-     "cardmarketPct": 1,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": "2026-12-21T01:20+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Scarlet & Violet-Prismatic Evolutions Super-Premium Collection",
