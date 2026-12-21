@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-21T22:05:44+01:00"
+  "Toy Planet": "2026-12-21T22:16:45+01:00"
  },
  "productos": [
   {
@@ -20,7 +20,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. PRÍNCIPE PÍO, Paseo la Florida, s/n",
      "cp": "28008",
-     "uds": 8
+     "uds": 7
     },
     {
      "id": "315",
@@ -48,7 +48,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. Plenilunio",
      "cp": "28022",
-     "uds": 4
+     "uds": 5
     },
     {
      "id": "210",
@@ -252,6 +252,13 @@
      "direccion": "Avda. de Oporto, 71",
      "cp": "28019",
      "uds": 6
+    },
+    {
+     "id": "461",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. Plenilunio",
+     "cp": "28022",
+     "uds": 2
     },
     {
      "id": "210",
