@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T17:23:56",
+ "actualizado": "2026-12-21T17:44:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -783,6 +783,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--premium-collection",
      "desde": "2026-11-17T10:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Poster Collection Pokémon Prismatic Evolutions y Evoluciones Prismáticas — Español",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "collection-box",
+     "tipoNombre": "Collection Box",
+     "precio": 44.95,
+     "moneda": "EUR",
+     "tienda": "Kame House Cards",
+     "idioma": "es",
+     "url": "https://kamehousecards.com/products/poster-collection-pokemon-prismatic-evolutions-y-evoluciones-prismaticas?variant=51872569753938",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/606881_in_400x400.jpg",
+     "foto": "fotos/1737d716333cf472.jpg",
+     "preventa": false,
+     "cardmarket": null,
+     "cardmarketPct": null,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--collection-box",
+     "desde": "2026-12-21T17:45+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -11925,27 +11946,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja Entrenador Elite Pokemon Dominio Delta Espanol",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 79.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-dominio-delta-espanol-94093.html",
-     "img": "https://pidopop.com/1267234-large_default/caja-entrenador-elite-pokemon-dominio-delta-espanol.jpg",
-     "foto": "fotos/dbcd6a2b606b3383.jpg",
-     "preventa": false,
-     "cardmarket": 65.91,
-     "cardmarketPct": 21,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-12-19T09:30+01:00",
-     "precioAntes": 112.95,
-     "bajadaDesde": "2026-12-21T16:35+01:00"
-    },
-    {
      "titulo": "Pokemon JCC Caja De Entrenador Elite Megaevolucion Dominio Delta Castellano",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -12278,6 +12278,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja Entrenador Elite Pokemon Dominio Delta Espanol",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 112.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "es",
+     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-dominio-delta-espanol-94093.html",
+     "img": "https://pidopop.com/1267234-large_default/caja-entrenador-elite-pokemon-dominio-delta-espanol.jpg",
+     "foto": "fotos/dbcd6a2b606b3383.jpg",
+     "preventa": false,
+     "cardmarket": 65.91,
+     "cardmarketPct": 71,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-19T09:30+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
