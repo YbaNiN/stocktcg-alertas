@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-21T01:01:17+01:00"
+  "Toy Planet": "2026-12-21T02:01:19+01:00"
  },
  "productos": [
   {
@@ -91,48 +91,6 @@
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
      "uds": 6
-    }
-   ]
-  },
-  {
-   "cadena": "Toy Planet",
-   "ref": "TPBAN010451",
-   "filtro": "30 Aniversario",
-   "titulo": "Pokémon TCG 30º Aniversario Booster Bundle con 6 Sobres",
-   "tipo": "booster-bundle",
-   "tipoNombre": "Booster Bundle",
-   "precio": 44.99,
-   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-booster-bundle-con-6-sobres-6-anos",
-   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010451_1.png?v=1788743597",
-   "online": false,
-   "tiendas": [
-    {
-     "id": "226",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "Avda. de Oporto, 71",
-     "cp": "28019",
-     "uds": 4
-    },
-    {
-     "id": "461",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. Plenilunio",
-     "cp": "28022",
-     "uds": 1
-    },
-    {
-     "id": "210",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/La Laguna, 10 Local 4",
-     "cp": "28047",
-     "uds": 4
-    },
-    {
-     "id": "324",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
-     "cp": "28917",
-     "uds": 4
     }
    ]
   },
@@ -259,6 +217,48 @@
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
      "uds": 2
+    }
+   ]
+  },
+  {
+   "cadena": "Toy Planet",
+   "ref": "TPBAN010451",
+   "filtro": "30 Aniversario",
+   "titulo": "Pokémon TCG 30º Aniversario Booster Bundle con 6 Sobres",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 44.99,
+   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-booster-bundle-con-6-sobres-6-anos",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010451_1.png?v=1788743597",
+   "online": false,
+   "tiendas": [
+    {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 4
+    },
+    {
+     "id": "461",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. Plenilunio",
+     "cp": "28022",
+     "uds": 1
+    },
+    {
+     "id": "210",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/La Laguna, 10 Local 4",
+     "cp": "28047",
+     "uds": 4
+    },
+    {
+     "id": "324",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
+     "cp": "28917",
+     "uds": 4
     }
    ]
   }
