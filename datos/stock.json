@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T13:55:18",
+ "actualizado": "2026-12-21T14:15:40",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -5423,27 +5423,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": "2026-11-08T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Mega Evolution-Perfect Order Elite Trainer Box — Español",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 59.95,
-     "moneda": "EUR",
-     "tienda": "Pokezilla",
-     "idioma": "es",
-     "url": "https://pokezilla.com/products/pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box-preventa?variant=42859165024346",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672401_in_400x400.jpg",
-     "foto": "fotos/6cb54c5c3b7d16c3.jpg",
-     "preventa": false,
-     "cardmarket": 60.96,
-     "cardmarketPct": -2,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
