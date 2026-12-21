@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:19:24",
+ "actualizado": "2026-12-21T15:30:50",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2813,6 +2813,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Celebraciones 30th Ultra Premium Collection Espeon - ESPAÑOL",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
+     "precio": 324.95,
+     "moneda": "EUR",
+     "tienda": "Elite Store TCG",
+     "idioma": "es",
+     "url": "https://elitestoretcg.com/products/celebraciones-30th-ultra-premium-collection-espeon-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 304.6,
+     "cardmarketPct": 7,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
+     "desde": "2026-12-20T21:40+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Celebraciones 30th Ultra Premium Collection Espeon",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -2832,27 +2853,6 @@
      "desde": "2026-12-11T17:45+01:00",
      "precioAntes": 399.9,
      "bajadaDesde": "2026-12-17T08:10+01:00"
-    },
-    {
-     "titulo": "Celebraciones 30th Ultra Premium Collection Espeon - ESPAÑOL",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 329.95,
-     "moneda": "EUR",
-     "tienda": "Elite Store TCG",
-     "idioma": "es",
-     "url": "https://elitestoretcg.com/products/celebraciones-30th-ultra-premium-collection-espeon-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 304.6,
-     "cardmarketPct": 8,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2026-12-20T21:40+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "PKM – 30th Celebration Ultra Premium Collection – Pikachu/Umbreon (Variant B)",
@@ -2981,6 +2981,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Celebraciones 30th Ultra Premium Collection Umbreon - ESPAÑOL",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
+     "precio": 384.95,
+     "moneda": "EUR",
+     "tienda": "Elite Store TCG",
+     "idioma": "es",
+     "url": "https://elitestoretcg.com/products/celebraciones-30th-ultra-premium-collection-umbreon-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 304.6,
+     "cardmarketPct": 26,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
+     "desde": "2026-12-20T21:45+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "30 Aniversario Colección Ultraprémium Noche",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -2998,27 +3019,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Celebraciones 30th Ultra Premium Collection Umbreon - ESPAÑOL",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 389.95,
-     "moneda": "EUR",
-     "tienda": "Elite Store TCG",
-     "idioma": "es",
-     "url": "https://elitestoretcg.com/products/celebraciones-30th-ultra-premium-collection-umbreon-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 304.6,
-     "cardmarketPct": 28,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
-     "desde": "2026-12-20T21:45+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
