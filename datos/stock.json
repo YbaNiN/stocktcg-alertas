@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T03:55:16",
+ "actualizado": "2026-12-21T04:03:19",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3824,6 +3824,27 @@
      "desde": null,
      "precioAntes": 69.99,
      "bajadaDesde": "2026-10-21T10:05+02:00"
+    },
+    {
+     "titulo": "Caos Creciente ETB",
+     "coleccion": "Chaos Rising / Caos Creciente",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 59.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/caos-creciente-etb/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
+     "foto": "fotos/e6d5c1e6ca551409.jpg",
+     "preventa": false,
+     "cardmarket": 63.84,
+     "cardmarketPct": -6,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
+     "desde": "2026-12-21T04:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "ETB Caos Creciente (Español)",
@@ -8543,6 +8564,27 @@
      "desde": "2026-12-04T13:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
+    },
+    {
+     "titulo": "Juntos de Aventuras ETB",
+     "coleccion": "Journey Together",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 109.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/juntos-de-aventuras-etb/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/610930_in_400x400.jpg",
+     "foto": "fotos/2c20869632992538.jpg",
+     "preventa": false,
+     "cardmarket": 89.86,
+     "cardmarketPct": 22,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/journey-together--etb",
+     "desde": "2026-12-21T04:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     }
    ]
   },
@@ -12202,6 +12244,27 @@
   {
    "nombre": "Mascarada Crepuscular",
    "productos": [
+    {
+     "titulo": "Mascarada Crepuscular ETB",
+     "coleccion": "Twilight Masquerade",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 63.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/mascarada-crepuscular-etb/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/543845_in_400x400.jpg",
+     "foto": "fotos/3456b314a880345b.jpg",
+     "preventa": false,
+     "cardmarket": 75.12,
+     "cardmarketPct": -15,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/twilight-masquerade--etb",
+     "desde": "2026-12-21T04:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
     {
      "titulo": "Mascarada Crepuscular ETB",
      "coleccion": "Twilight Masquerade",
