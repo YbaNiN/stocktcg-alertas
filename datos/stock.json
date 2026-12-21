@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T00:00:42",
+ "actualizado": "2026-12-22T00:09:43",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3868,27 +3868,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "1 ETB – Caos Creciente – ESPAÑOL – Cartas Pokemon Originales Tcg",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 59.99,
-     "moneda": "EUR",
-     "tienda": "Pokewoke",
-     "idioma": "es",
-     "url": "https://pokewoke.store/comprar/1-etb-caos-creciente-espanol-reserva-cartas-pokemon-originales-tcg/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
-     "foto": "fotos/e6d5c1e6ca551409.jpg",
-     "preventa": false,
-     "cardmarket": 63.84,
-     "cardmarketPct": -6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "ETB Caos Creciente | Elite Trainer Box | POKÉMON | Español — x1 Unidad",
      "coleccion": "Chaos Rising / Caos Creciente",
      "tipo": "etb",
@@ -4554,27 +4533,6 @@
      "preventa": false,
      "cardmarket": 63.84,
      "cardmarketPct": -12,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "1 ETB – Caos Creciente – ESPAÑOL",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 73.99,
-     "moneda": "EUR",
-     "tienda": "Pokebank",
-     "idioma": "es",
-     "url": "https://pokebank.es/producto/precio-pro-47-99e1-etb-reserva-caos-creciente-espanol/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
-     "foto": "fotos/e6d5c1e6ca551409.jpg",
-     "preventa": false,
-     "cardmarket": 63.84,
-     "cardmarketPct": 16,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
      "desde": null,
