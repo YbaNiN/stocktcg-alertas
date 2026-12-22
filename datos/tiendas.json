@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-22T19:05:45+01:00"
+  "Toy Planet": "2026-12-22T19:15:50+01:00"
  },
  "productos": [
   {
@@ -90,7 +90,7 @@
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
-     "uds": 6
+     "uds": 5
     }
    ]
   },
@@ -240,6 +240,13 @@
      "uds": 6
     },
     {
+     "id": "161",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/Edgard Neville, 20",
+     "cp": "28020",
+     "uds": 1
+    },
+    {
      "id": "461",
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. Plenilunio",
@@ -251,14 +258,14 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 5
+     "uds": 4
     },
     {
      "id": "416",
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
-     "uds": 3
+     "uds": 1
     }
    ]
   },
