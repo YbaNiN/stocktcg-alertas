@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T12:01+01:00",
+ "actualizado": "2026-12-22T13:01+01:00",
  "campanas": [
   {
    "titulo": "Pokémon: Caja de Entrenador Élite de Megaevolución-Dominio Delta (1 Carta de pro",
@@ -13,6 +13,32 @@
    "foto": "fotos/5fe48f1b7c1871e1.jpg",
    "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
    "filtro": "Dominio Delta"
+  },
+  {
+   "titulo": "Pokémon: Expositor de Sobres de Mejora de Megaevolución-Dominio Delta (18 Sobres",
+   "coleccion": "Delta Reign / Dominio Delta",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 89.82,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0HGFZVRK8?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/41t8Kp0OiPL._SL500_.jpg",
+   "foto": "fotos/13bc278280095c24.jpg",
+   "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+   "filtro": null
+  },
+  {
+   "titulo": "Pokémon: Lote de Sobres de Mejora de Megaevolución-Dominio Delta (6 Sobres de Me",
+   "coleccion": "Delta Reign / Dominio Delta",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 29.94,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0HGG16VB6?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/51jjPHCXvFL._SL500_.jpg",
+   "foto": "fotos/0af2ca6d198c5aa0.jpg",
+   "stocktcg": "https://stocktcg.net/p/delta-reign--booster-bundle",
+   "filtro": null
   },
   {
    "titulo": "Pokémon: Blíster de 3 Sobres de Mejora de Megaevolución-Dominio Delta (1 Carta h",
@@ -301,6 +327,19 @@
    "filtro": null
   },
   {
+   "titulo": "Pokémon: Colección con Figura Mewtwo de Celebración 30.º Aniversario de JCC Poké",
+   "coleccion": "30th Celebration / Celebración 30 Aniversario",
+   "tipo": "collection-box",
+   "tipoNombre": "Collection Box",
+   "precio": 36.99,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0H8T34RZX?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/51wXJiek2yL._SL500_.jpg",
+   "foto": "fotos/45fe5b02c5577e03.jpg",
+   "stocktcg": "https://stocktcg.net/p/30th-anniversary--collection-box",
+   "filtro": null
+  },
+  {
    "titulo": "Pokémon: Pack de minilatas Día de Celebración 30.º Aniversario de JCC Pokémon (5",
    "coleccion": "30th Celebration / Celebración 30 Aniversario",
    "tipo": "mini-tin",
@@ -324,6 +363,19 @@
    "img": "https://m.media-amazon.com/images/I/41L1bFI8dML._SL500_.jpg",
    "foto": "fotos/93a0d6470c32a850.jpg",
    "stocktcg": "https://stocktcg.net/p/30th-anniversary--mini-tin",
+   "filtro": null
+  },
+  {
+   "titulo": "Pokémon: Baraja Combate Celebración 30.º Aniversario de Umbreon ex de JCC Pokémo",
+   "coleccion": "30th Celebration / Celebración 30 Aniversario",
+   "tipo": "deck",
+   "tipoNombre": "Deck",
+   "precio": 24.99,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0H8T4YLGT?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/51pUxTLmz0L._SL500_.jpg",
+   "foto": "fotos/3d616e3f18cda4e8.jpg",
+   "stocktcg": "https://stocktcg.net/p/30th-anniversary--deck",
    "filtro": null
   },
   {
