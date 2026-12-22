@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T13:54:30",
+ "actualizado": "2026-12-22T14:00:21",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7661,27 +7661,6 @@
      "desde": null,
      "precioAntes": 179.95,
      "bajadaDesde": "2026-11-20T15:45+01:00"
-    },
-    {
-     "titulo": "Caja de 36 Sobres Juntos de Aventuras ESPAÑOL - Pokémon TCG",
-     "coleccion": "Journey Together",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 164.95,
-     "moneda": "EUR",
-     "tienda": "Cartas Mencey",
-     "idioma": "es",
-     "url": "https://cartasmencey.es/products/reprint-caja-de-36-sobres-juntos-de-aventuras-espanol-pokemon-tcg",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/610931_in_400x400.jpg",
-     "foto": "fotos/9505a0d4ee21e438.jpg",
-     "preventa": false,
-     "cardmarket": 182.7,
-     "cardmarketPct": -10,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Caja de 36 Sobres Juntos de Aventuras ESPAÑOL - Pokémon",
