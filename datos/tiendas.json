@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-22T20:15:52+01:00"
+  "Toy Planet": "2026-12-22T21:15:59+01:00"
  },
  "productos": [
   {
@@ -55,7 +55,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 20
+     "uds": 18
     },
     {
      "id": "456",
@@ -83,7 +83,7 @@
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
      "cp": "28922",
-     "uds": 4
+     "uds": 6
     },
     {
      "id": "211",
