@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-22T18:05:40+01:00"
+  "Toy Planet": "2026-12-22T18:15:52+01:00"
  },
  "productos": [
   {
@@ -126,13 +126,6 @@
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
      "uds": 2
-    },
-    {
-     "id": "324",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
-     "cp": "28917",
-     "uds": 1
     }
    ]
   },
