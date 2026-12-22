@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T09:15:06",
+ "actualizado": "2026-12-22T10:05:26",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10430,6 +10430,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Booster Box Dominio Delta | POKÉMON | Español",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 194.99,
+     "moneda": "EUR",
+     "tienda": "TodoHits",
+     "idioma": "es",
+     "url": "https://todohits.com/products/booster-box-dominio-delta-pokemon-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Sobre_Dominio_Delta_POK_MON_Espa_ol.jpg?v=1793883112&width=400",
+     "foto": "fotos/7c199459b7ab6389.jpg",
+     "preventa": false,
+     "cardmarket": 164.46,
+     "cardmarketPct": 19,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-12-22T10:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
