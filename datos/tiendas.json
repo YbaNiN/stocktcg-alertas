@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-22T14:05:46+01:00"
+  "Toy Planet": "2026-12-22T14:15:52+01:00"
  },
  "productos": [
   {
@@ -55,7 +55,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 22
+     "uds": 20
     },
     {
      "id": "456",
@@ -181,7 +181,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
-     "uds": 8
+     "uds": 6
     },
     {
      "id": "456",
@@ -195,7 +195,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
-     "uds": 5
+     "uds": 4
     },
     {
      "id": "277",
