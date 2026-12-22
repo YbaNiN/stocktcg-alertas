@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T13:48:40",
+ "actualizado": "2026-12-22T13:54:30",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2796,7 +2796,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
      "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 324.95,
+     "precio": 319.95,
      "moneda": "EUR",
      "tienda": "Elite Store TCG",
      "idioma": "es",
@@ -2805,7 +2805,7 @@
      "foto": "fotos/3330da7a6eebd854.jpg",
      "preventa": false,
      "cardmarket": 301.79,
-     "cardmarketPct": 8,
+     "cardmarketPct": 6,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": "2026-12-20T21:40+01:00",
@@ -2964,7 +2964,7 @@
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
      "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 379.95,
+     "precio": 369.95,
      "moneda": "EUR",
      "tienda": "Elite Store TCG",
      "idioma": "es",
@@ -2973,7 +2973,7 @@
      "foto": "fotos/3330da7a6eebd854.jpg",
      "preventa": false,
      "cardmarket": 301.79,
-     "cardmarketPct": 26,
+     "cardmarketPct": 23,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
      "desde": "2026-12-20T21:45+01:00",
