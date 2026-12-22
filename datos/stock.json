@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T18:09:15",
+ "actualizado": "2026-12-22T18:25:24",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10203,6 +10203,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Dominio Delta Caja 36 - ESPAÑOL",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 179.95,
+     "moneda": "EUR",
+     "tienda": "Elite Store TCG",
+     "idioma": "es",
+     "url": "https://elitestoretcg.com/products/dominio-delta-caja-36-espanol",
+     "img": "https://cdn.shopify.com/s/files/1/0917/5485/6776/files/delta36.jpg?v=1794763450&width=400",
+     "foto": "fotos/c4f5ca7d1f3df0b2.jpg",
+     "preventa": false,
+     "cardmarket": 164.46,
+     "cardmarketPct": 9,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-11-15T18:30+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Display (36 sobres) - Dominio Delta [ESP]",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
@@ -10262,27 +10283,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": "2026-12-19T15:16+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Dominio Delta Caja 36 - ESPAÑOL",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 184.95,
-     "moneda": "EUR",
-     "tienda": "Elite Store TCG",
-     "idioma": "es",
-     "url": "https://elitestoretcg.com/products/dominio-delta-caja-36-espanol",
-     "img": "https://cdn.shopify.com/s/files/1/0917/5485/6776/files/delta36.jpg?v=1794763450&width=400",
-     "foto": "fotos/c4f5ca7d1f3df0b2.jpg",
-     "preventa": false,
-     "cardmarket": 164.46,
-     "cardmarketPct": 12,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-11-15T18:30+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
