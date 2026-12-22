@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T04:03:51",
+ "actualizado": "2026-12-22T18:45:33",
  "lanzamientos": [
   {
    "slug": "mega-x-mega-parade-jp",
@@ -201,6 +201,23 @@
    "fecha": null
   },
   {
+   "titulo": "Preventa Enero 2027 Pokemon TCG Baraja De Combate Megagreninja EX Castellano",
+   "coleccion": "Battle / League Deck",
+   "tipo": "deck",
+   "tipoNombre": "Deck",
+   "precio": 49.99,
+   "moneda": "EUR",
+   "tienda": "Distrito Zero",
+   "idioma": "es",
+   "url": "https://distritozero.es/mazos/95099-preventa-enero-2027-pokemon-tcg-baraja-de-combate-megagreninja-ex-castellano-196214150409.html",
+   "img": "https://tcgplayer-cdn.tcgplayer.com/product/283599_in_400x400.jpg",
+   "foto": "fotos/df793fe9e8cde3a5.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/battle-deck--deck",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
    "titulo": "Mega Lucario Z ex Premium Collection",
    "coleccion": "Mega Evolution",
    "tipo": "premium-collection",
@@ -388,6 +405,23 @@
    "fecha": null
   },
   {
+   "titulo": "Preventa 06022027 Pokemon TCG Punos Fluidos Blister 3 Sobres Castellano",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "blister",
+   "tipoNombre": "Blister",
+   "precio": 19.99,
+   "moneda": "EUR",
+   "tienda": "Distrito Zero",
+   "idioma": "es",
+   "url": "https://distritozero.es/producto-sellado/95101-preventa-06022027-pokemon-tcg-punos-fluidos-blister-3-sobres-castellano-196214164369.html",
+   "img": "https://distritozero.es/130105-thickbox_default/preventa-06022027-pokemon-tcg-punos-fluidos-blister-3-sobres-castellano.jpg",
+   "foto": "fotos/7366c21894f3e6e8.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--blister",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
    "titulo": "Puños Fluidos Caja 18",
    "coleccion": "Flowing Fists / Puños Fluidos",
    "tipo": "booster-box",
@@ -422,6 +456,23 @@
    "fecha": null
   },
   {
+   "titulo": "Preventa 06022027 Pokemon TCG Punos Fluidos Caja De Sobres Castellano",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 215.95,
+   "moneda": "EUR",
+   "tienda": "Distrito Zero",
+   "idioma": "es",
+   "url": "https://distritozero.es/producto-sellado/95103-preventa-06022027-pokemon-tcg-punos-fluidos-caja-de-sobres-castellano-196214164819.html",
+   "img": "https://distritozero.es/130110-thickbox_default/preventa-06022027-pokemon-tcg-punos-fluidos-caja-de-sobres-castellano.jpg",
+   "foto": "fotos/4227957e5f585d3b.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
    "titulo": "Pokemon TCG: Flowing Fists Booster Box ( 36 Packs) - PREVENTA — Español",
    "coleccion": "Flowing Fists / Puños Fluidos",
    "tipo": "booster-box",
@@ -435,6 +486,23 @@
    "foto": "fotos/cec57937720ba33a.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Preventa 06022027 Pokemon TCG Punos Fluidos Booster Bundle Castellano",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 34.99,
+   "moneda": "EUR",
+   "tienda": "Distrito Zero",
+   "idioma": "es",
+   "url": "https://distritozero.es/pokemon/95102-preventa-06022027-pokemon-tcg-punos-fluidos-booster-bundle-castellano-196214163782.html",
+   "img": "https://distritozero.es/130108-thickbox_default/preventa-06022027-pokemon-tcg-punos-fluidos-booster-bundle-castellano.jpg",
+   "foto": "fotos/2755a14dc6b66e4d.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-bundle",
    "lanzamiento": null,
    "fecha": null
   },
@@ -535,6 +603,23 @@
    "url": "https://flashstore.es/producto/punos-fluidos-etb/",
    "img": "https://flashstore.es/wp-content/uploads/2026/11/flowingetb.jpg",
    "foto": "fotos/e3b00228f81b145c.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Preventa 06022027 Pokemon TCG Punos Fluidos Caja De Entrenador Elite Castellano",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 69.99,
+   "moneda": "EUR",
+   "tienda": "Distrito Zero",
+   "idioma": "es",
+   "url": "https://distritozero.es/producto-sellado/95104-preventa-06022027-pokemon-tcg-punos-fluidos-caja-de-entrenador-elite-castellano-196214163669.html",
+   "img": "https://distritozero.es/130112-thickbox_default/preventa-06022027-pokemon-tcg-punos-fluidos-caja-de-entrenador-elite-castellano.jpg",
+   "foto": "fotos/f46d733960f5bcb9.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
    "lanzamiento": null,
