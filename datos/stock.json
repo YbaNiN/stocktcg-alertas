@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T08:15:20",
+ "actualizado": "2026-12-22T09:15:06",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3040,27 +3040,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Ultra Premium Umbreon Celebraciones 30 Aniversario | Celebrations 30th — Español",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 399.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "es",
-     "url": "https://pokemillon.com/products/ultra-premium-umbreon-30th?variant=54597544673603",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 301.79,
-     "cardmarketPct": 33,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
-     "desde": "2026-12-22T00:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
