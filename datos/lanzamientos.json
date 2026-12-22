@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T19:08:36",
+ "actualizado": "2026-12-22T04:03:51",
  "lanzamientos": [
   {
    "slug": "mega-x-mega-parade-jp",
@@ -520,6 +520,23 @@
    "foto": "fotos/27ca74895059bcbc.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--collection-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Puños Fluidos ETB",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 66.9,
+   "moneda": "EUR",
+   "tienda": "FlashStore",
+   "idioma": "es",
+   "url": "https://flashstore.es/producto/punos-fluidos-etb/",
+   "img": "https://flashstore.es/wp-content/uploads/2026/11/flowingetb.jpg",
+   "foto": "fotos/e3b00228f81b145c.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
    "lanzamiento": null,
    "fecha": null
   },
