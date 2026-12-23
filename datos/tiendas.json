@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-23T09:05:50+01:00"
+  "Toy Planet": "2026-12-23T09:35:44+01:00"
  },
  "productos": [
   {
@@ -188,7 +188,7 @@
      "nombre": "Toy Planet Aranjuez",
      "direccion": "C.C. El Deleite",
      "cp": "28300",
-     "uds": 1
+     "uds": 5
     },
     {
      "id": "324",
