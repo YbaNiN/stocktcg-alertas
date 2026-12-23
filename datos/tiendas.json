@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-23T11:06:00+01:00"
+  "Toy Planet": "2026-12-23T11:15:56+01:00"
  },
  "productos": [
   {
@@ -27,7 +27,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "Avd.Marques de Corbera nº 14 Avd.Marques de Corbera nº 14",
      "cp": "28017",
-     "uds": 4
+     "uds": 3
     },
     {
      "id": "226",
@@ -245,13 +245,6 @@
      "direccion": "C/La Laguna, 10 Local 4",
      "cp": "28047",
      "uds": 4
-    },
-    {
-     "id": "416",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
-     "cp": "28054",
-     "uds": 1
     }
    ]
   },
