@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T10:47:44",
+ "actualizado": "2026-12-23T11:03:52",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11543,27 +11543,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Caja de entrenador elite Dominio Delta ESPAÑOL - Pokémon TCG",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 69.95,
-     "moneda": "EUR",
-     "tienda": "Cartas Mencey",
-     "idioma": "es",
-     "url": "https://cartasmencey.es/products/etb-caja-de-entrenador-elite-dominio-delta-espanol-pokemon-tcg",
-     "img": "https://cdn.shopify.com/s/files/1/0972/1718/4118/files/dominiodeltaespanoletb.webp?v=1794036728&width=400",
-     "foto": "fotos/76fafd518200e6a5.jpg",
-     "preventa": false,
-     "cardmarket": 66.63,
-     "cardmarketPct": 5,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-12-09T21:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
