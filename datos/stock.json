@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T23:39:12",
+ "actualizado": "2026-12-24T00:00:02",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12307,7 +12307,7 @@
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
      "tipoNombre": "ETB",
-     "precio": 112.95,
+     "precio": 112.33,
      "moneda": "EUR",
      "tienda": "Pidopop",
      "idioma": "es",
@@ -12316,7 +12316,7 @@
      "foto": "fotos/dbcd6a2b606b3383.jpg",
      "preventa": false,
      "cardmarket": 66.63,
-     "cardmarketPct": 70,
+     "cardmarketPct": 69,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-19T09:30+01:00",
