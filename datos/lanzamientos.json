@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T18:45:33",
+ "actualizado": "2026-12-23T04:05:40",
  "lanzamientos": [
   {
    "slug": "mega-x-mega-parade-jp",
@@ -214,6 +214,23 @@
    "foto": "fotos/df793fe9e8cde3a5.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/battle-deck--deck",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Pokemon TCG: Valentine’s Box",
+   "coleccion": "Mega Evolution",
+   "tipo": "collection-box",
+   "tipoNombre": "Collection Box",
+   "precio": 64.9,
+   "moneda": "EUR",
+   "tienda": "FlashStore",
+   "idioma": "es",
+   "url": "https://flashstore.es/producto/pokemon-tcg-valentines-box/",
+   "img": "https://tcgplayer-cdn.tcgplayer.com/product/668536_in_400x400.jpg",
+   "foto": "fotos/b81141e52490c325.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/mega-evolution--collection-box",
    "lanzamiento": null,
    "fecha": null
   },
