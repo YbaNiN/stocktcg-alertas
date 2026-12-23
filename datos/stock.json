@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T00:15:17",
+ "actualizado": "2026-12-24T00:28:48",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10367,27 +10367,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "BOOSTER BOX - DOMINIO DELTA [ES]",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 189.95,
-     "moneda": "EUR",
-     "tienda": "UNSOBREMAS",
-     "idioma": "es",
-     "url": "https://unsobremas.com/products/booster-box-dominio-delta-es",
-     "img": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterdelta.webp?v=1793891741&width=400",
-     "foto": "fotos/3a598685fc991e5b.jpg",
-     "preventa": false,
-     "cardmarket": 168.61,
-     "cardmarketPct": 13,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-12-22T17:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
