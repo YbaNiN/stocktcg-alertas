@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:47:55",
+ "actualizado": "2026-12-23T21:49:47",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12236,27 +12236,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon JCC Méga-évolution: ME06 Règne Delta – Coffret Dresseur D’élite",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 89.99,
-     "moneda": "EUR",
-     "tienda": "VintiCards",
-     "idioma": "es",
-     "url": "https://vinticards.com/product/pokemon-jcc-mega-evolution-me06-regne-delta-coffret-dresseur-delite/",
-     "img": "https://vinticards.be/wp-content/uploads/2026/10/Pokemon-JCC-Mega-evolution-ME06-Regne-Delta-Coffret-Dresseur-Delite-1.png",
-     "foto": "fotos/70c86d0714ccc897.jpg",
-     "preventa": false,
-     "cardmarket": 66.63,
-     "cardmarketPct": 35,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-12-21T01:20+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
