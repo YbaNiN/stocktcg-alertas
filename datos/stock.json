@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T13:44:52",
+ "actualizado": "2026-12-23T14:34:49",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10161,6 +10161,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Caja Dominio Delta en español | 36 sobres Pokémon",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 179.89,
+     "moneda": "EUR",
+     "tienda": "Reino de Cartas",
+     "idioma": "es",
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/caja-dominio-delta-en-espanol-36-sobres-pokemon/",
+     "img": "https://reinodecartas.com/wp-content/uploads/2026/11/dominio-delta-caja-36-sobres-es.jpg",
+     "foto": "fotos/d087952105c38cdc.jpg",
+     "preventa": false,
+     "cardmarket": 165.21,
+     "cardmarketPct": 9,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
+     "desde": "2026-11-18T16:40+01:00",
+     "precioAntes": 189.89,
+     "bajadaDesde": "2026-12-23T14:35+01:00"
+    },
+    {
      "titulo": "Booster Box 36 Sobres Dominio Delta (Golpeada)",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "booster-box",
@@ -10285,27 +10306,6 @@
      "desde": "2026-12-19T15:16+01:00",
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja Dominio Delta en español | 36 sobres Pokémon",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 189.89,
-     "moneda": "EUR",
-     "tienda": "Reino de Cartas",
-     "idioma": "es",
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/caja-dominio-delta-en-espanol-36-sobres-pokemon/",
-     "img": "https://reinodecartas.com/wp-content/uploads/2026/11/dominio-delta-caja-36-sobres-es.jpg",
-     "foto": "fotos/d087952105c38cdc.jpg",
-     "preventa": false,
-     "cardmarket": 165.21,
-     "cardmarketPct": 15,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-11-18T16:40+01:00",
-     "precioAntes": 199.99,
-     "bajadaDesde": "2026-12-23T13:10+01:00"
     },
     {
      "titulo": "Dominio Delta Caja 36",
