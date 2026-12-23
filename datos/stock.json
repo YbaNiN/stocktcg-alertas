@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T17:04:41",
+ "actualizado": "2026-12-23T17:12:52",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11354,27 +11354,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-12T09:01+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Dominio Delta | Elite Trainer Box | POKÉMON | Español",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 64.99,
-     "moneda": "EUR",
-     "tienda": "TodoHits",
-     "idioma": "es",
-     "url": "https://todohits.com/products/etb-dominio-delta-elite-trainer-box-pokemon-espanol",
-     "img": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Dominio_Delta_Elite_Trainer_Box_POKEMON_Espa_ol.png?v=1796117819&width=400",
-     "foto": "fotos/47add645dbab2265.jpg",
-     "preventa": false,
-     "cardmarket": 66.63,
-     "cardmarketPct": -2,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-12-18T12:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
