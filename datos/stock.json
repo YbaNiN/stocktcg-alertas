@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T04:05:40",
+ "actualizado": "2026-12-23T10:47:44",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10766,27 +10766,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
      "desde": "2026-12-18T17:31+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon - Megaevolución 6 Dominio Delta ME06: Caja de Sobres (36 sobres) Español",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 206.52,
-     "moneda": "EUR",
-     "tienda": "Padis Store",
-     "idioma": "es",
-     "url": "https://www.padis-store.com/44892-pokemon-megaevolucion-6-dominio-delta-me06-caja-de-sobres-36-sobres-espanol.html",
-     "img": "https://www.padis-store.com/65364-thickbox_default/pokemon-megaevolucion-6-dominio-delta-me06-caja-de-sobres-36-sobres-espanol.jpg",
-     "foto": "fotos/8878bd79c7679dbe.jpg",
-     "preventa": false,
-     "cardmarket": 165.21,
-     "cardmarketPct": 25,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-12-01T13:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
