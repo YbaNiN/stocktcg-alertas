@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-24T12:15:52+01:00"
+  "Toy Planet": "2026-12-24T12:35:40+01:00"
  },
  "productos": [
   {
@@ -209,7 +209,7 @@
      "nombre": "Toy Planet Arroyomolinos",
      "direccion": "C.C. Xanadú, Local 419 - Planta Baja. Calle Puerto de Navacerrada, km 23,5",
      "cp": "28939",
-     "uds": 4
+     "uds": 3
     }
    ]
   },
