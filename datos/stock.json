@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T01:54:22",
+ "actualizado": "2026-12-24T04:08:26",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1295,6 +1295,27 @@
   {
    "nombre": "Héroes Ascendentes",
    "productos": [
+    {
+     "titulo": "Heroes Ascendentes ETB",
+     "coleccion": "Ascended Heroes / Héroes Ascendentes",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 87.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/heroes-ascendentes-etb/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/668496_in_400x400.jpg",
+     "foto": "fotos/40799851c627c011.jpg",
+     "preventa": false,
+     "cardmarket": 114.17,
+     "cardmarketPct": -23,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/ascended-heroes--etb",
+     "desde": "2026-12-24T04:10+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
     {
      "titulo": "Pokemon Ascenso Heroico Elite Trainer Box LAT",
      "coleccion": "Ascended Heroes / Héroes Ascendentes",
