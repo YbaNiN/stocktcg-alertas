@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T02:31+01:00",
+ "actualizado": "2026-12-24T10:01+01:00",
  "campanas": [
   {
    "titulo": "Pokémon: Expositor de Sobres de Mejora de Megaevolución-Dominio Delta (18 Sobres",
@@ -428,6 +428,19 @@
    "img": "https://m.media-amazon.com/images/I/514zRCPK5XL._SL500_.jpg",
    "foto": "fotos/259625fc858d55f7.jpg",
    "stocktcg": "https://stocktcg.net/p/pitch-black--booster-bundle",
+   "filtro": null
+  },
+  {
+   "titulo": "Blister de 3 Sobres Megaevolución: Oscuridad Absoluta",
+   "coleccion": "Pitch Black / Oscuridad Absoluta",
+   "tipo": "blister",
+   "tipoNombre": "Blister",
+   "precio": 15.99,
+   "idioma": "es",
+   "url": "https://www.amazon.es/dp/B0GZL7PBX1?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
+   "img": "https://m.media-amazon.com/images/I/51XmqOaRGLL._SL500_.jpg",
+   "foto": "fotos/04bb8336a4d801f6.jpg",
+   "stocktcg": "https://stocktcg.net/p/pitch-black--blister",
    "filtro": null
   },
   {
