@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T13:36:53",
+ "actualizado": "2026-12-24T13:43:51",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2666,6 +2666,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Colección Ultra Premium Dia y Noche – Celebración 30 Aniversario – Pokémon",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
+     "precio": 325.95,
+     "moneda": "EUR",
+     "tienda": "Monarka TCG",
+     "idioma": "es",
+     "url": "https://monarkatcg.store/p/coleccion-ultra-premium-dia-y-noche-celebracion-30-aniversario-pokemon/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 302.77,
+     "cardmarketPct": 8,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
+     "desde": "2026-12-16T15:31+01:00",
+     "precioAntes": 359.95,
+     "bajadaDesde": "2026-12-24T13:45+01:00"
+    },
+    {
      "titulo": "Celebraciones 30th Ultra Premium Collection Espeon",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -2746,27 +2767,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": "2026-12-09T21:45+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Colección Ultra Premium Dia y Noche – Celebración 30 Aniversario – Pokémon",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 359.95,
-     "moneda": "EUR",
-     "tienda": "Monarka TCG",
-     "idioma": "es",
-     "url": "https://monarkatcg.store/p/coleccion-ultra-premium-dia-y-noche-celebracion-30-aniversario-pokemon/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 302.77,
-     "cardmarketPct": 19,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
-     "desde": "2026-12-16T15:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
