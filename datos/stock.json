@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T14:18:03",
+ "actualizado": "2026-12-24T15:33:02",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -5168,27 +5168,6 @@
      "preventa": false,
      "cardmarket": 62.05,
      "cardmarketPct": -11,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Caja de Entrenador Elite Perfect Order ESP-ING",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 55.9,
-     "moneda": "EUR",
-     "tienda": "Vicol TCG",
-     "idioma": "es",
-     "url": "https://vicoltcg.com/product/etb-caja-de-entrenador-elite-perfect-order/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672401_in_400x400.jpg",
-     "foto": "fotos/6cb54c5c3b7d16c3.jpg",
-     "preventa": false,
-     "cardmarket": 62.05,
-     "cardmarketPct": -10,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
      "desde": null,
