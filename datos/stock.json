@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T11:09:35",
+ "actualizado": "2026-12-24T13:00:53",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -9139,27 +9139,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Llamas Obsidianas Booster Box Español",
-     "coleccion": "Obsidian Flames",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 214.9,
-     "moneda": "EUR",
-     "tienda": "BimbaCards",
-     "idioma": "es",
-     "url": "https://bimbacards.com/pokemon/llamas-obsidianas-booster-box-espanol/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/501257_in_400x400.jpg",
-     "foto": "fotos/1ae5b73e408870a6.jpg",
-     "preventa": false,
-     "cardmarket": 246.13,
-     "cardmarketPct": -13,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
-     "desde": "2026-11-17T10:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
