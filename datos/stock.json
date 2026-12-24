@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T20:14:48",
+ "actualizado": "2026-12-24T23:55:17",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2431,27 +2431,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-12-22T14:31+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Bundle 6 sobres 30 aniversario",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "booster-bundle",
-     "tipoNombre": "Booster Bundle",
-     "precio": 56.9,
-     "moneda": "EUR",
-     "tienda": "La Boveda Friki",
-     "idioma": "es",
-     "url": "https://labovedafriki.es/products/bundle-6-sobres-30-aniversario",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
-     "foto": "fotos/91a213f34f133eae.jpg",
-     "preventa": false,
-     "cardmarket": 60.63,
-     "cardmarketPct": -6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
-     "desde": "2026-12-12T14:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
