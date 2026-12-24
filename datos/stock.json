@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T04:08:26",
+ "actualizado": "2026-12-24T04:24:11",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2515,6 +2515,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
      "desde": "2026-11-30T17:31+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokemon TCG Booster Bundle 30 Aniversario Espanol 6 Sobres",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "booster-bundle",
+     "tipoNombre": "Booster Bundle",
+     "precio": 59.95,
+     "moneda": "EUR",
+     "tienda": "Mola Ser Friki",
+     "idioma": "es",
+     "url": "https://molaserfriki.com/tipo-de-producto/cartas-tcg-y-cromos/cartas-tcg/63561-pokemon-tcg-booster-bundle-30-aniversario-espanol-6-sobres.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704171_in_400x400.jpg",
+     "foto": "fotos/91a213f34f133eae.jpg",
+     "preventa": false,
+     "cardmarket": 60.61,
+     "cardmarketPct": -1,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
+     "desde": "2026-12-24T04:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
