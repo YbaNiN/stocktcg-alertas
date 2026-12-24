@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T07:59:59",
+ "actualizado": "2026-12-24T08:13:48",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -447,6 +447,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--etb",
      "desde": "2026-11-17T10:50+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Evoluciones Prismaticas ETB",
+     "coleccion": "Prismatic Evolutions",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 169.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/evoluciones-prismaticas-etbv2/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/593355_in_400x400.jpg",
+     "foto": "fotos/98c0e250c082a672.jpg",
+     "preventa": false,
+     "cardmarket": 139.76,
+     "cardmarketPct": 22,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--etb",
+     "desde": "2026-12-24T08:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
