@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T13:43:51",
+ "actualizado": "2026-12-24T14:08:35",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -8454,6 +8454,27 @@
      "preventa": false,
      "cardmarket": 182.85,
      "cardmarketPct": 20,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Booster Box Juntos de Aventuras – Pokémon Español",
+     "coleccion": "Journey Together",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 245.0,
+     "moneda": "EUR",
+     "tienda": "Homelands",
+     "idioma": "es",
+     "url": "https://www.homelands.es/producto/pokemon-juntos-de-aventuras-caja-de-sobres-esp/",
+     "img": "https://wsrv.nl/?url=https%3A%2F%2Felultimobooster.com%2Fwp-content%2Fuploads%2F2026%2F01%2F3_4_11zon.webp&w=320&h=320&fit=contain&output=webp&q=75&default=https%3A%2F%2Felultimobooster.com%2Fwp-content%2Fuploads%2F2026%2F01%2F3_4_11zon.webp",
+     "foto": "fotos/1f4391b865ff73cd.jpg",
+     "preventa": false,
+     "cardmarket": 182.85,
+     "cardmarketPct": -18,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
      "desde": null,
