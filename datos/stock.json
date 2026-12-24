@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T05:00:58",
+ "actualizado": "2026-12-24T06:48:44",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7486,6 +7486,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Estuche Cartas Entrenador Elite Expansion Megaevolucion Oscuridad Absoluta Pokemon Espanol",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 84.95,
+     "moneda": "EUR",
+     "tienda": "Mola Ser Friki",
+     "idioma": "es",
+     "url": "https://molaserfriki.com/tipo-de-producto/cartas-tcg-y-cromos/cartas-tcg/62258-etb-estuche-cartas-entrenador-elite-expansion-megaevolucion-oscuridad-absoluta-pokemon-espanol.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+     "foto": "fotos/0a158a6c5402619f.jpg",
+     "preventa": false,
+     "cardmarket": 66.73,
+     "cardmarketPct": 27,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
+     "desde": "2026-12-24T06:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
