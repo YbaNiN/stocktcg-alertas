@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T09:39:33",
+ "actualizado": "2026-12-25T10:40:34",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11316,6 +11316,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "ETB Dominio Delta español | Caja de Entrenador Élite",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 62.98,
+     "moneda": "EUR",
+     "tienda": "Reino de Cartas",
+     "idioma": "es",
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/etb-dominio-delta-espanol/",
+     "img": "https://reinodecartas.com/wp-content/uploads/2026/11/Dominio-Delta-ETB-Front-Reino-de-Cartas.jpg",
+     "foto": "fotos/24ac851998f1154f.jpg",
+     "preventa": false,
+     "cardmarket": 66.83,
+     "cardmarketPct": -6,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-11-28T19:31+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Elite Trainer Box Pokemon Delta Reign (español)",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -11333,27 +11354,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Dominio Delta español | Caja de Entrenador Élite",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 64.89,
-     "moneda": "EUR",
-     "tienda": "Reino de Cartas",
-     "idioma": "es",
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/etb-dominio-delta-espanol/",
-     "img": "https://reinodecartas.com/wp-content/uploads/2026/11/Dominio-Delta-ETB-Front-Reino-de-Cartas.jpg",
-     "foto": "fotos/24ac851998f1154f.jpg",
-     "preventa": false,
-     "cardmarket": 66.83,
-     "cardmarketPct": -3,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-28T19:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
