@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T20:34:51",
+ "actualizado": "2026-12-25T23:40:36",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10243,27 +10243,6 @@
      "desde": "2026-11-18T16:40+01:00",
      "precioAntes": 189.89,
      "bajadaDesde": "2026-12-23T14:35+01:00"
-    },
-    {
-     "titulo": "Booster Box 36 Sobres Dominio Delta (Golpeada)",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 179.9,
-     "moneda": "EUR",
-     "tienda": "La Nave TCG",
-     "idioma": "es",
-     "url": "https://lanavetcg.com/products/reserva-booster-box-36-sobres-dominio-delta",
-     "img": "https://cdn.shopify.com/s/files/1/0960/7653/0039/files/WhatsApp_Image_2026-11-20_at_11.13.57_2.jpg?v=1796288504&width=400",
-     "foto": "fotos/fea5eb0c476f2683.jpg",
-     "preventa": false,
-     "cardmarket": 169.74,
-     "cardmarketPct": 6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--booster-box",
-     "desde": "2026-12-03T10:05+01:00",
-     "precioAntes": 189.9,
-     "bajadaDesde": "2026-12-03T10:10+01:00"
     },
     {
      "titulo": "Pokémon TCG Dominio Delta Booster Box - Español",
