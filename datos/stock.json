@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:33:19",
+ "actualizado": "2026-12-26T04:13:00",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -9433,27 +9433,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Llamas Obsidianas ETB",
-     "coleccion": "Obsidian Flames",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 209.9,
-     "moneda": "EUR",
-     "tienda": "FlashStore",
-     "idioma": "es",
-     "url": "https://flashstore.es/producto/llamas-obsidianas-etb/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/501264_in_400x400.jpg",
-     "foto": "fotos/5ee03bd88bde175e.jpg",
-     "preventa": false,
-     "cardmarket": 223.98,
-     "cardmarketPct": -6,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/obsidian-flames--etb",
-     "desde": "2026-12-02T12:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
