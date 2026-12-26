@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:29:28",
+ "actualizado": "2026-12-26T22:50:23",
  "lanzamientos": [
   {
    "slug": "mega-x-mega-parade-jp",
@@ -27,6 +27,23 @@
    "foto": "fotos/ad0e7cf022b19a6e.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-pack",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "ETB Chaos Rising | Caos Creciente — Español",
+   "coleccion": "Chaos Rising / Caos Creciente",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 69.9,
+   "moneda": "EUR",
+   "tienda": "Pokemillon",
+   "idioma": "es",
+   "url": "https://pokemillon.com/products/etb-elite-chaos-rising?variant=54269833150787",
+   "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
+   "foto": "fotos/e6d5c1e6ca551409.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
    "lanzamiento": null,
    "fecha": null
   },
