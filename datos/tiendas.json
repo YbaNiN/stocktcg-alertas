@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-26T11:10:47+01:00"
+  "Toy Planet": "2026-12-26T11:20:45+01:00"
  },
  "productos": [
   {
@@ -232,6 +232,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010447_1.png?v=1788743555",
    "online": false,
    "tiendas": [
+    {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 6
+    },
     {
      "id": "210",
      "nombre": "Toy Planet Madrid",
