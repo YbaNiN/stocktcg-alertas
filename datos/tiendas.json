@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-26T18:10:48+01:00"
+  "Toy Planet": "2026-12-26T18:40:49+01:00"
  },
  "productos": [
   {
@@ -191,6 +191,20 @@
      "uds": 5
     },
     {
+     "id": "273",
+     "nombre": "Toy Planet Pinto",
+     "direccion": "C.C. Éboli",
+     "cp": "28320",
+     "uds": 4
+    },
+    {
+     "id": "69",
+     "nombre": "Toy Planet Valdemoro",
+     "direccion": "C.C. el Reston",
+     "cp": "28340",
+     "uds": 3
+    },
+    {
      "id": "324",
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
@@ -216,7 +230,7 @@
      "nombre": "Toy Planet Arroyomolinos",
      "direccion": "C.C. Xanadú, Local 419 - Planta Baja. Calle Puerto de Navacerrada, km 23,5",
      "cp": "28939",
-     "uds": 3
+     "uds": 2
     }
    ]
   },
