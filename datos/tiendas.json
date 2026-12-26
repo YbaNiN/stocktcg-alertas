@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-26T18:01:12+01:00"
+  "Toy Planet": "2026-12-26T18:10:48+01:00"
  },
  "productos": [
   {
@@ -195,7 +195,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
      "cp": "28917",
-     "uds": 2
+     "uds": 1
     },
     {
      "id": "356",
