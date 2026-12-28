@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T15:03:32",
+ "actualizado": "2026-12-28T15:19:08",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12340,27 +12340,6 @@
      "cardmarketPct": -6,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Delta Reign Elite Trainer Box",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 74.9,
-     "moneda": "EUR",
-     "tienda": "Psydeck",
-     "idioma": "en",
-     "url": "https://psydeck.com/products/delta-reign-elite-trainer-box",
-     "img": "https://cdn.shopify.com/s/files/1/0708/0627/4314/files/delta-reign-elite-trainer-box-8769077.png?v=1792221150&width=400",
-     "foto": "fotos/0f04f34ffee6414b.jpg",
-     "preventa": false,
-     "cardmarket": 67.29,
-     "cardmarketPct": 11,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb#en",
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
