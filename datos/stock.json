@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:00:25",
+ "actualizado": "2026-12-28T22:39:41",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -13335,27 +13335,6 @@
      "preventa": false,
      "cardmarket": 252.55,
      "cardmarketPct": -33,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/stellar-crown--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Corona Astral Caja Sobres",
-     "coleccion": "Stellar Crown",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 199.95,
-     "moneda": "EUR",
-     "tienda": "HoloPlaza TCG",
-     "idioma": "es",
-     "url": "https://holoplazatcg.com/producto/corona-astral-caja-sobres/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/557354_in_400x400.jpg",
-     "foto": "fotos/06e3ae2cc3f8ae8c.jpg",
-     "preventa": false,
-     "cardmarket": 252.55,
-     "cardmarketPct": -21,
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/stellar-crown--booster-box",
      "desde": null,
