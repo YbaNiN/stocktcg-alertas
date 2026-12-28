@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:39:41",
+ "actualizado": "2026-12-29T00:00:45",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1215,6 +1215,27 @@
      "desde": "2026-12-16T13:30+01:00",
      "precioAntes": 129.9,
      "bajadaDesde": "2026-12-17T18:30+01:00"
+    },
+    {
+     "titulo": "30th Celebration Elite Trainer Box (ETB)",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 125.0,
+     "moneda": "EUR",
+     "tienda": "Irish Poke Finds",
+     "idioma": "en",
+     "url": "https://irishpokefinds.ie/products/30th-celebration-elite-trainer-box-etb",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 105.29,
+     "cardmarketPct": 19,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb#en",
+     "desde": "2026-12-29T00:01+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
     },
     {
      "titulo": "Pokémon TCG Celebración 30th Aniversario Elite Trainer Box Español – ETB Original Sellada",
