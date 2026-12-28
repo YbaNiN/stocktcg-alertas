@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:42:52",
+ "actualizado": "2026-12-28T20:42:38",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -14118,6 +14118,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "(PREVENTA) Pokémon - Booster Box 36 sobres Puños Fluidos (ESP)",
+     "coleccion": "Flowing Fists / Puños Fluidos",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 199.95,
+     "moneda": "EUR",
+     "tienda": "GranCards",
+     "idioma": "es",
+     "url": "https://grancards.com/products/preventa-pokemon-booster-box-36-sobres-punos-fluidos-esp",
+     "img": "https://cdn.shopify.com/s/files/1/0957/6434/9193/files/prepedido-pokemon-tcg-display-36-sobres-punos-fluidos-feb-27.jpg?v=1798486598&width=400",
+     "foto": "fotos/581b8f6906a6f430.jpg",
+     "preventa": true,
+     "cardmarket": 188.54,
+     "cardmarketPct": 6,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
+     "desde": "2026-12-28T20:45+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Preventa 06022027 Pokemon TCG Punos Fluidos Caja De Sobres Castellano",
      "coleccion": "Flowing Fists / Puños Fluidos",
      "tipo": "booster-box",
@@ -14240,6 +14261,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "(PREVENTA) Pokémon - ETB Caja de Entrenador Élite Puños Fluidos (ESP)",
+     "coleccion": "Flowing Fists / Puños Fluidos",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 69.95,
+     "moneda": "EUR",
+     "tienda": "GranCards",
+     "idioma": "es",
+     "url": "https://grancards.com/products/preventa-pokemon-etb-caja-de-entrenador-elite-punos-fluidos-esp",
+     "img": "https://cdn.shopify.com/s/files/1/0957/6434/9193/files/prepedido-pokemon-tcg-elite-trainer-punos-fluidos.jpg?v=1798486597&width=400",
+     "foto": "fotos/e1d3429c5545c453.jpg",
+     "preventa": true,
+     "cardmarket": 73.75,
+     "cardmarketPct": -5,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
+     "desde": "2026-12-28T20:45+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },

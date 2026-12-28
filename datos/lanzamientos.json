@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T14:47:49",
+ "actualizado": "2026-12-28T20:42:38",
  "lanzamientos": [
   {
    "slug": "mega-x-mega-parade-jp",
@@ -422,6 +422,23 @@
    "fecha": null
   },
   {
+   "titulo": "(PREVENTA) Pokémon - Blíster 3 sobres Puños Fluidos (ESP)",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "blister",
+   "tipoNombre": "Blister",
+   "precio": 19.95,
+   "moneda": "EUR",
+   "tienda": "GranCards",
+   "idioma": "es",
+   "url": "https://grancards.com/products/preventa-pokemon-blister-3-sobres-punos-fluidos-esp",
+   "img": "https://cdn.shopify.com/s/files/1/0957/6434/9193/files/prepedido-pokemon-tcg-pack-3-blister-punos-fluidos-feb-27.jpg?v=1798486599&width=400",
+   "foto": "fotos/7dd7eb5aeaf1c98d.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--blister",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
    "titulo": "Preventa 06022027 Pokemon TCG Punos Fluidos Blister 3 Sobres Castellano",
    "coleccion": "Flowing Fists / Puños Fluidos",
    "tipo": "blister",
@@ -490,6 +507,23 @@
    "fecha": null
   },
   {
+   "titulo": "(PREVENTA) Pokémon - Booster Box 36 sobres Puños Fluidos (ESP)",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 199.95,
+   "moneda": "EUR",
+   "tienda": "GranCards",
+   "idioma": "es",
+   "url": "https://grancards.com/products/preventa-pokemon-booster-box-36-sobres-punos-fluidos-esp",
+   "img": "https://cdn.shopify.com/s/files/1/0957/6434/9193/files/prepedido-pokemon-tcg-display-36-sobres-punos-fluidos-feb-27.jpg?v=1798486598&width=400",
+   "foto": "fotos/581b8f6906a6f430.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
    "titulo": "Preventa 06022027 Pokemon TCG Punos Fluidos Caja De Sobres Castellano",
    "coleccion": "Flowing Fists / Puños Fluidos",
    "tipo": "booster-box",
@@ -552,6 +586,23 @@
    "url": "https://distritozero.es/pokemon/95102-preventa-06022027-pokemon-tcg-punos-fluidos-booster-bundle-castellano-196214163782.html",
    "img": "https://distritozero.es/130108-thickbox_default/preventa-06022027-pokemon-tcg-punos-fluidos-booster-bundle-castellano.jpg",
    "foto": "fotos/2755a14dc6b66e4d.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-bundle",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "(PREVENTA) Pokémon - Booster Bundle Puños Fluidos (ESP)",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 36.95,
+   "moneda": "EUR",
+   "tienda": "GranCards",
+   "idioma": "es",
+   "url": "https://grancards.com/products/preventa-pokemon-booster-bundle-punos-fluidos-esp",
+   "img": "https://cdn.shopify.com/s/files/1/0957/6434/9193/files/prepedido-pokemon-tcg-booster-bundle-punos-fluidos-feb27.jpg?v=1798486597&width=400",
+   "foto": "fotos/a32f70fec6c3ed32.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-bundle",
    "lanzamiento": null,
@@ -671,6 +722,23 @@
    "url": "https://www.padis-store.com/45184-reserva-pokemon-megaevolucion-7-punos-fluidos-me07-caja-de-entrenador-de-elite-espanol.html",
    "img": "https://www.padis-store.com/66431-thickbox_default/reserva-pokemon-megaevolucion-7-punos-fluidos-me07-caja-de-entrenador-de-elite-espanol.jpg",
    "foto": "fotos/ecb8d438e9d7c4b1.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "(PREVENTA) Pokémon - ETB Caja de Entrenador Élite Puños Fluidos (ESP)",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 69.95,
+   "moneda": "EUR",
+   "tienda": "GranCards",
+   "idioma": "es",
+   "url": "https://grancards.com/products/preventa-pokemon-etb-caja-de-entrenador-elite-punos-fluidos-esp",
+   "img": "https://cdn.shopify.com/s/files/1/0957/6434/9193/files/prepedido-pokemon-tcg-elite-trainer-punos-fluidos.jpg?v=1798486597&width=400",
+   "foto": "fotos/e1d3429c5545c453.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
    "lanzamiento": null,
