@@ -525,7 +525,7 @@ def enviar_resumen(grupos, motivo, solo=None):
     if solo is not None and not elegidas:
         print(f"Sin resumen ({motivo}): no hay avisos nuevos.")
         return
-    if len(elegidas) > MAX_RESUMENES:
+    if len(elegidas) > MAX_RESUMENES or (len(elegidas) > 1 and not any(elegidas.values())):
         con = sorted(((n, l) for n, l in elegidas.items() if l), key=lambda x: -len(x[1]))
         lineas = [f"• {n}: {len(l)} desde {formatear_precio(min(l, key=lambda i: i['price']))}" for n, l in con[:MAX_LINEAS_RESUMEN]]
         if len(con) > MAX_LINEAS_RESUMEN:
