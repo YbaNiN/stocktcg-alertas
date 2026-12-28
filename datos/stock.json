@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:53:05",
+ "actualizado": "2026-12-28T22:00:25",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -5327,27 +5327,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Display (36 sobres) - Oscuridad Absoluta [ESP]",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 169.95,
-     "moneda": "EUR",
-     "tienda": "AllInTCG",
-     "idioma": "es",
-     "url": "https://allintcg.com/products/display-36-sobres-oscuridad-absoluta-esp-1",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
-     "foto": "fotos/2d95d5c132a0c8f0.jpg",
-     "preventa": false,
-     "cardmarket": 167.86,
-     "cardmarketPct": 1,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
-     "desde": "2026-11-03T11:31+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Booster Box Oscuridad Absoluta · 36 sobres Español · Pokemon",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "booster-box",
@@ -5470,6 +5449,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
      "desde": "2026-10-18T18:35+02:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Display (36 sobres) - Oscuridad Absoluta [ESP]",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 179.95,
+     "moneda": "EUR",
+     "tienda": "AllInTCG",
+     "idioma": "es",
+     "url": "https://allintcg.com/products/display-36-sobres-oscuridad-absoluta-esp-1",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
+     "foto": "fotos/2d95d5c132a0c8f0.jpg",
+     "preventa": false,
+     "cardmarket": 167.86,
+     "cardmarketPct": 7,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
+     "desde": "2026-11-03T11:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
