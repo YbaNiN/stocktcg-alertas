@@ -1,8 +1,36 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-28T15:05:48+01:00"
+  "Toy Planet": "2026-12-28T15:16:20+01:00"
  },
  "productos": [
+  {
+   "cadena": "Toy Planet",
+   "ref": "TPBAN010447",
+   "filtro": "30 Aniversario",
+   "titulo": "Pokémon TCG 30º Aniversario Caja de Entrenador Élite",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 119.99,
+   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-caja-de-entrenador-elite-6-anos",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010447_1.png?v=1788743555",
+   "online": false,
+   "tiendas": [
+    {
+     "id": "226",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "Avda. de Oporto, 71",
+     "cp": "28019",
+     "uds": 4
+    },
+    {
+     "id": "210",
+     "nombre": "Toy Planet Madrid",
+     "direccion": "C/La Laguna, 10 Local 4",
+     "cp": "28047",
+     "uds": 3
+    }
+   ]
+  },
   {
    "cadena": "Toy Planet",
    "ref": "TPBAN010438",
@@ -196,34 +224,6 @@
      "direccion": "C.C. Xanadú, Local 419 - Planta Baja. Calle Puerto de Navacerrada, km 23,5",
      "cp": "28939",
      "uds": 2
-    }
-   ]
-  },
-  {
-   "cadena": "Toy Planet",
-   "ref": "TPBAN010447",
-   "filtro": "30 Aniversario",
-   "titulo": "Pokémon TCG 30º Aniversario Caja de Entrenador Élite",
-   "tipo": "etb",
-   "tipoNombre": "ETB",
-   "precio": 119.99,
-   "url": "https://www.toyplanet.com/products/pokemon-tcg-30%C2%BA-aniversario-caja-de-entrenador-elite-6-anos",
-   "img": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPBAN010447_1.png?v=1788743555",
-   "online": false,
-   "tiendas": [
-    {
-     "id": "226",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "Avda. de Oporto, 71",
-     "cp": "28019",
-     "uds": 4
-    },
-    {
-     "id": "210",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C/La Laguna, 10 Local 4",
-     "cp": "28047",
-     "uds": 3
     }
    ]
   }
