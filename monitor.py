@@ -1527,8 +1527,13 @@ def tiendas_de_madrid(anterior, estado, alertas, general, misma_config):
     """Todo lo de tiendas físicas. Nada de lo que falle aquí puede tirar el resto del monitor."""
     vigilar_tiendas_fisicas(anterior, estado, alertas, general, misma_config)
     try:
-        activos = {a.get("nombre", "sin nombre") for a in alertas}
-        escribir_fisicas(estado.get("fisicas"), [p for p in vigilar_pc(anterior, estado, general) if p["filtro"] in activos])
+        # Lo guardado de lecturas anteriores puede ser de un aviso que ya no existe o que ya no quiere ese tipo
+        tipos = {a.get("nombre", "sin nombre"): a.get("formatos") for a in alertas}
+        interesa = lambda p: p["filtro"] in tipos and (not tipos[p["filtro"]] or p["tipo"] in tipos[p["filtro"]])
+        fisicas = estado.get("fisicas")
+        if fisicas:
+            fisicas = estado["fisicas"] = {**fisicas, "productos": {k: p for k, p in fisicas["productos"].items() if interesa(p)}}
+        escribir_fisicas(fisicas, [p for p in vigilar_pc(anterior, estado, general) if interesa(p)])
     except Exception as e:
         print(f"  (tiendas físicas: {type(e).__name__}: {e})")
 
