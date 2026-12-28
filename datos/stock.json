@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T17:25:13",
+ "actualizado": "2026-12-28T17:31:01",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -3758,27 +3758,6 @@
      "cardmarketPct": 43,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/chaos-rising--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ELITE TRAINER BOX CHAOS RISING ENG",
-     "coleccion": "Chaos Rising / Caos Creciente",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 89.95,
-     "moneda": "EUR",
-     "tienda": "Distrito Zero",
-     "idioma": "es",
-     "url": "https://distritozero.es/producto-sellado/83182-elite-trainer-box-chaos-rising-eng-196214139954.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
-     "foto": "fotos/e6d5c1e6ca551409.jpg",
-     "preventa": false,
-     "cardmarket": 62.9,
-     "cardmarketPct": 43,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
