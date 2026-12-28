@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T16:54:53",
+ "actualizado": "2026-12-28T17:03:48",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -594,27 +594,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
      "desde": "2026-12-24T11:06+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Super Premium Collection Prismatic Evolutions y Evoluciones Prismáticas — Español",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 179.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/super-premium-collection-prismatic-evolutions-y-evoluciones-prismaticas?variant=51872557465938",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": 229.52,
-     "cardmarketPct": -22,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": "2026-12-27T15:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
