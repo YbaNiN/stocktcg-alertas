@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T14:02:22",
+ "actualizado": "2026-12-28T14:29:21",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -869,27 +869,6 @@
      "desde": null,
      "precioAntes": 329.95,
      "bajadaDesde": "2026-11-20T16:10+01:00"
-    },
-    {
-     "titulo": "Evoluciones Prismáticas Colección Prémium con Figura Español",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "premium-collection",
-     "tipoNombre": "Premium Collection",
-     "precio": 169.9,
-     "moneda": "EUR",
-     "tienda": "BimbaCards",
-     "idioma": "es",
-     "url": "https://bimbacards.com/pokemon/coleccion-premium-con-figura-evoluciones-prismaticas-pokemon-tcg/",
-     "img": "https://bimbacards.com/wp-content/uploads/2026/01/image-psd-booster-packs.webp",
-     "foto": "fotos/7758f0e3f42711e2.jpg",
-     "preventa": false,
-     "cardmarket": 241.89,
-     "cardmarketPct": -30,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--premium-collection",
-     "desde": "2026-11-17T10:50+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "Poster Collection Pokémon Prismatic Evolutions y Evoluciones Prismáticas — Español",
