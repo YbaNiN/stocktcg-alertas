@@ -76,6 +76,7 @@ URL_FAVORITOS = f"https://raw.githubusercontent.com/{DUENO}/stocktcg-favoritos/m
 URL_FILTROS_APP = f"https://raw.githubusercontent.com/{DUENO}/stocktcg-favoritos/main/filtros.json"
 
 MAX_AVISOS_SUELTOS = 8   # si hay más avisos a la vez, el resto va en un resumen
+MAX_RESUMENES = 4        # con más colecciones, el resumen va en una sola notificación
 MAX_LINEAS_RESUMEN = 30  # líneas por notificación de resumen
 DATOS_VIEJOS = timedelta(minutes=30)  # si StockTCG no actualiza en este tiempo, se considera un fallo
 AVISAR_FALLO_TRAS = 2    # fallos seguidos antes de avisar (evita avisos por un corte puntual)
@@ -237,7 +238,10 @@ def coincide(item, alerta, general):
     texto = " " + normalizar(f"{item.get('title')} {item.get('setName')} {item.get('fmtName')} {item.get('fmt')}") + " "
 
     def tiene(frase):
-        # cada palabra de la frase debe aparecer como inicio de palabra ("tin" vale para "tins")
+        # entre comillas: la frase tal cual ("pokemon go" no debe valer para "Pokémon ... Golpe Fusión")
+        if frase.strip().startswith('"') and frase.strip().endswith('"'):
+            return f" {normalizar(frase)} " in texto
+        # si no, cada palabra de la frase debe aparecer como inicio de palabra ("tin" vale para "tins")
         return all(f" {p}" in texto for p in normalizar(frase).split())
 
     if alerta.get("palabras") and not any(tiene(f) for f in alerta["palabras"]):
@@ -318,7 +322,7 @@ def unificar_fichas(coinciden):
     principal = {n: Counter(i.get("setName") for i in l).most_common(1)[0][0] for n, l in por_filtro.items()}
     paginas = {}  # (filtro, tipo) -> Counter de páginas
     for i, a in coinciden:
-        if i.get("fmt") in UN_SOLO_MODELO and i.get("ppage"):
+        if i.get("fmt") in UN_SOLO_MODELO and i.get("ppage") and a.get("palabras"):  # sin palabras: productos distintos
             paginas.setdefault((a.get("nombre"), i["fmt"]), Counter())[(i["ppage"], i.get("setName"))] += 1
     base = {k: max(c.items(), key=lambda pc: (pc[0][1] == principal[k[0]], pc[1]))[0] for k, c in paginas.items()}
     unificados = []
@@ -484,8 +488,32 @@ def linea_corta(item):
     return f"• {item.get('fmtName')}{extra} · {formatear_precio(item)} · {item.get('store')}"
 
 
-def enviar_resumen(grupos, motivo):
-    for nombre, items in grupos.items():
+def colecciones_cambiadas(antes, ahora):
+    """Nombres de los avisos activos que son nuevos o se han modificado."""
+    viejas = {a.get("nombre"): a for a in antes or []}
+    return [a.get("nombre", "sin nombre") for a in ahora if viejas.get(a.get("nombre")) != a]
+
+
+def enviar_resumen(grupos, motivo, solo=None):
+    """Lo que hay en stock ahora mismo. Con pocas colecciones, una notificación con detalle por cada una;
+    con muchas, una sola con el recuento."""
+    elegidas = {n: l for n, l in grupos.items() if solo is None or n in solo}
+    if solo is not None and not elegidas:
+        print(f"Sin resumen ({motivo}): no hay avisos nuevos.")
+        return
+    if len(elegidas) > MAX_RESUMENES:
+        con = sorted(((n, l) for n, l in elegidas.items() if l), key=lambda x: -len(x[1]))
+        lineas = [f"• {n}: {len(l)} desde {formatear_precio(min(l, key=lambda i: i['price']))}" for n, l in con[:MAX_LINEAS_RESUMEN]]
+        if len(con) > MAX_LINEAS_RESUMEN:
+            lineas.append(f"… y {len(con) - MAX_LINEAS_RESUMEN} colecciones más con stock")
+        if len(con) < len(elegidas):
+            lineas.append(f"Sin nada ahora: {len(elegidas) - len(con)}")
+        enviar_ntfy({"title": f"📦 {len(elegidas)} colecciones{' nuevas o cambiadas' if solo is not None else ''}: {len(con)} con stock",
+                     "message": "\n".join(lineas), "click": URL_LISTA, "tags": ["package"],
+                     "actions": [{"action": "view", "label": "Abrir la app", "url": URL_LISTA}]})
+        print(f"Resumen enviado ({motivo}): {len(elegidas)} colecciones en una notificación.")
+        return
+    for nombre, items in elegidas.items():
         lineas = [linea_corta(i) for i in items[:MAX_LINEAS_RESUMEN]]
         if len(items) > MAX_LINEAS_RESUMEN:
             lineas.append(f"… y {len(items) - MAX_LINEAS_RESUMEN} más (toca para verlos todos)")
@@ -1045,7 +1073,7 @@ def leer_pagina_es(url):
     return datos.decode("utf-8", "replace")
 
 
-def ofertas_es(anterior, alertas, ahora):
+def ofertas_es(anterior, alertas, ahora, huella=None):
     """(ofertas nuevas o None si no toca o no se ha podido leer, estado de la fuente para la próxima vez)."""
     es = dict((anterior or {}).get("es") or {})
     if anterior and not es and "es_items" in anterior:
@@ -1055,7 +1083,7 @@ def ofertas_es(anterior, alertas, ahora):
     espera = ES_REINTENTO
     try:
         ofertas = leer_stocktcg_es(alertas)
-        es["ts"], espera = ahora.isoformat(), ES_CADA
+        es["ts"], es["filtros"], espera = ahora.isoformat(), huella, ES_CADA
     except urllib.error.HTTPError as e:
         ofertas = None
         if e.code in (401, 403, 429):
@@ -1243,8 +1271,9 @@ def comprobar(solo_resumen, anterior):
     silenciar = set((anterior or {}).get("respaldo_leidos") or []) if not respaldo and en_respaldo_antes else set()
 
     momento = datetime.now(MADRID)
-    leidas_es, es = ofertas_es(anterior, alertas, momento)
-    tenia_es = es_vigente((anterior or {}).get("es") or {}, momento)
+    leidas_es, es = ofertas_es(anterior, alertas, momento, huella_filtros(general, todas_alertas))
+    es_antes = (anterior or {}).get("es") or {}
+    tenia_es = es_vigente(es_antes, momento) and (leidas_es is None or es_antes.get("filtros") == es["filtros"])
     previas_es = (anterior or {}).get("es_items") or []
     items, es_items, tocados_es = mezclar_stocktcg_es(list(datos["items"]), leidas_es, alertas, general, respaldo,
                                                       {"es_items": previas_es if es_vigente(es, momento) else []})
@@ -1259,7 +1288,7 @@ def comprobar(solo_resumen, anterior):
         if not en_respaldo_antes:
             sin_bajadas = respaldo["tocados"]
     if anterior is not None and not tenia_es:
-        silenciar = silenciar | {clave(o) for o in es_items}  # primera lectura, o la primera tras un parón: no son reposiciones
+        silenciar = silenciar | {clave(o) for o in es_items}  # primera lectura, o la primera tras un parón o un cambio de filtros
     items = [corregir_tipo(i) for i in items]
     obsoletas = set(datos.get("stale_stores", []))
     print(f"Catálogo de {datos.get('ts')}: {len(items)} productos ({len(obsoletas)} tiendas sin actualizar)")
@@ -1377,7 +1406,10 @@ def comprobar(solo_resumen, anterior):
 
     if not misma_config:
         # Primera vez o filtros cambiados: resumen de lo que ya hay (y no se avisa como reposición)
-        enviar_resumen(grupos, "primera ejecución" if anterior is None else "filtros cambiados")
+        if anterior is None:
+            enviar_resumen(grupos, "primera ejecución")
+        else:
+            enviar_resumen(grupos, "filtros cambiados", colecciones_cambiadas(anterior.get("alertas_app"), alertas))
         tiendas_de_madrid(anterior, nuevo_estado, alertas, general, misma_config)
         return nuevo_estado
 
