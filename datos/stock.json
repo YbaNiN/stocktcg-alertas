@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T11:08:25",
+ "actualizado": "2026-12-28T11:35:19",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -4604,27 +4604,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokemon TCG: Perfect Order – Booster Box [ESPAÑOL]",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 163.9,
-     "moneda": "EUR",
-     "tienda": "Manavortex",
-     "idioma": "es",
-     "url": "https://manavortex.es/product/pokemon-tcg-perfect-order-booster-box-espanol/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672394_in_400x400.jpg",
-     "foto": "fotos/a28fe6709aa672ea.jpg",
-     "preventa": false,
-     "cardmarket": 173.09,
-     "cardmarketPct": -5,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
-     "desde": "2026-12-15T10:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
