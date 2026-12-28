@@ -257,10 +257,15 @@ def coincide(item, alerta, general):
     if alerta.get("formatos") and item.get("fmt") not in alerta["formatos"]:
         return False
 
-    idiomas = alerta.get("idiomas", general.get("idiomas", []))
+    # Idiomas del filtro o, si no pone ninguno, los generales; un tipo puede admitir otros además (idiomas_extra)
+    idiomas = set(alerta.get("idiomas", general.get("idiomas", [])))
     if idiomas:
         del_item = set((item.get("langs") or "").split(","))
-        if not del_item & set(idiomas):
+        extra = set() if "idiomas" in alerta else set((general.get("idiomas_extra") or {}).get(item.get("fmt"), []))
+        if not del_item & (idiomas | extra):
+            return False
+        # lo de otros idiomas, solo en euros: la app compara precios y muchas de esas tiendas son de fuera
+        if not del_item & idiomas and (item.get("currency") or "EUR") != "EUR":
             return False
 
     if alerta.get("tiendas"):
@@ -345,9 +350,28 @@ def corregir_tipo(item):
 VERSIONES_UPC_30 = {"dia": "Día (Espeon)", "espeon": "Día (Espeon)", "noche": "Noche (Umbreon)", "umbreon": "Noche (Umbreon)"}
 
 
+NOMBRES_IDIOMA = {"en": "inglés", "fr": "francés", "it": "italiano", "de": "alemán", "pt": "portugués", "ja": "japonés"}
+
+
+def separar_etb(item):
+    """Ficha propia para las ETB que no están en español y para las de Pokémon Center (son otra caja, con 11 sobres)."""
+    langs = [l for l in (item.get("langs") or "es").split(",") if l]
+    idioma = None if "es" in langs else langs[0]
+    centro = "pokemon center" in normalizar(item.get("title"))
+    if not idioma and not centro:
+        return item
+    nombre = "ETB" + (" Pokémon Center" if centro else "") + (f" ({NOMBRES_IDIOMA.get(idioma, idioma)})" if idioma else "")
+    pagina = item.get("ppage")
+    ancla = "-".join(x for x in ("pc" if centro else "", idioma or "") if x)
+    return {**item, "fmtName": nombre, "ppage": f"{pagina.split('#')[0]}#{ancla}" if pagina else pagina}
+
+
 def separar_version(item):
-    """Da ficha propia a cada versión de la UPC del 30 Aniversario. Si el título nombra las dos
-    ("Espeon y Umbreon — Umbreon"), manda la última: es la variante de la tienda."""
+    """Da ficha propia a las variantes que StockTCG mezcla en la misma página: las ETB en otro idioma o de Pokémon
+    Center, y cada versión de la UPC del 30 Aniversario. Si el título nombra las dos ("Espeon y Umbreon — Umbreon"),
+    manda la última: es la variante de la tienda."""
+    if item.get("fmt") == "etb":
+        return separar_etb(item)
     if item.get("fmt") != "ultra-premium-collection" or "30 aniversario" not in normalizar(item.get("setName")):
         return item
     palabras = [p for p in normalizar(item.get("title")).split() if p in VERSIONES_UPC_30]

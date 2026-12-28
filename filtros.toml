@@ -44,6 +44,8 @@
 [general]
 # Idiomas por defecto para todos los filtros. Vacío [] = cualquier idioma.
 idiomas = ["es"]
+# Además, para estos tipos también valen estos idiomas (en todos los filtros que no elijan idioma)
+idiomas_extra = { etb = ["en"] }
 # Avisar también de preventas (cada filtro puede cambiarlo).
 preventas = true
 # Tiendas que nunca quieres que te avisen.

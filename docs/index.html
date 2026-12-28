@@ -791,6 +791,9 @@ function sobresDe(o) {
   if (m && +m[1] > 0) return { n: +m[1], estimado: false };
   const latas = t.match(/(?<!\d)(\d{1,2})\s*mini\s*(?:latas?|tins?)/);
   if (latas && o.tipo === "mini-tin-display") return { n: +latas[1] * 2, estimado: true };
+  const caja = o.tipo === "booster-box" && t.match(/\b(?:caja|display|box)\s*(?:de\s*)?(18|36)\b/);  // "Tormenta Celestial Caja 18"
+  if (caja) return { n: +caja[1], estimado: false };
+  if (o.tipo === "etb" && t.includes("pokemon center")) return { n: 11, estimado: true };
   return SOBRES_TIPO[o.tipo] ? { n: SOBRES_TIPO[o.tipo], estimado: true } : null;
 }
 function porSobre(o) {
@@ -860,6 +863,7 @@ function construirGrupos(datos) {
     g.img = fotoDe(g.ofertas.find((o) => o.foto) || g.ofertas.find((o) => o.img));
     g.variosModelos = VARIOS_MODELOS.has(g.tipo) && g.ofertas.length > 1;
     g.nombre = (g.variosModelos && NOMBRE_TIPO_VARIOS[g.tipo]) || NOMBRE_TIPO[g.tipo] || g.tipoNombre;
+    if (g.tipo === "etb" && /^ETB ./.test(g.tipoNombre)) g.nombre += g.tipoNombre.slice(3);  // "(inglés)", "Pokémon Center"
     g.tiendas = new Set(g.ofertas.map((o) => o.tienda)).size;
     g.cardmarket = (g.ofertas.find((o) => o.cardmarket) || {}).cardmarket;
     g.nuevo = g.ofertas.some((o) => horas(o.desde) < NUEVO_H);
@@ -2057,7 +2061,7 @@ function resumenFiltro(a) {
 function seccionFiltros(conectado) {
   const lista = estado.filtros?.alertas;
   if (!lista) return `<p class="resumen" style="margin:0">Cargando tus filtros…</p>`;
-  return `<p class="resumen" style="margin:0">Qué productos te avisan al móvil. Los cambios se aplican en la siguiente comprobación (unos 5 minutos) y te llegará un resumen.</p>
+  return `<p class="resumen" style="margin:0">Qué productos te avisan al móvil, en español. Las ETB, también en inglés. Los cambios se aplican en la siguiente comprobación (unos 5 minutos) y te llegará un resumen.</p>
     <ul class="lista-simple lista-filtros">${lista.map((a, i) => `<li data-filtro="${i}">
       <span class="t${a.activa === false ? " off" : ""}">${esc(a.nombre)}</span>
       <span class="d">${a.activa === false ? "apagado" : ""}</span>

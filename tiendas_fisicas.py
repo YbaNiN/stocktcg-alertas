@@ -73,6 +73,8 @@ def como_item(cadena, ref, titulo, url, precio, img, online):
         coleccion = "Destined Rivals / Rivales Predestinados"
     idioma = "en" if palabras & {"en", "ingles", "english"} and "en espanol" not in t else \
              "ja" if palabras & {"japones", "japonesa"} else "es"
+    if fmt == "etb" and idioma == "en":
+        fmt_nombre = "ETB (inglés)"
     return {"title": titulo, "setName": coleccion, "fmt": fmt, "fmtName": fmt_nombre, "langs": idioma, "store": cadena,
             "url": url, "price": precio, "currency": "EUR", "available": True, "preorder": False, "img": img,
             "ref": ref, "online": online}
