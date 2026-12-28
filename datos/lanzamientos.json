@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T09:25:34",
+ "actualizado": "2026-12-28T14:47:49",
  "lanzamientos": [
   {
    "slug": "mega-x-mega-parade-jp",
@@ -456,6 +456,23 @@
    "fecha": null
   },
   {
+   "titulo": "RESERVA Pokémon - Megaevolución 7 Puños Fluidos ME07: Caja de Sobres (36 sobres) Español",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 186.81,
+   "moneda": "EUR",
+   "tienda": "Padis Store",
+   "idioma": "es",
+   "url": "https://www.padis-store.com/45183-reserva-pokemon-megaevolucion-7-punos-fluidos-me07-caja-de-sobres-36-sobres-espanol.html",
+   "img": "https://www.padis-store.com/66427-thickbox_default/reserva-pokemon-megaevolucion-7-punos-fluidos-me07-caja-de-sobres-36-sobres-espanol.jpg",
+   "foto": "fotos/8b9d1dd345f1e310.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
    "titulo": "Puños Fluidos Caja 36",
    "coleccion": "Flowing Fists / Puños Fluidos",
    "tipo": "booster-box",
@@ -503,6 +520,23 @@
    "foto": "fotos/cec57937720ba33a.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "RESERVA Pokémon - Megaevolución 7 Puños Fluidos ME07: Bundle (6 sobres) Español",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 34.41,
+   "moneda": "EUR",
+   "tienda": "Padis Store",
+   "idioma": "es",
+   "url": "https://www.padis-store.com/45185-reserva-pokemon-megaevolucion-7-punos-fluidos-me07-bundle-6-sobres-espanol.html",
+   "img": "https://www.padis-store.com/66439-thickbox_default/reserva-pokemon-megaevolucion-7-punos-fluidos-me07-bundle-6-sobres-espanol.jpg",
+   "foto": "fotos/1fa9888c788e2ac7.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-bundle",
    "lanzamiento": null,
    "fecha": null
   },
@@ -620,6 +654,23 @@
    "url": "https://flashstore.es/producto/punos-fluidos-etb/",
    "img": "https://flashstore.es/wp-content/uploads/2026/11/flowingetb.jpg",
    "foto": "fotos/e3b00228f81b145c.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Reserva Pokemon Megaevolucion 7 Punos Fluidos Me07 Caja De Entrenador De Elite Espanol",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 68.83,
+   "moneda": "EUR",
+   "tienda": "Padis Store",
+   "idioma": "es",
+   "url": "https://www.padis-store.com/45184-reserva-pokemon-megaevolucion-7-punos-fluidos-me07-caja-de-entrenador-de-elite-espanol.html",
+   "img": "https://www.padis-store.com/66431-thickbox_default/reserva-pokemon-megaevolucion-7-punos-fluidos-me07-caja-de-entrenador-de-elite-espanol.jpg",
+   "foto": "fotos/ecb8d438e9d7c4b1.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
    "lanzamiento": null,
