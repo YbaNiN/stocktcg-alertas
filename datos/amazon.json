@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:31+01:00",
+ "actualizado": "2026-12-28T14:31+01:00",
  "campanas": [
   {
    "titulo": "Pokémon: Caja de Entrenador Élite de Megaevolución-Dominio Delta (1 Carta de pro",
@@ -142,7 +142,7 @@
    "img": "https://m.media-amazon.com/images/I/415Sz56wRIL._SL500_.jpg",
    "foto": "fotos/376288bfd5cc3f68.jpg",
    "stocktcg": "https://stocktcg.net/p/30th-anniversary--booster-bundle",
-   "filtro": "30 Aniversario"
+   "filtro": null
   },
   {
    "titulo": "Pokémon: Minilata Celebración 30.º Aniversario: Mew de JCC Pokémon (1 Pegatina,",
@@ -480,7 +480,7 @@
    "img": "https://m.media-amazon.com/images/I/51jQUen1XlL._SL500_.jpg",
    "foto": "fotos/2e720bec7af0c8c1.jpg",
    "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-bundle",
-   "filtro": "Héroes Ascendentes"
+   "filtro": null
   },
   {
    "titulo": "Minilata Megaevolución-Héroes Ascendentes: Riolu y Darumaka",
@@ -493,7 +493,7 @@
    "img": "https://m.media-amazon.com/images/I/41Vjl05zcDL._SL500_.jpg",
    "foto": "fotos/74162dfcffee4933.jpg",
    "stocktcg": "https://stocktcg.net/p/ascended-heroes--mini-tin",
-   "filtro": "Héroes Ascendentes"
+   "filtro": null
   },
   {
    "titulo": "Pokémon: Minilata Megaevolución-Héroes Ascendentes: Togepi y Totodile (1 Pegatin",
@@ -506,7 +506,7 @@
    "img": "https://m.media-amazon.com/images/I/41JuW7zodhL._SL500_.jpg",
    "foto": "fotos/9bcfc7a12a248b7c.jpg",
    "stocktcg": "https://stocktcg.net/p/ascended-heroes--mini-tin",
-   "filtro": "Héroes Ascendentes"
+   "filtro": null
   },
   {
    "titulo": "Expositor de 18 Sobres de Mejora Megaevolución: Fuegos Fantasmales",
@@ -519,7 +519,7 @@
    "img": "https://m.media-amazon.com/images/I/41sp17R16EL._SL500_.jpg",
    "foto": "fotos/55e4f92de983209c.jpg",
    "stocktcg": "https://stocktcg.net/p/phantasmal-flames--booster-box",
-   "filtro": "Fuegos Fantasmales"
+   "filtro": null
   },
   {
    "titulo": "Lote de 6 Sobres de Mejora Megaevolución: Fuegos Fantasmales",
@@ -532,7 +532,7 @@
    "img": "https://m.media-amazon.com/images/I/51cS1Cq0MgL._SL500_.jpg",
    "foto": "fotos/eb807b050b1751cd.jpg",
    "stocktcg": "https://stocktcg.net/p/phantasmal-flames--booster-bundle",
-   "filtro": "Fuegos Fantasmales"
+   "filtro": null
   },
   {
    "titulo": "Blister de 3 Sobres Megaevolución: Fuegos Fantasmales (Weavile)",
@@ -545,7 +545,7 @@
    "img": "https://m.media-amazon.com/images/I/51Qw3Rt2S5L._SL500_.jpg",
    "foto": "fotos/e90bf98166ac2b83.jpg",
    "stocktcg": "https://stocktcg.net/p/phantasmal-flames--blister",
-   "filtro": "Fuegos Fantasmales"
+   "filtro": null
   },
   {
    "titulo": "Lata Megaluz Lunar: Mega-Clefable ex",
