@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:39:44",
+ "actualizado": "2026-12-29T20:55:27",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -14366,6 +14366,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon TCG Flowing Fists ETB Inglés | Area151",
+     "coleccion": "Flowing Fists / Puños Fluidos",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 90.0,
+     "moneda": "EUR",
+     "tienda": "Area 151",
+     "idioma": "en",
+     "url": "https://area151.es/products/he",
+     "img": "https://cdn.shopify.com/s/files/1/1005/2940/6295/files/IMG_6400.jpg?v=1798573679&width=400",
+     "foto": "fotos/aa0aea45df07e612.jpg",
+     "preventa": false,
+     "cardmarket": 72.67,
+     "cardmarketPct": 24,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/flowing-fists--etb#en",
+     "desde": "2026-12-29T20:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
