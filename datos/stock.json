@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:08:01",
+ "actualizado": "2026-12-29T12:22:22",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -9012,6 +9012,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "ETB DESTINED RIVALS – INGLÉS",
+     "coleccion": "Destined Rivals",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 139.9,
+     "moneda": "EUR",
+     "tienda": "Top Rocket Shop",
+     "idioma": "en",
+     "url": "https://toprocketshop.com/products/etb-destined-rivals-ingles-reserva",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/624676_in_400x400.jpg",
+     "foto": "fotos/930ea7e3a90b7459.jpg",
+     "preventa": false,
+     "cardmarket": 108.46,
+     "cardmarketPct": 29,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/destined-rivals--etb#en",
+     "desde": null,
+     "precioAntes": 149.9,
+     "bajadaDesde": "2026-12-29T12:22+01:00"
+    },
+    {
      "titulo": "Scarlet & Violet-Destined Rivals Elite Trainer Box — Inglés",
      "coleccion": "Destined Rivals",
      "tipo": "etb",
@@ -9068,27 +9089,6 @@
      "preventa": false,
      "cardmarket": null,
      "cardmarketPct": null,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/destined-rivals--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB DESTINED RIVALS – INGLÉS",
-     "coleccion": "Destined Rivals",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 149.9,
-     "moneda": "EUR",
-     "tienda": "Top Rocket Shop",
-     "idioma": "en",
-     "url": "https://toprocketshop.com/products/etb-destined-rivals-ingles-reserva",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/624676_in_400x400.jpg",
-     "foto": "fotos/930ea7e3a90b7459.jpg",
-     "preventa": false,
-     "cardmarket": 108.46,
-     "cardmarketPct": 38,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/destined-rivals--etb#en",
      "desde": null,
