@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T18:23:30",
+ "actualizado": "2026-12-29T18:55:02",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6289,6 +6289,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon TCG: Pitch Black Elite Trainer Box — Spanish",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.9,
+     "moneda": "EUR",
+     "tienda": "Universe TCG",
+     "idioma": "es",
+     "url": "https://universetcg.com/products/pokemon-tcg-mega-evolution-oscuridad-absoluta-elite-trainer-box-spanish?variant=55616506757461",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+     "foto": "fotos/0a158a6c5402619f.jpg",
+     "preventa": false,
+     "cardmarket": 67.28,
+     "cardmarketPct": -4,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
+     "desde": "2026-12-29T18:55+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
