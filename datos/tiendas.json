@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-29T20:05:51+01:00"
+  "Toy Planet": "2026-12-29T20:16:00+01:00"
  },
  "productos": [
   {
@@ -69,7 +69,7 @@
      "nombre": "Toy Planet Madrid",
      "direccion": "C.C. ISLA AZUL C/Calderilla nº 1 (L027)",
      "cp": "28054",
-     "uds": 8
+     "uds": 7
     },
     {
      "id": "324",
@@ -161,13 +161,6 @@
      "direccion": "C.C. el Reston",
      "cp": "28340",
      "uds": 3
-    },
-    {
-     "id": "324",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. SAMBIL OUTLET (C/Mondragón s/n )",
-     "cp": "28917",
-     "uds": 1
     },
     {
      "id": "356",
