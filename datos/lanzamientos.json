@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T20:42:38",
+ "actualizado": "2026-12-29T11:24:12",
  "lanzamientos": [
   {
    "slug": "mega-x-mega-parade-jp",
@@ -405,6 +405,23 @@
    "fecha": null
   },
   {
+   "titulo": "Puños Fluidos Blister 3",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "blister",
+   "tipoNombre": "Blister",
+   "precio": 18.5,
+   "moneda": "EUR",
+   "tienda": "Epic Hit Store",
+   "idioma": "es",
+   "url": "https://epichitstore.es/producto/punos-fluidos-blister-3/",
+   "img": "https://epichitstore.es/wp-content/uploads/2026/12/Blister.jpg",
+   "foto": null,
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--blister",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
    "titulo": "Puños Fluidos Blister 3 Pack",
    "coleccion": "Flowing Fists / Puños Fluidos",
    "tipo": "blister",
@@ -467,6 +484,23 @@
    "url": "https://flashstore.es/producto/punos-fluidos-caja-18/",
    "img": "https://flashstore.es/wp-content/uploads/2026/12/flowing18.jpg",
    "foto": "fotos/4132e7409e34abf8.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Puños Fluidos Caja 36",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-box",
+   "tipoNombre": "Booster Box / Display",
+   "precio": 184.95,
+   "moneda": "EUR",
+   "tienda": "Epic Hit Store",
+   "idioma": "es",
+   "url": "https://epichitstore.es/producto/punos-fluidos-caja-36/",
+   "img": "https://epichitstore.es/wp-content/uploads/2026/12/Caja36.jpg",
+   "foto": null,
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-box",
    "lanzamiento": null,
@@ -592,6 +626,23 @@
    "fecha": null
   },
   {
+   "titulo": "Puños Fluidos Booster Bundle",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "booster-bundle",
+   "tipoNombre": "Booster Bundle",
+   "precio": 35.95,
+   "moneda": "EUR",
+   "tienda": "Epic Hit Store",
+   "idioma": "es",
+   "url": "https://epichitstore.es/producto/punos-fluidos-booster-bundle/",
+   "img": "https://epichitstore.es/wp-content/uploads/2026/12/bundlee.jpg",
+   "foto": null,
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--booster-bundle",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
    "titulo": "(PREVENTA) Pokémon - Booster Bundle Puños Fluidos (ESP)",
    "coleccion": "Flowing Fists / Puños Fluidos",
    "tipo": "booster-bundle",
@@ -705,6 +756,23 @@
    "url": "https://flashstore.es/producto/punos-fluidos-etb/",
    "img": "https://flashstore.es/wp-content/uploads/2026/11/flowingetb.jpg",
    "foto": "fotos/e3b00228f81b145c.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "Puños Fluidos ETB",
+   "coleccion": "Flowing Fists / Puños Fluidos",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 64.95,
+   "moneda": "EUR",
+   "tienda": "Epic Hit Store",
+   "idioma": "es",
+   "url": "https://epichitstore.es/producto/punos-fluidos-etb/",
+   "img": "https://epichitstore.es/wp-content/uploads/2026/12/Etbe.jpg",
+   "foto": null,
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
    "lanzamiento": null,
