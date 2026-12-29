@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T11:03:56",
+ "actualizado": "2026-12-29T11:17:55",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -15103,27 +15103,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Crown Zenith Elite Trainer Box - INGLÉS",
-     "coleccion": "Crown Zenith",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 324.95,
-     "moneda": "EUR",
-     "tienda": "Elite Store TCG",
-     "idioma": "en",
-     "url": "https://elitestoretcg.com/products/crown-zenith-elite-trainer-box",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/453470_in_400x400.jpg",
-     "foto": "fotos/34d878c770bd7959.jpg",
-     "preventa": false,
-     "cardmarket": 267.35,
-     "cardmarketPct": 22,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/crown-zenith--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Pokemon Crown Zenith Elite Trainer Box",
      "coleccion": "Crown Zenith",
      "tipo": "etb",
@@ -15138,6 +15117,27 @@
      "preventa": false,
      "cardmarket": 267.35,
      "cardmarketPct": 23,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/crown-zenith--etb#en",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Crown Zenith Elite Trainer Box - INGLÉS",
+     "coleccion": "Crown Zenith",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 354.95,
+     "moneda": "EUR",
+     "tienda": "Elite Store TCG",
+     "idioma": "en",
+     "url": "https://elitestoretcg.com/products/crown-zenith-elite-trainer-box",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/453470_in_400x400.jpg",
+     "foto": "fotos/34d878c770bd7959.jpg",
+     "preventa": false,
+     "cardmarket": 267.35,
+     "cardmarketPct": 33,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/crown-zenith--etb#en",
      "desde": null,
