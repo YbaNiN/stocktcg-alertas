@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:25:30",
+ "actualizado": "2026-12-29T17:39:13",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -15338,7 +15338,7 @@
      "coleccion": "Crown Zenith",
      "tipo": "etb",
      "tipoNombre": "ETB (inglés)",
-     "precio": 354.95,
+     "precio": 359.95,
      "moneda": "EUR",
      "tienda": "Elite Store TCG",
      "idioma": "en",
@@ -15347,7 +15347,7 @@
      "foto": "fotos/34d878c770bd7959.jpg",
      "preventa": false,
      "cardmarket": 267.35,
-     "cardmarketPct": 33,
+     "cardmarketPct": 35,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/crown-zenith--etb#en",
      "desde": null,
