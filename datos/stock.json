@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T08:15:22",
+ "actualizado": "2026-12-29T09:20:21",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1721,6 +1721,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Caja Entrenador Elite Pokemon 30th Celebration Ingles",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 219.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "en",
+     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-30th-celebration-ingles-93119.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 105.29,
+     "cardmarketPct": 109,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb#en",
+     "desde": null,
+     "precioAntes": 320.95,
+     "bajadaDesde": "2026-12-29T09:20+01:00"
+    },
+    {
      "titulo": "Pack Inglés Pokémon TCG 30th Celebration – ETB + 2 ex Box + Protector Acrílico (17 Sobres)",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
@@ -1735,27 +1756,6 @@
      "preventa": false,
      "cardmarket": 105.29,
      "cardmarketPct": 156,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja Entrenador Elite Pokemon 30th Celebration Ingles",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 320.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "en",
-     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-30th-celebration-ingles-93119.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 105.29,
-     "cardmarketPct": 205,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb#en",
      "desde": null,
