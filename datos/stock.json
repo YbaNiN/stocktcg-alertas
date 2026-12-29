@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T08:00:24",
+ "actualizado": "2026-12-29T08:09:18",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -594,27 +594,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
      "desde": "2026-12-24T11:06+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Super Premium Collection Evoluciones Prismáticas",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 159.99,
-     "moneda": "EUR",
-     "tienda": "Darizard9",
-     "idioma": "es",
-     "url": "https://www.darizard9.com/products/suer-premiu-collecton-evouciones-prismatias",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": 229.08,
-     "cardmarketPct": -30,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": "2026-12-29T08:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
