@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T18:55:02",
+ "actualizado": "2026-12-29T19:05:03",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -9690,6 +9690,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/surging-sparks--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Display (36 Sobres) - Chispas Fulgurantes [ESP]",
+     "coleccion": "Surging Sparks / Chispas Fulgurantes",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 179.95,
+     "moneda": "EUR",
+     "tienda": "AllInTCG",
+     "idioma": "es",
+     "url": "https://allintcg.com/products/display-chispas-fulgurantes-esp",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/565606_in_400x400.jpg",
+     "foto": "fotos/f93917ec0febd0ae.jpg",
+     "preventa": false,
+     "cardmarket": 237.55,
+     "cardmarketPct": -24,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/surging-sparks--booster-box",
+     "desde": "2026-12-29T19:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
