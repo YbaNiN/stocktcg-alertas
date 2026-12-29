@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-29T17:06:04+01:00"
+  "Toy Planet": "2026-12-29T17:15:54+01:00"
  },
  "productos": [
   {
@@ -128,13 +128,6 @@
      "uds": 1
     },
     {
-     "id": "461",
-     "nombre": "Toy Planet Madrid",
-     "direccion": "C.C. Plenilunio",
-     "cp": "28022",
-     "uds": 1
-    },
-    {
      "id": "210",
      "nombre": "Toy Planet Madrid",
      "direccion": "C/La Laguna, 10 Local 4",
@@ -181,14 +174,14 @@
      "nombre": "Toy Planet Alcorcón",
      "direccion": "C.C. Tres Aguas",
      "cp": "28922",
-     "uds": 4
+     "uds": 3
     },
     {
      "id": "211",
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
-     "uds": 2
+     "uds": 1
     },
     {
      "id": "404",
