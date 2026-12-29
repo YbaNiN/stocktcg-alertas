@@ -1,6 +1,6 @@
 {
  "cadenas": {
-  "Toy Planet": "2026-12-29T11:05:53+01:00"
+  "Toy Planet": "2026-12-29T11:16:07+01:00"
  },
  "productos": [
   {
@@ -188,7 +188,7 @@
      "nombre": "Toy Planet Mostoles",
      "direccion": "C/Badajoz, 28",
      "cp": "28931",
-     "uds": 3
+     "uds": 2
     },
     {
      "id": "404",
