@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:20:21",
+ "actualizado": "2026-12-29T09:23:14",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12282,27 +12282,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja Entrenador Elite Pokemon Dominio Delta Espanol",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 79.95,
-     "moneda": "EUR",
-     "tienda": "Pidopop",
-     "idioma": "es",
-     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-dominio-delta-espanol-94093.html",
-     "img": "https://pidopop.com/1267234-large_default/caja-entrenador-elite-pokemon-dominio-delta-espanol.jpg",
-     "foto": "fotos/dbcd6a2b606b3383.jpg",
-     "preventa": false,
-     "cardmarket": 67.26,
-     "cardmarketPct": 19,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-12-19T09:30+01:00",
-     "precioAntes": 112.95,
-     "bajadaDesde": "2026-12-28T17:25+01:00"
-    },
-    {
      "titulo": "[PKM] Caja de entrenador élite Pokémon ETB - Dominio Delta (Castellano)",
      "coleccion": "Delta Reign / Dominio Delta",
      "tipo": "etb",
@@ -12679,6 +12658,27 @@
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja Entrenador Elite Pokemon Dominio Delta Espanol",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 89.95,
+     "moneda": "EUR",
+     "tienda": "Pidopop",
+     "idioma": "es",
+     "url": "https://pidopop.com/caja-entrenador-elite-pokemon-dominio-delta-espanol-94093.html",
+     "img": "https://pidopop.com/1267234-large_default/caja-entrenador-elite-pokemon-dominio-delta-espanol.jpg",
+     "foto": "fotos/dbcd6a2b606b3383.jpg",
+     "preventa": false,
+     "cardmarket": 67.26,
+     "cardmarketPct": 34,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
+     "desde": "2026-12-19T09:30+01:00",
+     "precioAntes": 112.95,
+     "bajadaDesde": "2026-12-28T17:25+01:00"
     },
     {
      "titulo": "Caja de Entrenador Élite Dominio Delta - Delta Reign — Inglés",
