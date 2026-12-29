@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:55:27",
+ "actualizado": "2026-12-29T21:04:57",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -13510,6 +13510,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Corona Astral ETB",
+     "coleccion": "Stellar Crown",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 64.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/stellar-crown-etb/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/557350_in_400x400.jpg",
+     "foto": "fotos/1fb2eb176ffcf2f4.jpg",
+     "preventa": false,
+     "cardmarket": 101.52,
+     "cardmarketPct": -36,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/stellar-crown--etb",
+     "desde": "2026-12-29T21:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "ETB Corona Astral (ESP)",
      "coleccion": "Stellar Crown",
      "tipo": "etb",
@@ -16016,7 +16037,29 @@
   },
   {
    "nombre": "Invasión Carmesí",
-   "productos": []
+   "productos": [
+    {
+     "titulo": "Invasion Carmesi Caja 36",
+     "coleccion": "Crimson Invasion / Invasión Carmesí",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 395.9,
+     "moneda": "EUR",
+     "tienda": "FlashStore",
+     "idioma": "es",
+     "url": "https://flashstore.es/producto/invasion-carmesi-caja-36/",
+     "img": "https://flashstore.es/wp-content/uploads/2026/11/invasion.jpg",
+     "foto": "fotos/55be1c9a68f79f6a.jpg",
+     "preventa": false,
+     "cardmarket": 609.6,
+     "cardmarketPct": -35,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/crimson-invasion--booster-box",
+     "desde": "2026-12-29T21:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    }
+   ]
   },
   {
    "nombre": "Leyendas Luminosas",
@@ -16078,7 +16121,7 @@
      "coleccion": "Guardians Rising / Albor de Guardianes",
      "tipo": "booster-box",
      "tipoNombre": "Booster Box / Display",
-     "precio": 179.9,
+     "precio": 159.9,
      "moneda": "EUR",
      "tienda": "FlashStore",
      "idioma": "es",
@@ -16091,8 +16134,8 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/guardians-rising--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
+     "precioAntes": 179.9,
+     "bajadaDesde": "2026-12-29T21:05+01:00"
     },
     {
      "titulo": "Caja 18 Sobres Albor de Guardianes 2017",
