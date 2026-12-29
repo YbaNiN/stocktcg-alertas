@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:10:03",
+ "actualizado": "2026-12-29T23:23:45",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12110,27 +12110,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
      "desde": "2026-12-23T13:46+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Dominio Delta ETB",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 69.99,
-     "moneda": "EUR",
-     "tienda": "Epic Hit Store",
-     "idioma": "es",
-     "url": "https://epichitstore.es/producto/dominio-delta/",
-     "img": "https://epichitstore.es/wp-content/uploads/2026/09/etb.jpg",
-     "foto": null,
-     "preventa": false,
-     "cardmarket": 66.98,
-     "cardmarketPct": 4,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-11-17T14:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
