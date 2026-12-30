@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T20:18:50",
+ "actualizado": "2026-12-30T20:49:04",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -15108,27 +15108,6 @@
      "cardmarket": 263.03,
      "cardmarketPct": -24,
      "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/paldea-evolved--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja de 36 sobres Pokémon Evoluciones en Paldea - Español",
-     "coleccion": "Paldea Evolved",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 199.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/caja-de-36-sobres-pokemon-evoluciones-en-paldea-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/493975_in_400x400.jpg",
-     "foto": "fotos/079e0b7a61b6912d.jpg",
-     "preventa": false,
-     "cardmarket": 255.53,
-     "cardmarketPct": -22,
-     "chollo": true,
      "stocktcg": "https://stocktcg.net/p/paldea-evolved--booster-box",
      "desde": null,
      "precioAntes": null,
