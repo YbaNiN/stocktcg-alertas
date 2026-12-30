@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T16:33:53",
+ "actualizado": "2026-12-30T17:14:59",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1824,27 +1824,6 @@
      "desde": "2026-12-11T17:45+01:00",
      "precioAntes": 399.9,
      "bajadaDesde": "2026-12-17T08:10+01:00"
-    },
-    {
-     "titulo": "Pkm 30th Ultra Premium Collection Variant A Day Pikachu Espeon E",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 350.0,
-     "moneda": "EUR",
-     "tienda": "Minas de Moria",
-     "idioma": "es",
-     "url": "https://minasdemoria.com/juegos-de-cartas-coleccionables/16893-pkm-30th-ultra-premium-collection-variant-a-day-pikachu-espeon-e.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 302.96,
-     "cardmarketPct": 16,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2026-12-28T15:05+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     },
     {
      "titulo": "30 Aniversario Colección Ultraprémium Día",
@@ -15590,27 +15569,6 @@
   {
    "nombre": "Origen Perdido",
    "productos": [
-    {
-     "titulo": "Pokémon TCG - Booster box Origen perdido (Español)",
-     "coleccion": "Lost Origin / Origen Perdido",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 299.98,
-     "moneda": "EUR",
-     "tienda": "JJCollection",
-     "idioma": "es",
-     "url": "https://jjcollection.es/products/pokemon-tcg-booster-box-origen-perdido-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/277324_in_400x400.jpg",
-     "foto": "fotos/7f6ccc834451603c.jpg",
-     "preventa": true,
-     "cardmarket": 495.87,
-     "cardmarketPct": -40,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/lost-origin--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
     {
      "titulo": "Booster Box 36 Sobres Origen Perdido",
      "coleccion": "Lost Origin / Origen Perdido",
