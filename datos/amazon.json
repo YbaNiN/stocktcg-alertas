@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T14:35+01:00",
+ "actualizado": "2026-12-30T16:36+01:00",
  "campanas": [
   {
    "titulo": "Pokémon: Expositor de Sobres de Mejora de Megaevolución-Dominio Delta (18 Sobres",
@@ -54,32 +54,6 @@
    "filtro": "30 Aniversario"
   },
   {
-   "titulo": "Pokémon: Colección Greninja ex de Celebración 30.º Aniversario de JCC Pokémon (1",
-   "coleccion": "30th Celebration / Celebración 30 Aniversario",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 24.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0H8SY1NB9?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/51T6yZL5EDL._SL500_.jpg",
-   "foto": "fotos/8a12e2fcefbbdba6.jpg",
-   "stocktcg": "https://stocktcg.net/p/30th-anniversary--collection-box",
-   "filtro": null
-  },
-  {
-   "titulo": "Pokémon: Colección Sylveon ex de Celebración 30.º Aniversario de JCC Pokémon (1",
-   "coleccion": "30th Celebration / Celebración 30 Aniversario",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 24.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0H8SWNVWT?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/510-hEdMgnL._SL500_.jpg",
-   "foto": "fotos/0f9f1a61ee5793b7.jpg",
-   "stocktcg": "https://stocktcg.net/p/30th-anniversary--collection-box",
-   "filtro": null
-  },
-  {
    "titulo": "Pokémon: Blíster de 2 Sobres de Mejora de Celebración 30.º Aniversario de JCC Po",
    "coleccion": "30th Celebration / Celebración 30 Aniversario",
    "tipo": "blister",
@@ -103,19 +77,6 @@
    "img": "https://m.media-amazon.com/images/I/51z8Zt+nn6L._SL500_.jpg",
    "foto": "fotos/5be96b202cfa6199.jpg",
    "stocktcg": "https://stocktcg.net/p/30th-anniversary--collection-box",
-   "filtro": null
-  },
-  {
-   "titulo": "Pokémon: Lata Celebración 30.º Aniversario: Greninja ex de JCC Pokémon (1 Carta",
-   "coleccion": "30th Celebration / Celebración 30 Aniversario",
-   "tipo": "tin",
-   "tipoNombre": "Tin",
-   "precio": 24.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0H8T3MP6T?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/41Uz2mljb1L._SL500_.jpg",
-   "foto": "fotos/7fd923c46c742826.jpg",
-   "stocktcg": "https://stocktcg.net/p/30th-anniversary--tin",
    "filtro": null
   },
   {
@@ -249,19 +210,6 @@
    "filtro": null
   },
   {
-   "titulo": "Pokémon: Álbum para Colecciones de Celebración 30.º Aniversario de JCC Pokémon (",
-   "coleccion": "30th Celebration / Celebración 30 Aniversario",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 44.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0H8SX832W?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/512EAlyT47L._SL500_.jpg",
-   "foto": "fotos/32f67a997b74f736.jpg",
-   "stocktcg": "https://stocktcg.net/p/30th-anniversary--collection-box",
-   "filtro": null
-  },
-  {
    "titulo": "Pokémon: Colección prémium Ditto de Celebración 30.º Aniversario de JCC Pokémon",
    "coleccion": "30th Celebration / Celebración 30 Aniversario",
    "tipo": "premium-collection",
@@ -340,32 +288,6 @@
    "filtro": null
   },
   {
-   "titulo": "Caja de Entrenador Élite Megaevolución: Oscuridad Absoluta",
-   "coleccion": "Pitch Black / Oscuridad Absoluta",
-   "tipo": "etb",
-   "tipoNombre": "ETB",
-   "precio": 52.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GZKZ1FL9?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/51GnteQ983L._SL500_.jpg",
-   "foto": "fotos/3c329f647273ac24.jpg",
-   "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-   "filtro": "Oscuridad Absoluta"
-  },
-  {
-   "titulo": "Expositor de 18 Sobres de Mejora Megaevolución: Oscuridad Absoluta",
-   "coleccion": "Pitch Black / Oscuridad Absoluta",
-   "tipo": "booster-box",
-   "tipoNombre": "Booster Box / Display",
-   "precio": 89.82,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GZL8WKB6?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/41sM5lmuMaL._SL500_.jpg",
-   "foto": "fotos/831ea45359776be2.jpg",
-   "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
-   "filtro": null
-  },
-  {
    "titulo": "Lote de 6 Sobres de Mejora Megaevolución: Oscuridad Absoluta",
    "coleccion": "Pitch Black / Oscuridad Absoluta",
    "tipo": "booster-bundle",
@@ -379,19 +301,6 @@
    "filtro": null
   },
   {
-   "titulo": "Caja de Entrenador Élite Megaevolución: Caos Creciente",
-   "coleccion": "Chaos Rising / Caos Creciente",
-   "tipo": "etb",
-   "tipoNombre": "ETB",
-   "precio": 52.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GSSR9ZNS?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/51WHjWE603L._SL500_.jpg",
-   "foto": "fotos/2b39159425b3fbf2.jpg",
-   "stocktcg": "https://stocktcg.net/p/chaos-rising--etb",
-   "filtro": "Caos Creciente"
-  },
-  {
    "titulo": "Lote de 6 Sobres de Mejora Megaevolución: Caos Creciente",
    "coleccion": "Chaos Rising / Caos Creciente",
    "tipo": "booster-bundle",
@@ -402,71 +311,6 @@
    "img": "https://m.media-amazon.com/images/I/51ELrDdxlxL._SL500_.jpg",
    "foto": "fotos/348378b61c6a7393.jpg",
    "stocktcg": "https://stocktcg.net/p/chaos-rising--booster-bundle",
-   "filtro": null
-  },
-  {
-   "titulo": "Caja de Entrenador Élite Megaevolución: Equilibrio Perfecto",
-   "coleccion": "Perfect Order / Equilibrio Perfecto",
-   "tipo": "etb",
-   "tipoNombre": "ETB",
-   "precio": 52.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GGHXWSDC?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/51XGl-BB0WL._SL500_.jpg",
-   "foto": "fotos/3c591cc7d5726a8b.jpg",
-   "stocktcg": "https://stocktcg.net/p/perfect-order--etb",
-   "filtro": "Equilibrio Perfecto"
-  },
-  {
-   "titulo": "Expositor de 18 Sobres de Mejora Megaevolución: Equilibrio Perfecto",
-   "coleccion": "Perfect Order / Equilibrio Perfecto",
-   "tipo": "booster-box",
-   "tipoNombre": "Booster Box / Display",
-   "precio": 89.82,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GGJ2YJQ5?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/41iCG6JYUBL._SL500_.jpg",
-   "foto": "fotos/0356ab491728ace3.jpg",
-   "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
-   "filtro": null
-  },
-  {
-   "titulo": "Lote de 6 Sobres de Mejora Megaevolución: Héroes Ascendentes",
-   "coleccion": "Ascended Heroes / Héroes Ascendentes",
-   "tipo": "booster-bundle",
-   "tipoNombre": "Booster Bundle",
-   "precio": 29.94,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0G4NVYMTH?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/51jQUen1XlL._SL500_.jpg",
-   "foto": "fotos/2e720bec7af0c8c1.jpg",
-   "stocktcg": "https://stocktcg.net/p/ascended-heroes--booster-bundle",
-   "filtro": null
-  },
-  {
-   "titulo": "Minilata Megaevolución-Héroes Ascendentes: Riolu y Darumaka",
-   "coleccion": "Ascended Heroes / Héroes Ascendentes",
-   "tipo": "mini-tin",
-   "tipoNombre": "Mini Tin",
-   "precio": 10.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0G4NT35J8?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/41Vjl05zcDL._SL500_.jpg",
-   "foto": "fotos/74162dfcffee4933.jpg",
-   "stocktcg": "https://stocktcg.net/p/ascended-heroes--mini-tin",
-   "filtro": null
-  },
-  {
-   "titulo": "Pokémon: Minilata Megaevolución-Héroes Ascendentes: Togepi y Totodile (1 Pegatin",
-   "coleccion": "Ascended Heroes / Héroes Ascendentes",
-   "tipo": "mini-tin",
-   "tipoNombre": "Mini Tin",
-   "precio": 10.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0G4NS6SJY?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/41JuW7zodhL._SL500_.jpg",
-   "foto": "fotos/9bcfc7a12a248b7c.jpg",
-   "stocktcg": "https://stocktcg.net/p/ascended-heroes--mini-tin",
    "filtro": null
   },
   {
@@ -522,19 +366,6 @@
    "filtro": null
   },
   {
-   "titulo": "Lata Megapotencia: Mega-Darkrai ex",
-   "coleccion": "Mega Evolution",
-   "tipo": "tin",
-   "tipoNombre": "Tin",
-   "precio": 24.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0H9S8GX7L?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/51hlOxdwbtL._SL500_.jpg",
-   "foto": "fotos/9bfa235a4d70fc4c.jpg",
-   "stocktcg": "https://stocktcg.net/p/mega-evolution--tin",
-   "filtro": null
-  },
-  {
    "titulo": "Pokémon: Colección prémium Mega-Venusaur ex (1 Carta holográfica de promoción, 1",
    "coleccion": "Mega Evolution",
    "tipo": "premium-collection",
@@ -544,19 +375,6 @@
    "url": "https://www.amazon.es/dp/B0FZKWZ5YP?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
    "img": "https://m.media-amazon.com/images/I/51OZUWJNtZL._SL500_.jpg",
    "foto": "fotos/3d1c983291b1df5e.jpg",
-   "stocktcg": "https://stocktcg.net/p/mega-evolution--premium-collection",
-   "filtro": null
-  },
-  {
-   "titulo": "Pokémon: Colección prémium Mega-Greninja ex",
-   "coleccion": "Mega Evolution",
-   "tipo": "premium-collection",
-   "tipoNombre": "Premium Collection",
-   "precio": 46.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0H3LQY1Q7?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/513stBifDXL._SL500_.jpg",
-   "foto": "fotos/c1b4e2010bc6bd59.jpg",
    "stocktcg": "https://stocktcg.net/p/mega-evolution--premium-collection",
    "filtro": null
   },
@@ -574,45 +392,6 @@
    "filtro": null
   },
   {
-   "titulo": "Pokémon: Lata Mega-Charizard de JCC Pokémon: Mega-Charizard Y ex de JCC Pokémon",
-   "coleccion": "Mega Evolution",
-   "tipo": "tin",
-   "tipoNombre": "Tin",
-   "precio": 24.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GMR6ZK3R?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/51EcVRk4-AL._SL500_.jpg",
-   "foto": "fotos/adb4fe71765948b9.jpg",
-   "stocktcg": "https://stocktcg.net/p/mega-evolution--tin",
-   "filtro": null
-  },
-  {
-   "titulo": "Pokémon: Colección Ilustración Primer Compañero Serie 3 (3 Cartas de promoción,",
-   "coleccion": "First Partner",
-   "tipo": "collection-box",
-   "tipoNombre": "Collection Box",
-   "precio": 17.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0H5KLFD8M?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/5156n7ZIu1L._SL500_.jpg",
-   "foto": "fotos/444327b80e4480a7.jpg",
-   "stocktcg": "https://stocktcg.net/p/first-partner--collection-box",
-   "filtro": null
-  },
-  {
-   "titulo": "Minilata Ciudad Luminalia: Feraligatr y Budew",
-   "coleccion": "Lumiose City / Ciudad Luminalia",
-   "tipo": "mini-tin",
-   "tipoNombre": "Mini Tin",
-   "precio": 10.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GYSKFHBY?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/41ombv4JBDL._SL500_.jpg",
-   "foto": "fotos/e25846722ac7d650.jpg",
-   "stocktcg": "https://stocktcg.net/p/lumiose-city--mini-tin",
-   "filtro": null
-  },
-  {
    "titulo": "Minilata Ciudad Luminalia: Meganium y Meowstic",
    "coleccion": "Lumiose City / Ciudad Luminalia",
    "tipo": "mini-tin",
@@ -622,32 +401,6 @@
    "url": "https://www.amazon.es/dp/B0GYSKSSTH?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
    "img": "https://m.media-amazon.com/images/I/41IcaZ-yFHL._SL500_.jpg",
    "foto": "fotos/01b4ad8d21050f29.jpg",
-   "stocktcg": "https://stocktcg.net/p/lumiose-city--mini-tin",
-   "filtro": null
-  },
-  {
-   "titulo": "Minilata Ciudad Luminalia: Emboar e Inkay",
-   "coleccion": "Lumiose City / Ciudad Luminalia",
-   "tipo": "mini-tin",
-   "tipoNombre": "Mini Tin",
-   "precio": 10.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GYSDGPBH?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/41WpSy8eQfL._SL500_.jpg",
-   "foto": "fotos/c3f03fbc1cc09b29.jpg",
-   "stocktcg": "https://stocktcg.net/p/lumiose-city--mini-tin",
-   "filtro": null
-  },
-  {
-   "titulo": "Minilata Ciudad Luminalia: Gallade y Goomy",
-   "coleccion": "Lumiose City / Ciudad Luminalia",
-   "tipo": "mini-tin",
-   "tipoNombre": "Mini Tin",
-   "precio": 10.99,
-   "idioma": "es",
-   "url": "https://www.amazon.es/dp/B0GYSGQ9R8?tag=ikerjimenezcl-21&linkCode=ogi&th=1&psc=1",
-   "img": "https://m.media-amazon.com/images/I/41o80fT3aAL._SL500_.jpg",
-   "foto": "fotos/57a55e20c9fbf9c4.jpg",
    "stocktcg": "https://stocktcg.net/p/lumiose-city--mini-tin",
    "filtro": null
   },
