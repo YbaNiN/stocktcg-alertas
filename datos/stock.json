@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:38:41",
+ "actualizado": "2026-12-30T17:45:31",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -127,27 +127,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--etb#en",
      "desde": "2026-12-30T17:25+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Phantasmal Flames Elite Trainer Box (Embalagem danificada)",
-     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 125.0,
-     "moneda": "EUR",
-     "tienda": "Psydeck",
-     "idioma": "en",
-     "url": "https://psydeck.com/products/phantasmal-flames-elite-trainer-box-embalagem-danificada",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654136_in_400x400.jpg",
-     "foto": "fotos/f07ecea19094f29d.jpg",
-     "preventa": false,
-     "cardmarket": 95.08,
-     "cardmarketPct": 31,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--etb#en",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
