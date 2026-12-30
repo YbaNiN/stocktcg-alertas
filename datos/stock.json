@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:45:31",
+ "actualizado": "2026-12-30T19:00:56",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -13265,6 +13265,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/delta-reign--etb#en",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Caja de Entrenador Elite Delta Reign - Inglés",
+     "coleccion": "Delta Reign / Dominio Delta",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 99.95,
+     "moneda": "EUR",
+     "tienda": "Mola Ser Friki",
+     "idioma": "en",
+     "url": "https://molaserfriki.com/tipo-de-producto/cartas-tcg-y-cromos/cartas-tcg/63699-etb-caja-de-entrenador-elite-delta-reign-ingles.html",
+     "img": "https://molaserfriki.com/78362-large_default/etb-caja-de-entrenador-elite-delta-reign-ingles.jpg",
+     "foto": "fotos/5afa5b19863d422f.jpg",
+     "preventa": false,
+     "cardmarket": 66.98,
+     "cardmarketPct": 49,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/delta-reign--etb#en",
+     "desde": "2026-12-30T19:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
