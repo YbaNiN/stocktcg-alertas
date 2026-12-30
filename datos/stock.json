@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T04:20:37",
+ "actualizado": "2026-12-30T07:58:59",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -15046,27 +15046,6 @@
      "cardmarketPct": 14,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/paldea-evolved--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Evoluciones de Paldea ETB",
-     "coleccion": "Paldea Evolved",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 56.9,
-     "moneda": "EUR",
-     "tienda": "FlashStore",
-     "idioma": "es",
-     "url": "https://flashstore.es/producto/evoluciones-de-paldea-etb/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/493974_in_400x400.jpg",
-     "foto": "fotos/68ef0382da1d36fc.jpg",
-     "preventa": false,
-     "cardmarket": 152.46,
-     "cardmarketPct": -63,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/paldea-evolved--etb",
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
