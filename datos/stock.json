@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T10:49:33",
+ "actualizado": "2026-12-30T11:34:46",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1931,27 +1931,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Ultra Premium Espeon Celebraciones 30 Aniversario | Celebrations 30th — Español",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 399.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "es",
-     "url": "https://pokemillon.com/products/ultra-premium-30th-espeon?variant=54195950387523",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 302.96,
-     "cardmarketPct": 32,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2026-12-24T00:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Pokémon TCG 30.º Aniversario Ultra Premium Collection Espeon ex - Español",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -1990,6 +1969,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Ultra Premium Espeon Celebraciones 30 Aniversario | Celebrations 30th — Español",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
+     "precio": 409.9,
+     "moneda": "EUR",
+     "tienda": "Pokemillon",
+     "idioma": "es",
+     "url": "https://pokemillon.com/products/ultra-premium-30th-espeon?variant=54195950387523",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 302.96,
+     "cardmarketPct": 35,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
+     "desde": "2026-12-24T00:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
