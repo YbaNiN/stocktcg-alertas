@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:14:59",
+ "actualizado": "2026-12-30T17:24:15",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -106,6 +106,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/phantasmal-flames--etb",
      "desde": "2026-12-23T01:41+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokemon Phantasmal Flames Elite Trainer Box",
+     "coleccion": "Phantasmal Flames / Fuegos Fantasmales",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 119.99,
+     "moneda": "EUR",
+     "tienda": "Bescards",
+     "idioma": "en",
+     "url": "https://bescards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/654136_in_400x400.jpg",
+     "foto": "fotos/f07ecea19094f29d.jpg",
+     "preventa": false,
+     "cardmarket": 95.08,
+     "cardmarketPct": 26,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/phantasmal-flames--etb#en",
+     "desde": "2026-12-30T17:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -14046,6 +14067,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/silver-tempest--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokemon Silver Tempest Elite Trainer Box",
+     "coleccion": "Silver Tempest / Tempestad Plateada",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 149.99,
+     "moneda": "EUR",
+     "tienda": "Bescards",
+     "idioma": "en",
+     "url": "https://bescards.com/products/pokemon-silver-tempest-elite-trainer-box",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/283401_in_400x400.jpg",
+     "foto": "fotos/c1ef2b6e89f5e06b.jpg",
+     "preventa": false,
+     "cardmarket": 154.5,
+     "cardmarketPct": -3,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/silver-tempest--etb#en",
+     "desde": "2026-12-30T17:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
