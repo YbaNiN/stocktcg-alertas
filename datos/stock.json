@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T10:39:28",
+ "actualizado": "2026-12-30T10:49:33",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7086,27 +7086,6 @@
      "cardmarketPct": -15,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pitch Black Elite Trainer Box (Embalagem danificada)",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 80.0,
-     "moneda": "EUR",
-     "tienda": "Psydeck",
-     "idioma": "en",
-     "url": "https://psydeck.com/products/pitch-black-elite-trainer-box-embalagem-danificada",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 67.31,
-     "cardmarketPct": 19,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb#en",
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
