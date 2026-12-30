@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T00:10:35",
+ "actualizado": "2026-12-31T00:29:10",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -7423,6 +7423,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb#en",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB Oscuridad Absoluta | Élite Pitch Black — Español",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 89.9,
+     "moneda": "EUR",
+     "tienda": "Pokemillon",
+     "idioma": "es",
+     "url": "https://pokemillon.com/products/etb-pitch-black?variant=54451707707715",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+     "foto": "fotos/0a158a6c5402619f.jpg",
+     "preventa": false,
+     "cardmarket": 67.31,
+     "cardmarketPct": 34,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
+     "desde": "2026-12-31T00:31+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
