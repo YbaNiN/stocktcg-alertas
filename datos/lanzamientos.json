@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:45:24",
+ "actualizado": "2026-12-31T00:32:52",
  "lanzamientos": [
   {
    "slug": "mega-x-mega-parade-jp",
@@ -350,6 +350,23 @@
    "foto": "fotos/2d95d5c132a0c8f0.jpg",
    "preventa": true,
    "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
+   "lanzamiento": null,
+   "fecha": null
+  },
+  {
+   "titulo": "ETB Oscuridad Absoluta | Élite Pitch Black — Español",
+   "coleccion": "Pitch Black / Oscuridad Absoluta",
+   "tipo": "etb",
+   "tipoNombre": "ETB",
+   "precio": 89.9,
+   "moneda": "EUR",
+   "tienda": "Pokemillon",
+   "idioma": "es",
+   "url": "https://pokemillon.com/products/etb-pitch-black?variant=54451707707715",
+   "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+   "foto": "fotos/0a158a6c5402619f.jpg",
+   "preventa": true,
+   "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
    "lanzamiento": null,
    "fecha": null
   },
