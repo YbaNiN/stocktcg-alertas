@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:24:43",
+ "actualizado": "2026-12-31T19:00:55",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10378,6 +10378,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja 36 Sobres Llamas Obsidianas Pokémon",
+     "coleccion": "Obsidian Flames",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 199.99,
+     "moneda": "EUR",
+     "tienda": "Compis TCG",
+     "idioma": "es",
+     "url": "https://compistcg.es/products/caja-36-sobres-llamas-obsidianas-pokemon",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/501257_in_400x400.jpg",
+     "foto": "fotos/1ae5b73e408870a6.jpg",
+     "preventa": false,
+     "cardmarket": 249.36,
+     "cardmarketPct": -20,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
+     "desde": "2026-12-31T19:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
