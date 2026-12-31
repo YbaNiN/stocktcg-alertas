@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T19:48:53",
+ "actualizado": "2026-12-31T22:45:30",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -4158,6 +4158,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/chaos-rising--etb#en",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "ETB – Chaos Rising – Pokemon Center – Pokemon",
+     "coleccion": "Chaos Rising / Caos Creciente",
+     "tipo": "etb",
+     "tipoNombre": "ETB Pokémon Center (inglés)",
+     "precio": 159.99,
+     "moneda": "EUR",
+     "tienda": "Pokebank",
+     "idioma": "en",
+     "url": "https://pokebank.es/producto/etb-chaos-rising-pokemon-center-pokemon/",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_400x400.jpg",
+     "foto": "fotos/e6d5c1e6ca551409.jpg",
+     "preventa": false,
+     "cardmarket": 63.82,
+     "cardmarketPct": 151,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/chaos-rising--etb#pc-en",
+     "desde": "2026-12-31T22:45+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
