@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T22:45:30",
+ "actualizado": "2027-01-01T00:38:18",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6020,6 +6020,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Booster Box Mega Evolución - Oscuridad Absoluta ESPAÑOL 36 UDS",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 179.95,
+     "moneda": "EUR",
+     "tienda": "CanaryPop",
+     "idioma": "es",
+     "url": "https://canarypop.es/products/pre-venta-booster-box-megaevolution-julio-espanol-36-uds",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
+     "foto": "fotos/2d95d5c132a0c8f0.jpg",
+     "preventa": false,
+     "cardmarket": 168.06,
+     "cardmarketPct": 7,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
+     "desde": "2027-01-01T00:40+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Caja 36 sobres: Oscuridad Absoluta (Español)",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "booster-box",
@@ -6730,6 +6751,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Elite Trainer Box Mega Evolucion - Oscuridad Absoluta ESPAÑOL",
+     "coleccion": "Pitch Black / Oscuridad Absoluta",
+     "tipo": "etb",
+     "tipoNombre": "ETB",
+     "precio": 59.95,
+     "moneda": "EUR",
+     "tienda": "CanaryPop",
+     "idioma": "es",
+     "url": "https://canarypop.es/products/pre-venta-elite-trainer-box-megaevolution-julio-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
+     "foto": "fotos/0a158a6c5402619f.jpg",
+     "preventa": false,
+     "cardmarket": 67.22,
+     "cardmarketPct": -11,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/pitch-black--etb",
+     "desde": "2027-01-01T00:40+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -16325,6 +16367,27 @@
   {
    "nombre": "Origen Perdido",
    "productos": [
+    {
+     "titulo": "Booster Box Espada y Escudo - Origen Perdido SS11 ESPAÑOL 36UDS",
+     "coleccion": "Lost Origin / Origen Perdido",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 260.0,
+     "moneda": "EUR",
+     "tienda": "CanaryPop",
+     "idioma": "es",
+     "url": "https://canarypop.es/products/en-camino-booster-box-espada-y-escudo-origen-perdido-ss11-espanol-36uds",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/277324_in_400x400.jpg",
+     "foto": "fotos/7f6ccc834451603c.jpg",
+     "preventa": false,
+     "cardmarket": 479.5,
+     "cardmarketPct": -46,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/lost-origin--booster-box",
+     "desde": "2027-01-01T00:40+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
     {
      "titulo": "Origen Perdido Caja de 36 sobres Español",
      "coleccion": "Lost Origin / Origen Perdido",
