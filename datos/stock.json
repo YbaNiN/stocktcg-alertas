@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:03:46",
+ "actualizado": "2026-12-31T15:10:16",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2242,27 +2242,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ULTRA-PREMIUM COLLECTION - CELEBRACIÓN 30º ANIVERSARIO [ES] — NOCHE",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 369.95,
-     "moneda": "EUR",
-     "tienda": "UNSOBREMAS",
-     "idioma": "es",
-     "url": "https://unsobremas.com/products/ultra-premium-celebracion-30-aniversario-es?variant=66557898850653",
-     "img": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/UMBREON30UPC.webp?v=1794839536&width=400",
-     "foto": "fotos/3c308000faef1831.jpg",
-     "preventa": false,
-     "cardmarket": 68.16,
-     "cardmarketPct": 443,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
-     "desde": "2026-12-31T15:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
