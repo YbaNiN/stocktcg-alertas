@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:10:16",
+ "actualizado": "2026-12-31T15:15:41",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2200,27 +2200,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": "2026-12-31T12:46+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ULTRA-PREMIUM COLLECTION - CELEBRACIÓN 30º ANIVERSARIO [ES] — DÍA",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 334.95,
-     "moneda": "EUR",
-     "tienda": "UNSOBREMAS",
-     "idioma": "es",
-     "url": "https://unsobremas.com/products/ultra-premium-celebracion-30-aniversario-es?variant=66557898817885",
-     "img": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/ESPEON30UPC.webp?v=1794839533&width=400",
-     "foto": "fotos/15f947800be4d636.jpg",
-     "preventa": false,
-     "cardmarket": 68.16,
-     "cardmarketPct": 391,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2026-12-31T15:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
