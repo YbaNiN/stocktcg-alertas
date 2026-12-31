@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:15:41",
+ "actualizado": "2026-12-31T16:12:36",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -14781,6 +14781,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/silver-tempest--etb",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokemon Silver Tempest Elite Trainer Box",
+     "coleccion": "Silver Tempest / Tempestad Plateada",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 169.99,
+     "moneda": "EUR",
+     "tienda": "Bescards",
+     "idioma": "en",
+     "url": "https://bescards.com/products/pokemon-silver-tempest-elite-trainer-box",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/283401_in_400x400.jpg",
+     "foto": "fotos/c1ef2b6e89f5e06b.jpg",
+     "preventa": false,
+     "cardmarket": 154.5,
+     "cardmarketPct": 10,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/silver-tempest--etb#en",
+     "desde": "2026-12-31T16:16+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
