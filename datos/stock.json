@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T08:12:58",
+ "actualizado": "2026-12-31T10:55:17",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1364,27 +1364,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Pokémon - 30th Celebration Elite Trainer Box - EN",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 139.9,
-     "moneda": "EUR",
-     "tienda": "CardCosmos",
-     "idioma": "en",
-     "url": "https://cardcosmos.de/products/pokemon-30th-celebration-elite-trainer-box-englisch",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 109.39,
-     "cardmarketPct": 28,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Pokemon 30th Anniversary Celebration Elite Trainer Box",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
@@ -1541,6 +1520,27 @@
      "tienda": "Pokemillon",
      "idioma": "en",
      "url": "https://pokemillon.com/products/etb-30th?variant=54195933937987",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
+     "foto": "fotos/3475a6f4a57ec163.jpg",
+     "preventa": false,
+     "cardmarket": 109.39,
+     "cardmarketPct": 37,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb#en",
+     "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon - 30th Celebration Elite Trainer Box - EN",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 149.9,
+     "moneda": "EUR",
+     "tienda": "CardCosmos",
+     "idioma": "en",
+     "url": "https://cardcosmos.de/products/pokemon-30th-celebration-elite-trainer-box-englisch",
      "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
      "foto": "fotos/3475a6f4a57ec163.jpg",
      "preventa": false,
