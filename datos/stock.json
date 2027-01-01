@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:08:25",
+ "actualizado": "2027-01-01T02:20:40",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -6482,27 +6482,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Booster Box Oscuridad Absoluta | Español | POKÉMON",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 199.95,
-     "moneda": "EUR",
-     "tienda": "Tsuki Center",
-     "idioma": "es",
-     "url": "https://tsukicenter.com/producto/booster-box-oscuridad-absoluta-espanol-pokemon/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692939_in_400x400.jpg",
-     "foto": "fotos/2d95d5c132a0c8f0.jpg",
-     "preventa": false,
-     "cardmarket": 168.06,
-     "cardmarketPct": 19,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--booster-box",
-     "desde": "2026-11-25T10:15+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Booster Box Sellada – Oscuridad Absoluta – ESPAÑOL",
      "coleccion": "Pitch Black / Oscuridad Absoluta",
      "tipo": "booster-box",
@@ -10034,27 +10013,6 @@
      "preventa": false,
      "cardmarket": 107.79,
      "cardmarketPct": 39,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/destined-rivals--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Destined Rivals | Inglés | POKÉMON",
-     "coleccion": "Destined Rivals",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 159.95,
-     "moneda": "EUR",
-     "tienda": "Tsuki Center",
-     "idioma": "en",
-     "url": "https://tsukicenter.com/producto/etb-destined-rivals-ingles-pokemon/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/624676_in_400x400.jpg",
-     "foto": "fotos/930ea7e3a90b7459.jpg",
-     "preventa": false,
-     "cardmarket": 107.79,
-     "cardmarketPct": 48,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/destined-rivals--etb#en",
      "desde": null,
