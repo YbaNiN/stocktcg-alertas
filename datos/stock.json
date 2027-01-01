@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:04:56",
+ "actualizado": "2027-01-01T13:25:04",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -1133,27 +1133,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "(1 MAX PERSONA y APERTURA DIRECTO)ETB 30th (ESP)",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 79.99,
-     "moneda": "EUR",
-     "tienda": "ElBazarTCG",
-     "idioma": "es",
-     "url": "https://elbazartcg.com/products/1max-persona-y-apertura-directo-o-sellado-rotoetb-30th-esp",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 108.92,
-     "cardmarketPct": -27,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
-     "desde": "2027-01-01T09:55+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Celebraciones 30th ETB",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "etb",
@@ -1234,27 +1213,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb",
      "desde": "2026-12-31T01:46+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "30th Celebration Elite Trainer Box",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 114.9,
-     "moneda": "EUR",
-     "tienda": "Psydeck",
-     "idioma": "en",
-     "url": "https://psydeck.com/products/30th-celebration-elite-trainer-box",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_400x400.jpg",
-     "foto": "fotos/3475a6f4a57ec163.jpg",
-     "preventa": false,
-     "cardmarket": 108.92,
-     "cardmarketPct": 5,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--etb#en",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
