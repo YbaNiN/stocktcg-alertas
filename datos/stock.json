@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T21:18:23",
+ "actualizado": "2027-01-01T23:17:59",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -292,27 +292,6 @@
      "tienda": "De Broergrot",
      "idioma": "en",
      "url": "https://debroergrot.nl/products/pokemon-tcg-prismatic-evolutions-elite-trainer-box",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/593355_in_400x400.jpg",
-     "foto": "fotos/98c0e250c082a672.jpg",
-     "preventa": false,
-     "cardmarket": 145.28,
-     "cardmarketPct": 10,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokemon Prismatic Evolutions Elite Trainer Box",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 159.99,
-     "moneda": "EUR",
-     "tienda": "Bescards",
-     "idioma": "en",
-     "url": "https://bescards.com/products/pokemon-prismatic-evolutions-elite-trainer-box",
      "img": "https://tcgplayer-cdn.tcgplayer.com/product/593355_in_400x400.jpg",
      "foto": "fotos/98c0e250c082a672.jpg",
      "preventa": false,
