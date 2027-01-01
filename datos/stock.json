@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T10:44:10",
+ "actualizado": "2027-01-01T11:07:34",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -785,27 +785,6 @@
      "desde": null,
      "precioAntes": 329.95,
      "bajadaDesde": "2026-11-20T16:10+01:00"
-    },
-    {
-     "titulo": "Pack 2 Super Premium Evoluciones Prismáticas",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 319.99,
-     "moneda": "EUR",
-     "tienda": "Darizard9",
-     "idioma": "es",
-     "url": "https://www.darizard9.com/products/pack-2-su-premiu-vloiciones-primatica",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": 221.42,
-     "cardmarketPct": 45,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": "2027-01-01T10:40+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
     }
    ]
   },
@@ -2200,27 +2179,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": "2026-12-31T12:46+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pkm 30th Ultra Premium Collection Variant A Day Pikachu Espeon E",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 350.0,
-     "moneda": "EUR",
-     "tienda": "Minas de Moria",
-     "idioma": "es",
-     "url": "https://minasdemoria.com/juegos-de-cartas-coleccionables/16893-pkm-30th-ultra-premium-collection-variant-a-day-pikachu-espeon-e.html",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 305.9,
-     "cardmarketPct": 14,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2027-01-01T02:10+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
