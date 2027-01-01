@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T11:07:34",
+ "actualizado": "2027-01-01T12:03:43",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -15189,6 +15189,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Flowing Fists Elite Trainer Box",
+     "coleccion": "Flowing Fists / Puños Fluidos",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 72.9,
+     "moneda": "EUR",
+     "tienda": "Psydeck",
+     "idioma": "en",
+     "url": "https://psydeck.com/products/flowing-fists-elite-trainer-box",
+     "img": "https://cdn.shopify.com/s/files/1/0708/0627/4314/files/flowing-fists-elite-trainer-box-1191973.png?v=1798201630&width=400",
+     "foto": "fotos/b7b5a2cc4a7f34ea.jpg",
+     "preventa": true,
+     "cardmarket": 71.42,
+     "cardmarketPct": 2,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/flowing-fists--etb#en",
+     "desde": "2027-01-01T12:05+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Pokémon TCG: Flowing Fists Pokémon Elite Trainer Box - PREVENTA — Español",
      "coleccion": "Flowing Fists / Puños Fluidos",
      "tipo": "etb",
@@ -15227,6 +15248,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/flowing-fists--etb#en",
      "desde": "2026-12-29T20:55+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Flowing Fists Booster Box Elite Trainer Box Bundle",
+     "coleccion": "Flowing Fists / Puños Fluidos",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 272.9,
+     "moneda": "EUR",
+     "tienda": "Psydeck",
+     "idioma": "en",
+     "url": "https://psydeck.com/products/flowing-fists-booster-box-elite-trainer-box-bundle",
+     "img": "https://cdn.shopify.com/s/files/1/0708/0627/4314/files/flowing-fists-booster-box-elite-trainer-box-bundle.png?v=1798715058&width=400",
+     "foto": "fotos/e15ab8ec069ef163.jpg",
+     "preventa": true,
+     "cardmarket": 71.42,
+     "cardmarketPct": 282,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/flowing-fists--etb#en",
+     "desde": "2027-01-01T12:05+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
