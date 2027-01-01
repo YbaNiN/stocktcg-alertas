@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T05:43:07",
+ "actualizado": "2027-01-01T09:24:27",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -8053,27 +8053,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/pitch-black--etb#en",
      "desde": "2026-12-31T12:46+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Caja de Entrenador Elite Pitch Black - Ingles",
-     "coleccion": "Pitch Black / Oscuridad Absoluta",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 94.95,
-     "moneda": "EUR",
-     "tienda": "CardZone",
-     "idioma": "en",
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-pitch-black-ingles",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/692947_in_400x400.jpg",
-     "foto": "fotos/0a158a6c5402619f.jpg",
-     "preventa": false,
-     "cardmarket": 67.22,
-     "cardmarketPct": 41,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/pitch-black--etb#en",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     },
