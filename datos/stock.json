@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T20:29:51",
+ "actualizado": "2027-01-01T21:18:23",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -14773,29 +14773,7 @@
   },
   {
    "nombre": "Fulgor Negro",
-   "productos": [
-    {
-     "titulo": "Pokemon Black Bolt Elite Trainer Box",
-     "coleccion": "Black Bolt",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 139.99,
-     "moneda": "EUR",
-     "tienda": "Bescards",
-     "idioma": "en",
-     "url": "https://bescards.com/products/pokemon-black-bolt-elite-trainer-box",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/630686_in_400x400.jpg",
-     "foto": "fotos/2bd37bdc9540fb3a.jpg",
-     "preventa": false,
-     "cardmarket": 115.47,
-     "cardmarketPct": 21,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/black-bolt--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    }
-   ]
+   "productos": []
   },
   {
    "nombre": "Llama Blanca",
