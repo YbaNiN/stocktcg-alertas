@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T12:03:43",
+ "actualizado": "2027-01-01T13:04:56",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -15080,6 +15080,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
      "desde": "2026-12-31T12:46+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon - Flowing Fists - Elite Trainer Box (ETB) - EN",
+     "coleccion": "Flowing Fists / Puños Fluidos",
+     "tipo": "etb",
+     "tipoNombre": "ETB (inglés)",
+     "precio": 64.99,
+     "moneda": "EUR",
+     "tienda": "Outpost Brussels",
+     "idioma": "en",
+     "url": "https://outpostbrussels.be/products/pokemon-flowing-fists-elite-trainer-box-etb-en",
+     "img": "https://cdn.shopify.com/s/files/1/0274/7154/4387/files/pokemon-flowing-fists-elite-trainer-box-en.jpg?v=1795517257&width=400",
+     "foto": "fotos/9cd3a134f6b165bd.jpg",
+     "preventa": true,
+     "cardmarket": 71.42,
+     "cardmarketPct": -9,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/flowing-fists--etb#en",
+     "desde": "2027-01-01T13:06+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
