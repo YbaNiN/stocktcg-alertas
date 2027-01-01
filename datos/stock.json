@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:20:40",
+ "actualizado": "2027-01-01T05:43:07",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -15248,27 +15248,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/flowing-fists--etb#en",
      "desde": "2026-12-29T20:55+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Flowing Fists Pokémon Elite Trainer Box - PREVENTA — Inglés",
-     "coleccion": "Flowing Fists / Puños Fluidos",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 109.95,
-     "moneda": "EUR",
-     "tienda": "Pokezilla",
-     "idioma": "en",
-     "url": "https://pokezilla.com/products/pokemon-tcg-flowing-fists-pokemon-elite-trainer-box-preventa?variant=68160384991322",
-     "img": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-1.png?v=1795187703&width=400",
-     "foto": "fotos/766da85696597d22.jpg",
-     "preventa": true,
-     "cardmarket": 71.42,
-     "cardmarketPct": 54,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/flowing-fists--etb#en",
-     "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
     }
