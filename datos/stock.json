@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:17:59",
+ "actualizado": "2027-01-02T00:00:16",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2204,27 +2204,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Ultra Premium Espeon Celebraciones 30 Aniversario | Celebrations 30th — Español (Dañada)",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
-     "precio": 404.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "es",
-     "url": "https://pokemillon.com/products/ultra-premium-30th-espeon?variant=55182366015811",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 308.52,
-     "cardmarketPct": 31,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
-     "desde": "2026-12-31T00:11+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Ultra Premium Espeon Celebraciones 30 Aniversario | Celebrations 30th — Español",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -2267,27 +2246,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Ultra Premium Umbreon Celebraciones 30 Aniversario | Celebrations 30th — Español Dañada",
-     "coleccion": "30th Celebration / Celebración 30 Aniversario",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection Noche (Umbreon)",
-     "precio": 423.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "es",
-     "url": "https://pokemillon.com/products/ultra-premium-umbreon-30th?variant=55175432667459",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
-     "foto": "fotos/3330da7a6eebd854.jpg",
-     "preventa": false,
-     "cardmarket": 308.52,
-     "cardmarketPct": 37,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
-     "desde": "2026-12-31T00:11+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Ultra Premium Umbreon Celebraciones 30 Aniversario | Celebrations 30th — Español",
      "coleccion": "30th Celebration / Celebración 30 Aniversario",
      "tipo": "ultra-premium-collection",
@@ -2326,6 +2284,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#noche",
      "desde": "2026-12-09T21:45+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon TCG: 30th Celebration Ultra-Premium Collection: Day (Espeon) — Spanish",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
+     "precio": 600.0,
+     "moneda": "EUR",
+     "tienda": "Universe TCG",
+     "idioma": "es",
+     "url": "https://universetcg.com/products/pokemon-tcg-30th-anniversary-espeon-ultra-premium-collection-day-spanish?variant=55616507117909",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 308.52,
+     "cardmarketPct": 94,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
+     "desde": "2027-01-02T00:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     }
@@ -4121,27 +4100,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja de 36 sobres de Equilibrio Perfecto ES Precio especial (plástico dañado)",
-     "coleccion": "Perfect Order / Equilibrio Perfecto",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 151.9,
-     "moneda": "EUR",
-     "tienda": "1001TCG",
-     "idioma": "es",
-     "url": "https://1001tcg.com/products/caja-de-36-sobres-de-equilibrio-perfecto-es-copia-1",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/672394_in_400x400.jpg",
-     "foto": "fotos/a28fe6709aa672ea.jpg",
-     "preventa": false,
-     "cardmarket": 171.99,
-     "cardmarketPct": -12,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/perfect-order--booster-box",
-     "desde": "2026-12-31T12:46+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -8902,6 +8860,27 @@
      "bajadaDesde": null
     },
     {
+     "titulo": "Booster de Juntos de Aventuras - ESP",
+     "coleccion": "Journey Together",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 199.95,
+     "moneda": "EUR",
+     "tienda": "Epik Vending",
+     "idioma": "es",
+     "url": "https://epikvending.es/products/booster-de-juntos-de-aventuras-esp",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/610931_in_400x400.jpg",
+     "foto": "fotos/9505a0d4ee21e438.jpg",
+     "preventa": false,
+     "cardmarket": 189.24,
+     "cardmarketPct": 6,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/journey-together--booster-box",
+     "desde": "2027-01-02T00:01+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
      "titulo": "Juntos de Aventuras Caja de 36 Sobres Español Pokémon 2025",
      "coleccion": "Journey Together",
      "tipo": "booster-box",
@@ -9596,6 +9575,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/destined-rivals--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "POKEMON SV10 RIVALES PREDESTINADOS SOBRES (36)",
+     "coleccion": "Destined Rivals",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 235.99,
+     "moneda": "EUR",
+     "tienda": "Otakuya",
+     "idioma": "es",
+     "url": "https://tcg.otakuya.es/products/pokemon-sv10-rivales-predestinados-sobres-36",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/624679_in_400x400.jpg",
+     "foto": "fotos/fe01e654f615e5f0.jpg",
+     "preventa": false,
+     "cardmarket": 285.84,
+     "cardmarketPct": -17,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/destined-rivals--booster-box",
+     "desde": "2027-01-02T00:01+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
@@ -14777,27 +14777,6 @@
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Llama Blanca | Élite White Flare — Inglés (Dañado)",
-     "coleccion": "White Flare",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 223.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "en",
-     "url": "https://pokemillon.com/products/elite-white-flare-en?variant=55018377314627",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/630689_in_400x400.jpg",
-     "foto": "fotos/103d717b769ad390.jpg",
-     "preventa": false,
-     "cardmarket": 115.9,
-     "cardmarketPct": 93,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/white-flare--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
     }
    ]
   },
@@ -16287,27 +16266,6 @@
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "ETB Evoluciones de Paldea | Élite Paldea Evolved Pokémon Center — Inglés (Dañada)",
-     "coleccion": "Paldea Evolved",
-     "tipo": "etb",
-     "tipoNombre": "ETB Pokémon Center (inglés)",
-     "precio": 729.9,
-     "moneda": "EUR",
-     "tienda": "Pokemillon",
-     "idioma": "en",
-     "url": "https://pokemillon.com/products/etb-evoluciones-de-paldea-elite-paldea-evolved-pokemon-center?variant=54800795238723",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/493974_in_400x400.jpg",
-     "foto": "fotos/68ef0382da1d36fc.jpg",
-     "preventa": false,
-     "cardmarket": 154.93,
-     "cardmarketPct": 371,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/paldea-evolved--etb#pc-en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
     }
    ]
   },
@@ -17081,29 +17039,7 @@
   },
   {
    "nombre": "Ultraprisma",
-   "productos": [
-    {
-     "titulo": "Pokémon Eevee ex SVP 174 – Carta Promocional Prismatic Evolutions SPC",
-     "coleccion": "Prismatic Evolutions",
-     "tipo": "ultra-premium-collection",
-     "tipoNombre": "Ultra Premium Collection",
-     "precio": 16.5,
-     "moneda": "EUR",
-     "tienda": "CanaryPop",
-     "idioma": "es",
-     "url": "https://canarypop.es/products/pokemon-eevee-ex-svp-174-carta-promocional-prismatic-evolutions-spc",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/622770_in_400x400.jpg",
-     "foto": "fotos/26394aeaba23de96.jpg",
-     "preventa": false,
-     "cardmarket": 219.48,
-     "cardmarketPct": -92,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/prismatic-evolutions--ultra-premium-collection",
-     "desde": "2026-11-08T02:35+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    }
-   ]
+   "productos": []
   },
   {
    "nombre": "Invasión Carmesí",
