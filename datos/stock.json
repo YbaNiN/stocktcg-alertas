@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:08:35",
+ "actualizado": "2027-01-01T17:15:21",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -953,27 +953,6 @@
      "preventa": false,
      "cardmarket": 115.4,
      "cardmarketPct": 52,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/ascended-heroes--etb#en",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Pokémon TCG: Ascended Heroes Elite Trainer Box",
-     "coleccion": "Ascended Heroes / Héroes Ascendentes",
-     "tipo": "etb",
-     "tipoNombre": "ETB (inglés)",
-     "precio": 179.95,
-     "moneda": "EUR",
-     "tienda": "De Broergrot",
-     "idioma": "en",
-     "url": "https://debroergrot.nl/products/pokemon-tcg-ascended-heroes-elite-trainer-box",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/668496_in_400x400.jpg",
-     "foto": "fotos/40799851c627c011.jpg",
-     "preventa": false,
-     "cardmarket": 115.4,
-     "cardmarketPct": 56,
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/ascended-heroes--etb#en",
      "desde": null,
