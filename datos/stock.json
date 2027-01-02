@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T00:58:37",
+ "actualizado": "2027-01-02T02:14:24",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -11202,27 +11202,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/surging-sparks--booster-box",
      "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Chispas Fulgurantes ETB",
-     "coleccion": "Surging Sparks / Chispas Fulgurantes",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 129.9,
-     "moneda": "EUR",
-     "tienda": "BimbaCards",
-     "idioma": "es",
-     "url": "https://bimbacards.com/pokemon/etb-chispas-fulgurantes-pokemon-tcg/",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/565630_in_400x400.jpg",
-     "foto": "fotos/28dd9ecb044cc77a.jpg",
-     "preventa": false,
-     "cardmarket": 137.09,
-     "cardmarketPct": -5,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/surging-sparks--etb",
-     "desde": "2026-12-13T21:50+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
