@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T05:39:06",
+ "actualizado": "2027-01-02T08:27:59",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -15205,27 +15205,6 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
      "desde": "2026-12-29T11:25+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Puños Fluidos ETB Español",
-     "coleccion": "Flowing Fists / Puños Fluidos",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 64.95,
-     "moneda": "EUR",
-     "tienda": "La Casa de Kartus",
-     "idioma": "es",
-     "url": "https://lacasadekartus.com/punos-fluidos-etb-espanol/",
-     "img": "https://lacasadekartus.com/wp-content/uploads/2026/12/Punos-Fluidos-–-Caja-de-Entrenador-Elite-espanol.jpg",
-     "foto": null,
-     "preventa": false,
-     "cardmarket": 70.88,
-     "cardmarketPct": -8,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/flowing-fists--etb",
-     "desde": "2026-12-31T12:46+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
