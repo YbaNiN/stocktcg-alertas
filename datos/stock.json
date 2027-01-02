@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T13:25:15",
+ "actualizado": "2027-01-02T14:15:38",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -2032,6 +2032,27 @@
      "chollo": false,
      "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
      "desde": "2026-12-31T12:46+01:00",
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Pokémon - 30 Aniversario: Ultra Premium Collection - Espeon (Español)",
+     "coleccion": "30th Celebration / Celebración 30 Aniversario",
+     "tipo": "ultra-premium-collection",
+     "tipoNombre": "Ultra Premium Collection Día (Espeon)",
+     "precio": 344.21,
+     "moneda": "EUR",
+     "tienda": "Padis Store",
+     "idioma": "es",
+     "url": "https://www.padis-store.com/44994-pokemon-30-aniversario-ultra-premium-collection-espeon-espanol.html",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_400x400.jpg",
+     "foto": "fotos/3330da7a6eebd854.jpg",
+     "preventa": false,
+     "cardmarket": 308.52,
+     "cardmarketPct": 12,
+     "chollo": false,
+     "stocktcg": "https://stocktcg.net/p/30th-anniversary--ultra-premium-collection#dia",
+     "desde": "2027-01-02T14:15+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
