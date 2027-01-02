@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T08:27:59",
+ "actualizado": "2027-01-02T10:25:31",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10294,6 +10294,27 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
      "desde": null,
+     "precioAntes": null,
+     "bajadaDesde": null
+    },
+    {
+     "titulo": "Caja de 36 sobres Pokémon Llamas Obsidianas - Español",
+     "coleccion": "Obsidian Flames",
+     "tipo": "booster-box",
+     "tipoNombre": "Booster Box / Display",
+     "precio": 184.95,
+     "moneda": "EUR",
+     "tienda": "Kame House Cards",
+     "idioma": "es",
+     "url": "https://kamehousecards.com/products/caja-de-36-sobres-pokemon-llamas-obsidianas-espanol",
+     "img": "https://tcgplayer-cdn.tcgplayer.com/product/501257_in_400x400.jpg",
+     "foto": "fotos/1ae5b73e408870a6.jpg",
+     "preventa": false,
+     "cardmarket": 251.6,
+     "cardmarketPct": -26,
+     "chollo": true,
+     "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
+     "desde": "2027-01-02T10:25+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
