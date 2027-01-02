@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T10:25:31",
+ "actualizado": "2027-01-02T10:37:36",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -12427,27 +12427,6 @@
      "desde": null,
      "precioAntes": null,
      "bajadaDesde": null
-    },
-    {
-     "titulo": "Elite Trainer Box - Dominio Delta [ESP]",
-     "coleccion": "Delta Reign / Dominio Delta",
-     "tipo": "etb",
-     "tipoNombre": "ETB",
-     "precio": 64.95,
-     "moneda": "EUR",
-     "tienda": "AllInTCG",
-     "idioma": "es",
-     "url": "https://allintcg.com/products/elite-trainer-box-delta-reign-esp",
-     "img": "https://cdn.shopify.com/s/files/1/0952/6971/6315/files/Pokemon-TCG_Mega_Evolution_Delta_Reign_Elite_Trainer_Box_LA-1.webp?v=1793973007&width=400",
-     "foto": "fotos/725572ca2a129684.jpg",
-     "preventa": false,
-     "cardmarket": 67.58,
-     "cardmarketPct": -4,
-     "chollo": false,
-     "stocktcg": "https://stocktcg.net/p/delta-reign--etb",
-     "desde": "2026-12-17T16:45+01:00",
-     "precioAntes": 69.95,
-     "bajadaDesde": "2026-12-18T23:31+01:00"
     },
     {
      "titulo": "Elite Trainer Box Megaevolución - Dominio Delta ESPAÑOL",
