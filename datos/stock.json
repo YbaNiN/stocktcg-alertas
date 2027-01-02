@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T00:24:22",
+ "actualizado": "2027-01-02T00:58:37",
  "colecciones": [
   {
    "nombre": "Fuegos Fantasmales",
@@ -10298,27 +10298,6 @@
      "bajadaDesde": null
     },
     {
-     "titulo": "Caja de 36 sobres Pokémon Llamas Obsidianas - Español",
-     "coleccion": "Obsidian Flames",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 184.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/caja-de-36-sobres-pokemon-llamas-obsidianas-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/501257_in_400x400.jpg",
-     "foto": "fotos/1ae5b73e408870a6.jpg",
-     "preventa": false,
-     "cardmarket": 251.6,
-     "cardmarketPct": -26,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/obsidian-flames--booster-box",
-     "desde": null,
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
      "titulo": "Caja de 36 Sobres de Llamas Obsidianas | Español",
      "coleccion": "Obsidian Flames",
      "tipo": "booster-box",
@@ -16054,27 +16033,6 @@
      "chollo": true,
      "stocktcg": "https://stocktcg.net/p/paldea-evolved--booster-box",
      "desde": "2026-12-31T12:46+01:00",
-     "precioAntes": null,
-     "bajadaDesde": null
-    },
-    {
-     "titulo": "Caja de 36 sobres Pokémon Evoluciones en Paldea - Español",
-     "coleccion": "Paldea Evolved",
-     "tipo": "booster-box",
-     "tipoNombre": "Booster Box / Display",
-     "precio": 199.95,
-     "moneda": "EUR",
-     "tienda": "Kame House Cards",
-     "idioma": "es",
-     "url": "https://kamehousecards.com/products/caja-de-36-sobres-pokemon-evoluciones-en-paldea-espanol",
-     "img": "https://tcgplayer-cdn.tcgplayer.com/product/493975_in_400x400.jpg",
-     "foto": "fotos/079e0b7a61b6912d.jpg",
-     "preventa": false,
-     "cardmarket": 247.55,
-     "cardmarketPct": -19,
-     "chollo": true,
-     "stocktcg": "https://stocktcg.net/p/paldea-evolved--booster-box",
-     "desde": "2026-12-31T13:35+01:00",
      "precioAntes": null,
      "bajadaDesde": null
     },
